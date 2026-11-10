@@ -1,4 +1,4 @@
-import { Technology, TechCategory, techCategoryLabels } from "@/types/technologies";
+import { Technology, techCategoryLabels } from "@/types/technologies";
 
 export { techCategoryLabels };
 

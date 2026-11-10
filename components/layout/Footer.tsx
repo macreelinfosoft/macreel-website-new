@@ -13,9 +13,13 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
           {/* Company Bio */}
           <div className="lg:col-span-2 space-y-4">
-            <Link href="/" className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-sky-500 flex items-center justify-center text-white shadow-md">
-                <span className="font-black text-lg">M</span>
+            <Link href="/" className="flex items-center gap-3">
+              <div className="w-[42px] shrink-0">
+                <img
+                  src="/assets/macreel-new-logo.png"
+                  alt="Macreel Infosoft"
+                  className="w-full h-auto brightness-110"
+                />
               </div>
               <div className="flex flex-col">
                 <span className="font-extrabold text-xl leading-none text-white tracking-tight">

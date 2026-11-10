@@ -1,6 +1,5 @@
 import React from "react";
 import Link from "next/link";
-import { Icon } from "@/components/icons";
 
 interface BreadcrumbItem {
   label: string;

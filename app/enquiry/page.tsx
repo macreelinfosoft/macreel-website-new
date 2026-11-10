@@ -9,53 +9,39 @@ import { companyInfo } from "@/data/company";
 export default function EnquiryPage() {
   const [submitted, setSubmitted] = useState(false);
   const [formData, setFormData] = useState({
-    name: "",
+    fullName: "",
     email: "",
     phone: "",
     company: "",
-    country: "India",
-    serviceCategory: "Custom Software Development",
-    selectedTechnologies: [".NET & C#", "React.js"],
-    budgetRange: "₹5 Lakhs - ₹15 Lakhs ($6,000 - $18,000)",
-    projectTimeline: "1 - 3 Months",
-    projectScope: "",
-    needNDA: true,
+    service: "Custom Software Development",
+    budget: "Flexible / To be discussed",
+    message: "",
+    ndaRequired: false,
   });
-
-  const availableTechs = [
-    ".NET & C#",
-    "React.js",
-    "Node.js",
-    "MongoDB",
-    "MERN Stack",
-    "MEAN Stack",
-    "Angular",
-    "Ionic",
-    "React Native",
-    "Android & iOS",
-    "HTML/CSS/JS/jQuery",
-  ];
-
-  const handleTechToggle = (tech: string) => {
-    if (formData.selectedTechnologies.includes(tech)) {
-      setFormData({
-        ...formData,
-        selectedTechnologies: formData.selectedTechnologies.filter(
-          (t) => t !== tech
-        ),
-      });
-    } else {
-      setFormData({
-        ...formData,
-        selectedTechnologies: [...formData.selectedTechnologies, tech],
-      });
-    }
-  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
   };
+
+  const servicesList = [
+    "Custom Software Development",
+    "Web Application Development",
+    "Mobile App Development (Android & iOS)",
+    "Enterprise Solutions & Cloud Migration",
+    "E-Commerce & Digital Commerce Platforms",
+    "Dedicated Engineering Team / Augmentation",
+    "Software Modernization & Maintenance",
+    "General Business Enquiry",
+  ];
+
+  const budgetOptions = [
+    "Flexible / To be discussed",
+    "Under ₹5 Lakhs ($2,500 - $6,000)",
+    "₹5 Lakhs - ₹15 Lakhs ($6,000 - $18,000)",
+    "₹15 Lakhs - ₹35 Lakhs ($18,000 - $45,000)",
+    "₹35 Lakhs+ ($45,000+ Enterprise)",
+  ];
 
   return (
     <main className="min-h-screen bg-slate-50 py-10">
@@ -65,335 +51,331 @@ export default function EnquiryPage() {
         {/* Header */}
         <div className="mt-6 text-center max-w-3xl mx-auto mb-12">
           <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200 mb-3">
-            Start Your Project
+            Direct Business Enquiry
           </span>
           <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-            Request a Project Consultation & Proposal
+            Connect With Our Solutions Team
           </h1>
-          <p className="mt-4 text-base sm:text-lg text-slate-600">
-            Tell us about your technical requirements, desired features, and business timeline. Our enterprise architecture team will prepare a structured proposal within 24 hours.
+          <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+            Have a project in mind, need software engineering expertise, or want a technical consultation? Share your requirement below and we will get back to you within 24 business hours.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          {/* Main Enquiry Form */}
-          <div className="lg:col-span-8 bg-white p-8 sm:p-12 rounded-3xl border border-slate-200/90 shadow-xs">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          {/* Main Enquiry Form Card */}
+          <div className="lg:col-span-8 bg-white p-7 sm:p-10 rounded-3xl border border-slate-200/90 shadow-xs">
             {submitted ? (
               <div className="py-12 text-center space-y-6">
                 <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shadow-xs">
                   <Icon name="check" size={32} />
                 </div>
-                <div>
-                  <h2 className="text-2xl font-black text-slate-900">
-                    Enquiry Successfully Received!
+                <div className="space-y-2">
+                  <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
+                    Thank You for Your Enquiry!
                   </h2>
-                  <p className="text-xs uppercase font-bold tracking-widest text-blue-600 mt-1">
-                    Enquiry ID: MAC-ENQ-{Math.floor(100000 + Math.random() * 900000)}
+                  <p className="text-sm text-slate-600 max-w-md mx-auto">
+                    We have successfully received your enquiry, <strong className="text-slate-900">{formData.fullName}</strong>. A dedicated solutions manager will review your note and contact you at <strong className="text-slate-900">{formData.email}</strong> shortly.
                   </p>
                 </div>
 
-                <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-left max-w-lg mx-auto space-y-3 text-sm">
-                  <div className="flex justify-between border-b border-slate-200/80 pb-2">
-                    <span className="text-slate-500">Client / Company:</span>
-                    <span className="font-bold text-slate-900">{formData.name} {formData.company && `(${formData.company})`}</span>
+                <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-left max-w-md mx-auto space-y-2.5 text-xs sm:text-sm">
+                  <div className="flex justify-between border-b border-slate-200 pb-2">
+                    <span className="text-slate-500 font-medium">Service of Interest:</span>
+                    <span className="font-bold text-slate-900 text-right">{formData.service}</span>
                   </div>
-                  <div className="flex justify-between border-b border-slate-200/80 pb-2">
-                    <span className="text-slate-500">Service:</span>
-                    <span className="font-bold text-slate-900">{formData.serviceCategory}</span>
-                  </div>
-                  <div className="flex justify-between border-b border-slate-200/80 pb-2">
-                    <span className="text-slate-500">Preferred Tech:</span>
-                    <span className="font-bold text-blue-600 truncate max-w-xs">{formData.selectedTechnologies.join(", ")}</span>
-                  </div>
-                  <div className="flex justify-between border-b border-slate-200/80 pb-2">
-                    <span className="text-slate-500">Budget Range:</span>
-                    <span className="font-bold text-slate-900">{formData.budgetRange}</span>
+                  {formData.company && (
+                    <div className="flex justify-between border-b border-slate-200 pb-2">
+                      <span className="text-slate-500 font-medium">Company:</span>
+                      <span className="font-bold text-slate-900 text-right">{formData.company}</span>
+                    </div>
+                  )}
+                  <div className="flex justify-between border-b border-slate-200 pb-2">
+                    <span className="text-slate-500 font-medium">Phone:</span>
+                    <span className="font-bold text-slate-900 text-right">{formData.phone}</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-slate-500">Target Timeline:</span>
-                    <span className="font-bold text-slate-900">{formData.projectTimeline}</span>
+                    <span className="text-slate-500 font-medium">NDA Requested:</span>
+                    <span className="font-bold text-slate-900">{formData.ndaRequired ? "Yes" : "No"}</span>
                   </div>
                 </div>
 
-                <p className="text-xs text-slate-500 max-w-md mx-auto leading-relaxed">
-                  Our solutions architect is reviewing your specifications and will respond to{" "}
-                  <strong className="text-slate-900">{formData.email}</strong> with an NDA and initial architectural roadmap within 24 business hours.
-                </p>
-
                 <div className="pt-2 flex flex-wrap justify-center gap-3">
                   <button
-                    onClick={() => setSubmitted(false)}
-                    className="px-5 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200"
+                    onClick={() => {
+                      setSubmitted(false);
+                      setFormData({
+                        fullName: "",
+                        email: "",
+                        phone: "",
+                        company: "",
+                        service: "Custom Software Development",
+                        budget: "Flexible / To be discussed",
+                        message: "",
+                        ndaRequired: false,
+                      });
+                    }}
+                    className="px-5 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all"
                   >
                     Submit Another Enquiry
                   </button>
                   <Link
-                    href="/services"
-                    className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700"
+                    href="/"
+                    className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all"
                   >
-                    Explore Services
+                    Return to Home
                   </Link>
                 </div>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-7">
-                {/* Step 1: Select Service */}
-                <div>
-                  <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                    1. What Service Are You Looking For? *
-                  </label>
-                  <select
-                    value={formData.serviceCategory}
-                    onChange={(e) =>
-                      setFormData({
-                        ...formData,
-                        serviceCategory: e.target.value,
-                      })
-                    }
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white font-medium"
-                  >
-                    <option>Custom Software Development (.NET / Enterprise)</option>
-                    <option>Web Design & Development (React / Next.js / Angular)</option>
-                    <option>Mobile App Development (Android, iOS, React Native, Ionic)</option>
-                    <option>MERN / MEAN Stack Full-Stack Development</option>
-                    <option>E-Commerce Portal & Marketplace Solutions</option>
-                    <option>Cloud Infrastructure & DevOps (AWS / Azure)</option>
-                    <option>Macreel CMS & Enterprise HRMS Solutions</option>
-                    <option>UI / UX Design & Product Wireframing</option>
-                    <option>Digital Marketing, SEO & Paid Media</option>
-                  </select>
-                </div>
+              <form onSubmit={handleSubmit} className="space-y-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Full Name *
+                    </label>
+                    <input
+                      required
+                      type="text"
+                      placeholder="e.g. Rajesh Kumar"
+                      value={formData.fullName}
+                      onChange={(e) =>
+                        setFormData({ ...formData, fullName: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                    />
+                  </div>
 
-                {/* Step 2: Preferred Technologies */}
-                <div>
-                  <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                    2. Select Preferred Technologies (Optional)
-                  </label>
-                  <div className="flex flex-wrap gap-2">
-                    {availableTechs.map((tech) => {
-                      const isSelected = formData.selectedTechnologies.includes(tech);
-                      return (
-                        <button
-                          key={tech}
-                          type="button"
-                          onClick={() => handleTechToggle(tech)}
-                          className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${
-                            isSelected
-                              ? "bg-blue-600 text-white shadow-xs"
-                              : "bg-slate-100 text-slate-700 hover:bg-slate-200"
-                          }`}
-                        >
-                          {isSelected ? "✓ " : "+ "}
-                          {tech}
-                        </button>
-                      );
-                    })}
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Business Email Address *
+                    </label>
+                    <input
+                      required
+                      type="email"
+                      placeholder="e.g. rajesh@company.com"
+                      value={formData.email}
+                      onChange={(e) =>
+                        setFormData({ ...formData, email: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                    />
                   </div>
                 </div>
 
-                {/* Step 3: Project Scope */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Phone Number *
+                    </label>
+                    <input
+                      required
+                      type="tel"
+                      placeholder="+91 98765 43210"
+                      value={formData.phone}
+                      onChange={(e) =>
+                        setFormData({ ...formData, phone: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Company / Organization Name
+                    </label>
+                    <input
+                      type="text"
+                      placeholder="e.g. Macreel Technologies Ltd."
+                      value={formData.company}
+                      onChange={(e) =>
+                        setFormData({ ...formData, company: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                    />
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Service Required *
+                    </label>
+                    <select
+                      value={formData.service}
+                      onChange={(e) =>
+                        setFormData({ ...formData, service: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white font-medium"
+                    >
+                      {servicesList.map((service, idx) => (
+                        <option key={idx} value={service}>
+                          {service}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Estimated Project Budget
+                    </label>
+                    <select
+                      value={formData.budget}
+                      onChange={(e) =>
+                        setFormData({ ...formData, budget: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white font-medium"
+                    >
+                      {budgetOptions.map((b, idx) => (
+                        <option key={idx} value={b}>
+                          {b}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+
                 <div>
                   <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                    3. Project Description & Core Requirements *
+                    Project Overview / Message *
                   </label>
                   <textarea
                     required
                     rows={4}
-                    placeholder="Describe what you want to build: target users, key modules (e.g. auth, billing, reporting), and any existing legacy system you wish to integrate or migrate..."
-                    value={formData.projectScope}
+                    placeholder="Briefly describe your business goals, target timelines, key technical requirements, or questions..."
+                    value={formData.message}
                     onChange={(e) =>
-                      setFormData({ ...formData, projectScope: e.target.value })
+                      setFormData({ ...formData, message: e.target.value })
                     }
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
                   />
-                </div>
-
-                {/* Step 4: Budget & Timeline */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                  <div>
-                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                      Estimated Budget Range
-                    </label>
-                    <select
-                      value={formData.budgetRange}
-                      onChange={(e) =>
-                        setFormData({
-                          ...formData,
-                          budgetRange: e.target.value,
-                        })
-                      }
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
-                    >
-                      <option>Under ₹2 Lakhs ($2,500)</option>
-                      <option>₹2 Lakhs - ₹5 Lakhs ($2,500 - $6,000)</option>
-                      <option>₹5 Lakhs - ₹15 Lakhs ($6,000 - $18,000)</option>
-                      <option>₹15 Lakhs - ₹35 Lakhs ($18,000 - $45,000)</option>
-                      <option>₹35 Lakhs+ ($45,000+ Enterprise)</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                      Target Launch Timeline
-                    </label>
-                    <select
-                      value={formData.projectTimeline}
-                      onChange={(e) =>
-                        setFormData({
-                          ...formData,
-                          projectTimeline: e.target.value,
-                        })
-                      }
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
-                    >
-                      <option>Urgent (Within 1 Month)</option>
-                      <option>1 - 3 Months</option>
-                      <option>3 - 6 Months</option>
-                      <option>6+ Months / Long Term</option>
-                    </select>
-                  </div>
-                </div>
-
-                {/* Step 5: Client Contact Details */}
-                <div className="pt-2">
-                  <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                    4. Your Contact Details *
-                  </label>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                    <div>
-                      <input
-                        required
-                        type="text"
-                        placeholder="Your Full Name *"
-                        value={formData.name}
-                        onChange={(e) =>
-                          setFormData({ ...formData, name: e.target.value })
-                        }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
-                      />
-                    </div>
-                    <div>
-                      <input
-                        required
-                        type="email"
-                        placeholder="Work Email Address *"
-                        value={formData.email}
-                        onChange={(e) =>
-                          setFormData({ ...formData, email: e.target.value })
-                        }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-5">
-                    <div>
-                      <input
-                        required
-                        type="tel"
-                        placeholder="Phone / WhatsApp Number *"
-                        value={formData.phone}
-                        onChange={(e) =>
-                          setFormData({ ...formData, phone: e.target.value })
-                        }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
-                      />
-                    </div>
-                    <div>
-                      <input
-                        type="text"
-                        placeholder="Company / Organization Name"
-                        value={formData.company}
-                        onChange={(e) =>
-                          setFormData({ ...formData, company: e.target.value })
-                        }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
-                      />
-                    </div>
-                  </div>
                 </div>
 
                 {/* NDA Checkbox */}
-                <div className="flex items-center gap-2 pt-2">
+                <div className="flex items-center gap-2.5 pt-1">
                   <input
                     type="checkbox"
-                    id="needNDA"
-                    checked={formData.needNDA}
+                    id="ndaCheckbox"
+                    checked={formData.ndaRequired}
                     onChange={(e) =>
-                      setFormData({ ...formData, needNDA: e.target.checked })
+                      setFormData({ ...formData, ndaRequired: e.target.checked })
                     }
-                    className="w-4 h-4 rounded text-blue-600 border-slate-300 focus:ring-blue-500"
+                    className="w-4 h-4 rounded text-blue-600 border-slate-300 focus:ring-blue-500 cursor-pointer"
                   />
-                  <label htmlFor="needNDA" className="text-xs text-slate-600 cursor-pointer">
-                    Please send a Mutual Non-Disclosure Agreement (NDA) before our first technical call.
+                  <label
+                    htmlFor="ndaCheckbox"
+                    className="text-xs text-slate-600 cursor-pointer select-none"
+                  >
+                    Please provide a Non-Disclosure Agreement (NDA) before our initial discussion.
                   </label>
                 </div>
 
-                <button
-                  type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20 hover:scale-[1.01] active:scale-[0.99]"
-                >
-                  <Icon name="arrow-right" size={18} />
-                  Submit Project Enquiry & Request Quote
-                </button>
+                <div className="pt-2">
+                  <button
+                    type="submit"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20 hover:scale-[1.01] active:scale-[0.99]"
+                  >
+                    Submit Enquiry
+                    <Icon name="arrow-right" size={16} />
+                  </button>
+                  <span className="block sm:inline sm:ml-4 mt-2 sm:mt-0 text-xs text-slate-500">
+                    We value your confidentiality. No spam guaranteed.
+                  </span>
+                </div>
               </form>
             )}
           </div>
 
-          {/* Right Summary Column */}
+          {/* Right Column: Office & SLA Information */}
           <div className="lg:col-span-4 space-y-6">
-            <div className="bg-white p-7 rounded-3xl border border-slate-200/90 shadow-xs space-y-5">
-              <h3 className="font-extrabold text-lg text-slate-900">
-                What Happens Next?
+            {/* Direct Contact Card */}
+            <div className="bg-white p-7 rounded-3xl border border-slate-200/90 shadow-xs space-y-6">
+              <h3 className="font-extrabold text-lg text-slate-900 border-b border-slate-100 pb-3">
+                Corporate Office
               </h3>
-              <div className="space-y-4 text-xs text-slate-600">
+
+              <div className="space-y-4 text-xs sm:text-sm text-slate-600">
                 <div className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold flex items-center justify-center shrink-0">
-                    1
-                  </span>
+                  <div className="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <Icon name="map-pin" size={18} />
+                  </div>
                   <div>
-                    <strong className="text-slate-900 block">Requirement Review</strong>
-                    Our tech leads examine your project scope and stack requirements.
+                    <strong className="text-slate-900 block font-semibold">Address</strong>
+                    <p className="mt-0.5 text-slate-600">
+                      {companyInfo.contact.address.street},{" "}
+                      {companyInfo.contact.address.city},{" "}
+                      {companyInfo.contact.address.state} -{" "}
+                      {companyInfo.contact.address.postalCode}
+                    </p>
                   </div>
                 </div>
+
                 <div className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold flex items-center justify-center shrink-0">
-                    2
-                  </span>
+                  <div className="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <Icon name="phone" size={18} />
+                  </div>
                   <div>
-                    <strong className="text-slate-900 block">Discovery Call & NDA</strong>
-                    A 30-minute consultation to clarify architecture, milestones, and deliverable phases.
+                    <strong className="text-slate-900 block font-semibold">Phone Lines</strong>
+                    <p className="mt-0.5">
+                      <a href={`tel:${companyInfo.contact.phone}`} className="hover:text-blue-600 transition-colors">
+                        {companyInfo.contact.phone}
+                      </a>
+                    </p>
+                    <p>
+                      <a href={`tel:${companyInfo.contact.phoneSecondary}`} className="hover:text-blue-600 transition-colors">
+                        {companyInfo.contact.phoneSecondary}
+                      </a>
+                    </p>
                   </div>
                 </div>
+
                 <div className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold flex items-center justify-center shrink-0">
-                    3
-                  </span>
+                  <div className="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <Icon name="mail" size={18} />
+                  </div>
                   <div>
-                    <strong className="text-slate-900 block">Proposal & Roadmap</strong>
-                    We deliver a detailed quotation, sprint breakdown, and development timeline.
+                    <strong className="text-slate-900 block font-semibold">Direct Email</strong>
+                    <p className="mt-0.5">
+                      <a href={`mailto:${companyInfo.contact.email}`} className="hover:text-blue-600 transition-colors">
+                        {companyInfo.contact.email}
+                      </a>
+                    </p>
+                    <p>
+                      <a href={`mailto:${companyInfo.contact.supportEmail}`} className="hover:text-blue-600 transition-colors">
+                        {companyInfo.contact.supportEmail}
+                      </a>
+                    </p>
                   </div>
                 </div>
               </div>
             </div>
 
+            {/* Response Assurance Card */}
             <div className="bg-gradient-to-br from-slate-900 to-blue-950 text-white p-7 rounded-3xl shadow-xl space-y-3">
               <span className="text-xs font-bold uppercase tracking-wider text-blue-400">
-                Direct Client Desk
+                Service Level Assurance
               </span>
-              <h4 className="font-bold text-base">Prefer a Quick Discussion?</h4>
-              <p className="text-xs text-slate-300 leading-relaxed">
-                You can also reach our corporate sales team directly by phone or email:
-              </p>
-              <div className="pt-2 text-xs text-blue-300 space-y-1.5 font-mono">
-                <p className="flex items-center gap-2">
-                  <Icon name="phone" size={14} />
-                  {companyInfo.contact.phone}
-                </p>
-                <p className="flex items-center gap-2">
-                  <Icon name="mail" size={14} />
-                  {companyInfo.contact.email}
-                </p>
-              </div>
+              <h4 className="font-bold text-base">What Happens After You Submit?</h4>
+              <ul className="space-y-2.5 text-xs text-slate-300 pt-1">
+                <li className="flex items-start gap-2">
+                  <span className="w-5 h-5 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center shrink-0 text-[10px]">
+                    1
+                  </span>
+                  <span>Brief review by a designated senior technical consultant.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-5 h-5 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center shrink-0 text-[10px]">
+                    2
+                  </span>
+                  <span>Initial outreach via email or phone within 24 business hours.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-5 h-5 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center shrink-0 text-[10px]">
+                    3
+                  </span>
+                  <span>Mutual NDA execution & discovery discussion call.</span>
+                </li>
+              </ul>
             </div>
           </div>
         </div>
@@ -401,4 +383,3 @@ export default function EnquiryPage() {
     </main>
   );
 }
-

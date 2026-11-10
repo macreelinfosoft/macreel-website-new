@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
 import { SectionHeading } from "@/components/common/SectionHeading";
-import { jobOpeningsData, careerPerks, JobOpening } from "@/data/careers";
+import { jobOpeningsData, careerPerks } from "@/data/careers";
 
 export default function CareersPage() {
   const [selectedDept, setSelectedDept] = useState<string>("All");
@@ -44,33 +44,53 @@ export default function CareersPage() {
         <Breadcrumb items={[{ label: "Careers" }]} />
 
         {/* Hero Section */}
-        <section className="mt-6 bg-white rounded-3xl p-8 sm:p-14 border border-slate-200/90 shadow-xs">
-          <div className="max-w-3xl">
-            <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200 mb-4">
-              Careers at Macreel Infosoft
-            </span>
-            <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-              Build the Future of Enterprise Software With Us.
-            </h1>
-            <p className="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed">
-              We are always on the lookout for passionate .NET engineers, MERN/MEAN stack developers, mobile app specialists, and UI/UX designers to join our growing innovation center in Noida, India.
-            </p>
+        <section className="mt-6 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-xs overflow-hidden">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7">
+              <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200 mb-4">
+                Careers at Macreel Infosoft
+              </span>
+              <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+                Build the Future of Enterprise Software With Us.
+              </h1>
+              <p className="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed">
+                We are always on the lookout for passionate .NET engineers, MERN/MEAN stack developers, mobile app specialists, and UI/UX designers to join our growing innovation center in Noida, India.
+              </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <a
-                href="#openings"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20"
-              >
-                View Open Positions ({jobOpeningsData.length})
-                <Icon name="arrow-right" size={16} />
-              </a>
-              <Link
-                href="/interview-schedule"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition-all"
-              >
-                <Icon name="briefcase" size={18} />
-                Schedule an Interview Directly
-              </Link>
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <a
+                  href="#openings"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20"
+                >
+                  View Open Positions ({jobOpeningsData.length})
+                  <Icon name="arrow-right" size={16} />
+                </a>
+                <Link
+                  href="/interview-schedule"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition-all"
+                >
+                  <Icon name="briefcase" size={18} />
+                  Schedule an Interview Directly
+                </Link>
+              </div>
+            </div>
+
+            {/* Visual Workplace Image */}
+            <div className="lg:col-span-5 relative">
+              <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 group">
+                <img
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+                  alt="Life at Macreel Infosoft"
+                  className="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 p-3 rounded-xl bg-white/95 backdrop-blur-md border border-white/60 shadow-md">
+                  <div className="flex items-center gap-2.5">
+                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
+                    <span className="text-xs font-bold text-slate-900">Engineering-First Work Culture</span>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -377,4 +397,3 @@ export default function CareersPage() {
     </main>
   );
 }
-

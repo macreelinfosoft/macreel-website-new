@@ -52,40 +52,61 @@ export default async function ServiceDetailPage({
         />
 
         {/* Hero Banner for Service */}
-        <section className="mt-6 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-xs">
-          <div className="max-w-4xl">
-            <div className="flex items-center gap-3 mb-4">
-              <span className="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 shadow-xs">
-                <Icon name={service.iconName} size={24} />
-              </span>
-              <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-blue-100 text-blue-800">
-                {service.category}
-              </span>
+        <section className="mt-6 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-xs overflow-hidden">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7">
+              <div className="flex items-center gap-3 mb-4">
+                <span className="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 shadow-xs">
+                  <Icon name={service.iconName} size={24} />
+                </span>
+                <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-blue-100 text-blue-800">
+                  {service.category}
+                </span>
+                {service.badge && (
+                  <span className="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 text-slate-700">
+                    {service.badge}
+                  </span>
+                )}
+              </div>
+
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+                {service.title}
+              </h1>
+
+              <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+                {service.fullDescription}
+              </p>
+
+              <div className="mt-8 flex flex-wrap gap-4">
+                <Link
+                  href="/enquiry"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20"
+                >
+                  Request a Consultation
+                  <Icon name="arrow-right" size={16} />
+                </Link>
+                <Link
+                  href="/services"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all"
+                >
+                  Back to All Services
+                </Link>
+              </div>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-              {service.title}
-            </h1>
-
-            <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
-              {service.fullDescription}
-            </p>
-
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20"
-              >
-                Request a Consultation
-                <Icon name="arrow-right" size={16} />
-              </Link>
-              <Link
-                href="/services"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all"
-              >
-                Back to All Services
-              </Link>
-            </div>
+            {/* Visual Hero Image for Service */}
+            {service.image && (
+              <div className="lg:col-span-5 relative">
+                <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 group">
+                  <img
+                    src={service.image}
+                    alt={service.title}
+                    className="w-full h-72 sm:h-80 object-cover group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
+                </div>
+              </div>
+            )}
           </div>
         </section>
 
@@ -221,4 +242,3 @@ export default async function ServiceDetailPage({
     </main>
   );
 }
-

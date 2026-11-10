@@ -162,7 +162,23 @@ export default function ContactPage() {
 
           {/* Contact Details & Office */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs space-y-6">
+            <div className="bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs space-y-6 overflow-hidden">
+              {/* Office Visual */}
+              <div className="relative rounded-2xl overflow-hidden h-44 w-full shadow-xs">
+                <img
+                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                  alt="Macreel Corporate Office Hub - Noida Electronic City"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
+                <div className="absolute bottom-3 left-4 right-4">
+                  <span className="text-xs font-bold text-white flex items-center gap-1.5">
+                    <Icon name="map-pin" size={14} className="text-blue-400" />
+                    Sector 63, Noida • Electronic City Metro
+                  </span>
+                </div>
+              </div>
+
               <h3 className="text-xl font-extrabold text-slate-900">
                 Corporate Office
               </h3>
@@ -263,4 +279,3 @@ export default function ContactPage() {
     </main>
   );
 }
-

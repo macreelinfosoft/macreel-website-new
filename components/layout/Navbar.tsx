@@ -22,12 +22,13 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Close menus on route change
-  useEffect(() => {
+  const [prevPathname, setPrevPathname] = useState(pathname);
+  if (prevPathname !== pathname) {
+    setPrevPathname(pathname);
     setIsOpen(false);
     setServicesOpen(false);
     setTechnologiesOpen(false);
-  }, [pathname]);
+  }
 
   return (
     <header
@@ -159,7 +160,7 @@ export function Navbar() {
 
               {/* Technologies Dropdown Panel */}
               {technologiesOpen && (
-                <div className="absolute top-full -left-28 w-[640px] bg-white rounded-2xl shadow-xl border border-slate-100 p-5 grid grid-cols-2 gap-3 transition-all animate-in fade-in slide-in-from-top-2 duration-150">
+                <div className="absolute top-full -left-20 w-[520px] bg-white rounded-2xl shadow-xl border border-slate-100 p-4 grid grid-cols-2 gap-2 transition-all animate-in fade-in slide-in-from-top-2 duration-150">
                   <div className="col-span-2 pb-2 border-b border-slate-100 flex items-center justify-between">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
                       Technologies & Tech Stacks
@@ -168,7 +169,7 @@ export function Navbar() {
                       href="/technologies"
                       className="text-xs font-semibold text-blue-600 hover:underline flex items-center gap-1"
                     >
-                      View All Technologies
+                      View All
                       <Icon name="arrow-right" size={12} />
                     </Link>
                   </div>
@@ -176,19 +177,14 @@ export function Navbar() {
                     <Link
                       key={tech.id}
                       href={`/technologies/${tech.slug}`}
-                      className="p-2.5 rounded-xl hover:bg-slate-50 transition-all flex items-start gap-3 group/item border border-transparent hover:border-slate-100"
+                      className="p-2 rounded-xl hover:bg-slate-50 transition-all flex items-center gap-2.5 group/item border border-transparent hover:border-slate-100"
                     >
-                      <div className="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 group-hover/item:bg-indigo-600 group-hover/item:text-white transition-colors">
-                        <Icon name={tech.iconName} size={16} />
+                      <div className="w-7 h-7 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 group-hover/item:bg-indigo-600 group-hover/item:text-white transition-colors">
+                        <Icon name={tech.iconName} size={15} />
                       </div>
-                      <div>
-                        <div className="font-semibold text-xs text-slate-900 group-hover/item:text-indigo-600 transition-colors flex items-center gap-1.5">
-                          {tech.name}
-                        </div>
-                        <p className="text-[11px] text-slate-500 line-clamp-1 mt-0.5">
-                          {tech.tagline}
-                        </p>
-                      </div>
+                      <span className="font-semibold text-xs text-slate-900 group-hover/item:text-indigo-600 transition-colors">
+                        {tech.name}
+                      </span>
                     </Link>
                   ))}
                 </div>
@@ -203,16 +199,6 @@ export function Navbar() {
                 }`}
             >
               Careers
-            </Link>
-
-            <Link
-              href="/interview-schedule"
-              className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname === "/interview-schedule"
-                ? "text-blue-600 bg-blue-50/60"
-                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
-                }`}
-            >
-              Interview Scheduling
             </Link>
 
             <Link
@@ -307,12 +293,6 @@ export function Navbar() {
             Careers
           </Link>
           <Link
-            href="/interview-schedule"
-            className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50"
-          >
-            Interview Scheduling
-          </Link>
-          <Link
             href="/enquiry"
             className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50"
           >
@@ -324,18 +304,13 @@ export function Navbar() {
           >
             Contact Us
           </Link>
-          <div className="pt-2 grid grid-cols-2 gap-2">
+          <div className="pt-2">
             <Link
               href="/enquiry"
               className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700"
             >
-              Enquiry
-            </Link>
-            <Link
-              href="/interview-schedule"
-              className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200"
-            >
-              Interview
+              <Icon name="arrow-right" size={14} />
+              Request Project Enquiry
             </Link>
           </div>
         </div>

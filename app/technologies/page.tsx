@@ -64,9 +64,6 @@ export default function TechnologiesPage() {
                           <div className="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center group-hover:bg-indigo-600 group-hover:text-white transition-colors">
                             <Icon name={tech.iconName} size={20} />
                           </div>
-                          <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-100 text-slate-600">
-                            {tech.proficiencyLevel}
-                          </span>
                         </div>
 
                         <h3 className="text-lg font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
@@ -75,11 +72,7 @@ export default function TechnologiesPage() {
                           </Link>
                         </h3>
 
-                        <p className="text-xs text-blue-600 font-semibold mt-0.5">
-                          {tech.tagline}
-                        </p>
-
-                        <p className="text-xs text-slate-600 mt-3 leading-relaxed">
+                        <p className="text-xs text-slate-600 mt-2.5 leading-relaxed line-clamp-3">
                           {tech.description}
                         </p>
 
@@ -106,7 +99,7 @@ export default function TechnologiesPage() {
                           href={`/technologies/${tech.slug}`}
                           className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:text-blue-700"
                         >
-                          Deep Dive {tech.name}
+                          View Details
                           <Icon name="arrow-right" size={14} />
                         </Link>
                         <Link

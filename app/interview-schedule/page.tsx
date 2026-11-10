@@ -4,11 +4,11 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { Breadcrumb } from "@/components/common/Breadcrumb";
-import { companyInfo } from "@/data/company";
 import { jobOpeningsData } from "@/data/careers";
 
 export default function InterviewSchedulePage() {
   const [scheduled, setScheduled] = useState(false);
+  const [bookingRef, setBookingRef] = useState("");
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -33,6 +33,7 @@ export default function InterviewSchedulePage() {
 
   const handleBooking = (e: React.FormEvent) => {
     e.preventDefault();
+    setBookingRef(String(Math.floor(100000 + Math.random() * 900000)));
     setScheduled(true);
   };
 
@@ -67,7 +68,7 @@ export default function InterviewSchedulePage() {
                     Interview Request Confirmed!
                   </h2>
                   <p className="text-xs uppercase font-bold tracking-widest text-blue-600 mt-1">
-                    Booking Reference: MAC-INT-{Math.floor(100000 + Math.random() * 900000)}
+                    Booking Reference: MAC-INT-{bookingRef}
                   </p>
                 </div>
 
@@ -413,4 +414,3 @@ export default function InterviewSchedulePage() {
     </main>
   );
 }
-

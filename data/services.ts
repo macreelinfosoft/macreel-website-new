@@ -12,6 +12,7 @@ export const servicesData: Service[] = [
     category: "Development",
     iconName: "software",
     badge: "Enterprise Standard",
+    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
     features: [
       "Custom Enterprise Resource Planning (ERP)",
       "Customer Relationship Management (CRM) Portals",
@@ -86,6 +87,7 @@ export const servicesData: Service[] = [
     category: "Development",
     iconName: "web",
     badge: "Core Expertise",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
     features: [
       "Modern Single Page & Server-Rendered Applications (SSR)",
       "Corporate Websites & Interactive Portals",
@@ -160,6 +162,7 @@ export const servicesData: Service[] = [
     category: "Development",
     iconName: "mobile",
     badge: "Trending",
+    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80",
     features: [
       "Native Android Application Development (Kotlin / Java)",
       "Native iOS Application Development (Swift)",
@@ -228,6 +231,7 @@ export const servicesData: Service[] = [
       "Drive revenue with seamless shopping experiences. Macreel builds B2B and B2C e-commerce platforms featuring custom catalog management, multi-currency payment checkouts, logistics tracking, inventory synchronization, and omnichannel shopping carts.",
     category: "Enterprise",
     iconName: "ecommerce",
+    image: "https://images.unsplash.com/photo-1556742049-0a67e557224f?auto=format&fit=crop&w=800&q=80",
     features: [
       "Custom B2B & B2C E-Commerce Portals",
       "Multi-vendor Marketplace Architecture",
@@ -297,6 +301,7 @@ export const servicesData: Service[] = [
     category: "Cloud",
     iconName: "cloud",
     badge: "High Availability",
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
     features: [
       "Cloud Migration (AWS, Microsoft Azure, Google Cloud)",
       "Automated CI/CD Pipelines (GitHub Actions, GitLab CI)",
@@ -365,6 +370,7 @@ export const servicesData: Service[] = [
       "Amplify your brand's online visibility and attract high-intent customers. Macreel's digital marketing team delivers holistic growth campaigns spanning technical on-page and off-page SEO, Google Ads, LinkedIn & Meta marketing campaigns, and content strategies.",
     category: "Marketing",
     iconName: "marketing",
+    image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=800&q=80",
     features: [
       "Search Engine Optimization (Technical, On-Page & Off-Page SEO)",
       "Pay-Per-Click Advertising (Google Search & Display Ads)",
@@ -432,6 +438,8 @@ export const servicesData: Service[] = [
       "Great software begins with intuitive design. We design seamless user journeys and accessible interfaces that simplify complex workflows. Our UI/UX designers create design systems in Figma that your developers and users will love.",
     category: "Design",
     iconName: "design",
+    badge: "Creative Lab",
+    image: "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80",
     features: [
       "User Experience (UX) Research & Personas",
       "Information Architecture & Wireframing",
@@ -500,6 +508,7 @@ export const servicesData: Service[] = [
     category: "Enterprise",
     iconName: "enterprise",
     badge: "Proprietary Product",
+    image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
     features: [
       "Macreel CMS & Employee Hub Integration",
       "Smart Payroll & Automated Tax Compliance",

@@ -24,5 +24,6 @@ export interface Service {
   process: ServiceProcessStep[];
   faqs: ServiceFAQ[];
   badge?: string;
+  image?: string;
 }
 
