@@ -1,0 +1,266 @@
+"use client";
+
+import React, { useState } from "react";
+import { Icon } from "@/components/icons";
+import { Breadcrumb } from "@/components/common/Breadcrumb";
+import { companyInfo } from "@/data/company";
+
+export default function ContactPage() {
+  const [submitted, setSubmitted] = useState(false);
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    service: "Custom Software Development",
+    message: "",
+  });
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitted(true);
+  };
+
+  return (
+    <main className="min-h-screen bg-slate-50 py-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <Breadcrumb items={[{ label: "Contact Us" }]} />
+
+        <div className="mt-6 text-center max-w-3xl mx-auto mb-12">
+          <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200 mb-3">
+            Get In Touch
+          </span>
+          <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+            Let’s Build Something Exceptional Together.
+          </h1>
+          <p className="mt-4 text-base sm:text-lg text-slate-600">
+            Have an RFP, custom software requirement, or technical question? Reach out to our solutions consultants for an initial discussion within 24 hours.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          {/* Contact Form */}
+          <div className="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl border border-slate-200/90 shadow-xs">
+            {submitted ? (
+              <div className="py-12 text-center space-y-4">
+                <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                  <Icon name="check" size={32} />
+                </div>
+                <h3 className="text-2xl font-bold text-slate-900">
+                  Thank You for Reaching Out!
+                </h3>
+                <p className="text-slate-600 max-w-md mx-auto text-sm">
+                  Our engineering lead has received your message and will contact you at{" "}
+                  <span className="font-semibold text-slate-900">{formData.email || "your email"}</span>{" "}
+                  shortly.
+                </p>
+                <button
+                  onClick={() => setSubmitted(false)}
+                  className="mt-4 px-6 py-2.5 rounded-xl text-xs font-bold text-blue-600 bg-blue-50 hover:bg-blue-100"
+                >
+                  Send another inquiry
+                </button>
+              </div>
+            ) : (
+              <form onSubmit={handleSubmit} className="space-y-5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Full Name *
+                    </label>
+                    <input
+                      required
+                      type="text"
+                      placeholder="e.g. Rahul Sharma"
+                      value={formData.name}
+                      onChange={(e) =>
+                        setFormData({ ...formData, name: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Work Email *
+                    </label>
+                    <input
+                      required
+                      type="email"
+                      placeholder="e.g. rahul@company.com"
+                      value={formData.email}
+                      onChange={(e) =>
+                        setFormData({ ...formData, email: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                    />
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Phone Number
+                    </label>
+                    <input
+                      type="tel"
+                      placeholder="+91 98765 43210"
+                      value={formData.phone}
+                      onChange={(e) =>
+                        setFormData({ ...formData, phone: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      Service Required
+                    </label>
+                    <select
+                      value={formData.service}
+                      onChange={(e) =>
+                        setFormData({ ...formData, service: e.target.value })
+                      }
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                    >
+                      <option>Custom Software Development</option>
+                      <option>Web Design & Development</option>
+                      <option>Mobile App Development</option>
+                      <option>E-Commerce Solutions</option>
+                      <option>Cloud Infrastructure & DevOps</option>
+                      <option>Enterprise CMS & HRMS</option>
+                      <option>UI / UX Design</option>
+                      <option>Digital Marketing & SEO</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                    Project Overview / Message *
+                  </label>
+                  <textarea
+                    required
+                    rows={4}
+                    placeholder="Tell us about your project requirements, expected timeline, and target audience..."
+                    value={formData.message}
+                    onChange={(e) =>
+                      setFormData({ ...formData, message: e.target.value })
+                    }
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                  />
+                </div>
+
+                <button
+                  type="submit"
+                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20 hover:scale-[1.01] active:scale-[0.99]"
+                >
+                  Send Inquiry & Request Consultation
+                  <Icon name="arrow-right" size={16} />
+                </button>
+              </form>
+            )}
+          </div>
+
+          {/* Contact Details & Office */}
+          <div className="lg:col-span-5 space-y-6">
+            <div className="bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs space-y-6">
+              <h3 className="text-xl font-extrabold text-slate-900">
+                Corporate Office
+              </h3>
+
+              <div className="space-y-5 text-sm text-slate-600">
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                    <Icon name="map-pin" size={20} />
+                  </div>
+                  <div>
+                    <div className="font-bold text-slate-900 text-sm">
+                      {companyInfo.fullName}
+                    </div>
+                    <p className="mt-1 text-slate-600">
+                      {companyInfo.contact.address.street},{" "}
+                      {companyInfo.contact.address.city},{" "}
+                      {companyInfo.contact.address.state} -{" "}
+                      {companyInfo.contact.address.postalCode},{" "}
+                      {companyInfo.contact.address.country}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                    <Icon name="phone" size={20} />
+                  </div>
+                  <div>
+                    <div className="font-bold text-slate-900 text-sm">
+                      Direct Phone Lines
+                    </div>
+                    <div className="mt-1 space-y-0.5">
+                      <p>
+                        <a
+                          href={`tel:${companyInfo.contact.phone}`}
+                          className="hover:text-blue-600"
+                        >
+                          {companyInfo.contact.phone}
+                        </a>
+                      </p>
+                      <p>
+                        <a
+                          href={`tel:${companyInfo.contact.phoneSecondary}`}
+                          className="hover:text-blue-600"
+                        >
+                          {companyInfo.contact.phoneSecondary}
+                        </a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                    <Icon name="mail" size={20} />
+                  </div>
+                  <div>
+                    <div className="font-bold text-slate-900 text-sm">
+                      Email Inquiries
+                    </div>
+                    <div className="mt-1 space-y-0.5">
+                      <p>
+                        <a
+                          href={`mailto:${companyInfo.contact.email}`}
+                          className="hover:text-blue-600"
+                        >
+                          {companyInfo.contact.email}
+                        </a>
+                      </p>
+                      <p>
+                        <a
+                          href={`mailto:${companyInfo.contact.supportEmail}`}
+                          className="hover:text-blue-600"
+                        >
+                          {companyInfo.contact.supportEmail}
+                        </a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-gradient-to-br from-slate-900 to-blue-950 text-white p-7 rounded-3xl shadow-xl">
+              <span className="text-xs uppercase font-bold tracking-wider text-blue-400">
+                Fast Turnaround
+              </span>
+              <h4 className="text-lg font-bold mt-1">
+                24-Hour SLA for Inquiries
+              </h4>
+              <p className="mt-2 text-xs text-slate-300 leading-relaxed">
+                We review technical briefs promptly and provide architectural evaluations, NDAs if required, and a ballpark estimate within 1 business day.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  );
+}
+
