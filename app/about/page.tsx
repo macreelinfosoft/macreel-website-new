@@ -2,159 +2,112 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
-import { Breadcrumb } from "@/components/common/Breadcrumb";
-import { SectionHeading } from "@/components/common/SectionHeading";
 import { CTASection } from "@/components/common/CTASection";
-import { companyInfo } from "@/data/company";
+import { LeadershipSection } from "@/components/about/LeadershipSection";
+import { JourneyTimeline } from "@/components/about/JourneyTimeline";
+import { ValuesStories } from "@/components/about/ValuesStories";
+import { OfficeLocation } from "@/components/about/OfficeLocation";
 
 export const metadata: Metadata = {
   title: "About Us | Macreel Infosoft Pvt. Ltd.",
   description:
-    "Learn about Macreel Infosoft, our 12+ years of software engineering excellence, core values, leadership, and mission.",
+    "Learn about Macreel Infosoft Pvt. Ltd., our 12+ years of software engineering excellence, Board of Directors (Manish Tyagi & Priyanka Maindolia), core values, and corporate journey.",
 };
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen bg-slate-50 py-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <Breadcrumb items={[{ label: "About Us" }]} />
-
-        {/* Hero Section with Visual Image */}
-        <section className="mt-6 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-xs overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-7">
-              <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200 mb-4">
-                About Macreel Infosoft
+    <main className="min-h-screen bg-white">
+      {/* 1. Full-Width Clean White Hero Section */}
+      <section className="w-full bg-white border-b border-slate-200/80 py-10 sm:py-14">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            {/* Left Column: Editorial Headline & Narrative */}
+            <div className="lg:col-span-7 space-y-5">
+              <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200">
+                Macreel Infosoft Pvt. Ltd. • Est. 2011 • Noida Sector 63
               </span>
-              <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-                Empowering Global Enterprises Through Thoughtful Engineering.
+
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+                Engineering Enterprise Software on Principles of{" "}
+                <span className="text-blue-600">Rigor, Quality & Trust.</span>
               </h1>
-              <p className="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed">
-                Macreel Infosoft Pvt. Ltd. was founded with a singular conviction: to deliver enterprise-grade digital systems and custom software that solve genuine business bottlenecks. Over 12+ years, we have grown into a multidisciplinary software agency trusted by 300+ clients across India and internationally.
+
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+                Founded in 2011 in Delhi-NCR, <strong className="text-slate-900 font-semibold">Macreel Infosoft Pvt. Ltd.</strong> is a specialized technology consulting and bespoke software engineering house headquartered in Noida Sector 63. Over 12+ years, we have architected, delivered, and scaled digital systems for 320+ enterprises and high-growth businesses.
               </p>
-              <div className="mt-6 flex flex-wrap gap-4">
-                <Link
-                  href="/enquiry"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm text-white bg-blue-600 hover:bg-blue-700 shadow-md shadow-blue-500/20 transition-all"
+
+              <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+                Guided by seasoned technology leadership from global IT firms including HCL Technologies and operations governance from Bank of America, we unite enterprise-grade discipline with agile software delivery.
+              </p>
+
+              <div className="pt-1 flex flex-wrap gap-3">
+                <a
+                  href="#leadership"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition-all"
                 >
-                  Start Project Discussion
-                  <Icon name="arrow-right" size={16} />
-                </Link>
+                  Meet Our Directors
+                  <Icon name="arrow-right" size={15} />
+                </a>
                 <Link
                   href="/services"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-xs sm:text-sm text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200 transition-all"
                 >
-                  Our IT Services
+                  Explore Services
                 </Link>
               </div>
             </div>
 
-            {/* Visual Workspace Image */}
+            {/* Right Column: Visual Composition with Trust Badge */}
             <div className="lg:col-span-5 relative">
-              <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 group">
+              <div className="relative rounded-2xl overflow-hidden shadow-md border border-slate-200 group bg-slate-900">
                 <img
                   src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
-                  alt="Macreel Team at Work"
-                  className="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
+                  alt="Macreel Engineering Team Collaboration"
+                  className="w-full h-72 sm:h-80 object-cover group-hover:scale-105 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
-                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-white/95 backdrop-blur-md border border-white/60 shadow-lg">
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0">
-                      <Icon name="shield" size={20} />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
+
+                <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-xl bg-white/95 backdrop-blur-md border border-white/60 shadow-sm">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-2.5">
+                      <div className="w-9 h-9 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0">
+                        <Icon name="shield" size={18} />
+                      </div>
+                      <div>
+                        <div className="text-xs font-bold text-slate-900">12+ Years in IT Excellence</div>
+                        <div className="text-[11px] text-slate-500">ISO 9001:2015 Certified Standards</div>
+                      </div>
                     </div>
-                    <div>
-                      <div className="text-sm font-bold text-slate-900">12+ Years in IT Excellence</div>
-                      <div className="text-xs text-slate-500">ISO Certified Engineering Standards</div>
-                    </div>
+                    <span className="text-[11px] font-bold text-blue-700 bg-blue-50 px-2.5 py-0.5 rounded-md border border-blue-200">
+                      Est. 2011
+                    </span>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* Stats Grid */}
-        <section className="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-6">
-          {companyInfo.stats.map((stat, idx) => (
-            <div
-              key={idx}
-              className="bg-white p-7 rounded-2xl border border-slate-200/90 text-center shadow-xs hover:shadow-md transition-shadow"
-            >
-              <div className="text-3xl sm:text-4xl font-black text-blue-600">
-                {stat.value}
-              </div>
-              <div className="mt-2 text-xs sm:text-sm font-semibold text-slate-600">
-                {stat.label}
-              </div>
-            </div>
-          ))}
-        </section>
+      {/* 2. Full-Width Soft Gray Section: Board of Directors & Leadership */}
+      <LeadershipSection />
 
-        {/* Mission & Vision with Visual Feature */}
-        <section className="mt-14 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-xs overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-5 order-2 lg:order-1 relative">
-              <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
-                <img
-                  src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
-                  alt="Macreel Leadership and Innovation"
-                  className="w-full h-80 sm:h-96 object-cover"
-                />
-              </div>
-            </div>
-            <div className="lg:col-span-7 order-1 lg:order-2 space-y-6">
-              <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200">
-                Our Purpose
-              </span>
-              <h2 className="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
-                Architecting Technology That Transforms Everyday Operations.
-              </h2>
-              <div className="space-y-4 text-sm sm:text-base text-slate-600 leading-relaxed">
-                <p>
-                  At Macreel Infosoft, our mission is to eliminate operational friction through bespoke software engineering. We believe that true digital transformation isn’t about chasing every passing trend—it is about writing rock-solid code, creating clear user experiences, and ensuring scalable system uptime.
-                </p>
-                <p>
-                  From educational campuses managing thousands of students to enterprises coordinating distributed operations, our solutions are engineered for real-world resilience.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
+      {/* 3. Full-Width Bold Royal Blue Section: Our Journey Through the Years */}
+      <JourneyTimeline />
 
-        {/* Core Values */}
-        <section className="mt-14">
-          <SectionHeading
-            badge="Our Principles"
-            title="Core Values Driving Every Sprint"
-            subtitle="Our culture is founded on engineering rigor, transparent client communication, and measurable business impact."
-          />
+      {/* 4. Full-Width Crisp White Section: What We Stand For (Editorial Stories) */}
+      <ValuesStories />
 
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
-            {companyInfo.coreValues.map((value, idx) => (
-              <div
-                key={idx}
-                className="bg-white p-8 rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-md transition-shadow"
-              >
-                <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-sm mb-4">
-                  0{idx + 1}
-                </div>
-                <h3 className="text-lg font-bold text-slate-900">
-                  {value.title}
-                </h3>
-                <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-                  {value.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
+      {/* 5. Full-Width Soft Slate Section: Noida Innovation Hub */}
+      <OfficeLocation />
 
-        <CTASection
-          title="Looking to Collaborate With Us?"
-          subtitle="Explore career opportunities or discuss a software development partnership with our leadership team."
-        />
-      </div>
+      {/* 6. Full-Width Midnight Black Section: Executive Consultation CTA */}
+      <CTASection
+        title="Looking to Collaborate With Our Leadership & Engineering Team?"
+        subtitle="Speak with Director Manish Tyagi and our enterprise architecture panel to discuss your digital transformation roadmap."
+        buttonText="Start Executive Discussion"
+        buttonLink="/enquiry"
+      />
     </main>
   );
 }
