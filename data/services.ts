@@ -87,7 +87,7 @@ export const servicesData: Service[] = [
     category: "Development",
     iconName: "web",
     badge: "Core Expertise",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/websitedevelopment.png",
     features: [
       "Modern Single Page & Server-Rendered Applications (SSR)",
       "Corporate Websites & Interactive Portals",
@@ -162,7 +162,7 @@ export const servicesData: Service[] = [
     category: "Development",
     iconName: "mobile",
     badge: "Trending",
-    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/app.jpg",
     features: [
       "Native Android Application Development (Kotlin / Java)",
       "Native iOS Application Development (Swift)",
@@ -293,14 +293,14 @@ export const servicesData: Service[] = [
   {
     id: "cloud-devops",
     slug: "cloud-solutions",
-    title: "Cloud Infrastructure & DevOps",
+    title: "DevOps & Software Deployment",
     shortDescription:
-      "Scalable cloud architecture, CI/CD automation pipelines, container orchestration, and server reliability.",
+      "Automated CI/CD pipelines, containerized staging environments, server reliability, and seamless production deployments.",
     fullDescription:
-      "Modernize your digital infrastructure with high-availability cloud solutions. We architect secure AWS, Azure, and Google Cloud hosting environments, containerize services using Docker and Kubernetes, and implement continuous integration and deployment pipelines.",
-    category: "Cloud",
-    iconName: "cloud",
-    badge: "High Availability",
+      "Support your custom software with reliable engineering workflows and automated deployment pipelines. We implement continuous integration (CI/CD), containerize applications with Docker, and configure server environments to ensure high-performance software uptime.",
+    category: "Development",
+    iconName: "code",
+    badge: "Reliable SDLC",
     image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
     features: [
       "Cloud Migration (AWS, Microsoft Azure, Google Cloud)",
@@ -370,7 +370,7 @@ export const servicesData: Service[] = [
       "Amplify your brand's online visibility and attract high-intent customers. Macreel's digital marketing team delivers holistic growth campaigns spanning technical on-page and off-page SEO, Google Ads, LinkedIn & Meta marketing campaigns, and content strategies.",
     category: "Marketing",
     iconName: "marketing",
-    image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/digitalmarketing.jpg",
     features: [
       "Search Engine Optimization (Technical, On-Page & Off-Page SEO)",
       "Pay-Per-Click Advertising (Google Search & Display Ads)",

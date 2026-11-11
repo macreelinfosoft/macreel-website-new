@@ -8,9 +8,9 @@ import { CTASection } from "@/components/common/CTASection";
 import { servicesData } from "@/data/services";
 
 export const metadata: Metadata = {
-  title: "IT Services & Solutions | Macreel Infosoft",
+  title: "Software Development Services | Macreel Infosoft",
   description:
-    "Explore Macreel Infosoft's IT services including custom software development, web applications, mobile apps, e-commerce, cloud DevOps, and digital marketing.",
+    "Explore Macreel Infosoft's custom software development services including bespoke enterprise software, web applications, mobile apps, and e-commerce solutions.",
 };
 
 export default function ServicesPage() {
@@ -22,8 +22,8 @@ export default function ServicesPage() {
         <div className="pt-6 pb-12">
           <SectionHeading
             badge="Services Portfolio"
-            title="Comprehensive IT & Software Services"
-            subtitle="Tailored digital solutions engineered to streamline enterprise processes, accelerate user adoption, and drive measurable business ROI."
+            title="Custom Software Development Services"
+            subtitle="Tailored software systems engineered to streamline enterprise processes, automate operations, and drive measurable business ROI."
           />
         </div>
 

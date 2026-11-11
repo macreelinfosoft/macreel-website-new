@@ -45,7 +45,7 @@ export const technologiesData: Technology[] = [
     name: ".NET & C#",
     category: "backend",
     categoryLabel: "Backend & Systems",
-    tagline: "Enterprise-grade, high-security backend engineering and cloud services",
+    tagline: "Enterprise-grade, high-security backend engineering and database systems",
     description:
       "A core development strength of Macreel Infosoft. We build mission-critical enterprise systems, robust REST APIs, and scalable ERP/CRM applications using Microsoft .NET Core, ASP.NET MVC, and C# with high security and transaction integrity.",
     iconName: "backend",
@@ -65,7 +65,7 @@ export const technologiesData: Technology[] = [
     benefits: [
       "Industry-leading processing benchmark and thread concurrency",
       "Native security controls against SQL Injection, XSS, and CSRF",
-      "Seamless integration with Microsoft SQL Server and Azure Cloud",
+      "Seamless integration with Microsoft SQL Server and enterprise databases",
     ],
     relatedServices: [
       { title: "Custom Software Development", slug: "custom-software-development" },
@@ -299,7 +299,7 @@ export const technologiesData: Technology[] = [
       "Dynamic schema flexibility supporting polymorphic data structures",
       "Powerful aggregation pipeline for real-time analytics and transformations",
       "Horizontal scale-out with automated replica sets and sharding",
-      "Native integration with Node.js via Mongoose ODM and MongoDB Atlas Cloud",
+      "Native integration with Node.js via Mongoose ODM and MongoDB databases",
     ],
     popularUseCases: [
       "Content Management Systems (CMS) and Dynamic Catalogs",
@@ -327,7 +327,7 @@ export const technologiesData: Technology[] = [
     categoryLabel: "Full-Stack Architectures",
     tagline: "MongoDB, Express.js, React.js & Node.js for modern full-stack web apps",
     description:
-      "The MERN stack is a premier full-stack JavaScript solution engineered by Macreel Infosoft. Combining MongoDB, Express, React, and Node.js, MERN delivers unified development speed, reactive user interfaces, and robust cloud-native API backends.",
+      "The MERN stack is a premier full-stack JavaScript solution engineered by Macreel Infosoft. Combining MongoDB, Express, React, and Node.js, MERN delivers unified development speed, reactive user interfaces, and robust web API backends.",
     iconName: "cpu",
     proficiencyLevel: "Expert",
     keyFeatures: [
@@ -337,7 +337,7 @@ export const technologiesData: Technology[] = [
       "Stateful real-time data flows with WebSockets and JWT security",
     ],
     popularUseCases: [
-      "Custom SaaS Cloud Platforms & Dashboards",
+      "Custom SaaS Platforms & Web Dashboards",
       "Interactive Social Networks & Community Forums",
       "Full-Featured E-Commerce Marketplaces",
       "Project Management & Collaborative Workflow Portals",

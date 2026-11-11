@@ -13,7 +13,7 @@ export function AchievementsSection() {
     {
       value: "650+",
       label: "Completed Projects",
-      detail: "Enterprise software, cloud apps, and mobile platforms",
+      detail: "Enterprise software, web applications, and mobile apps",
       icon: "software",
     },
     {

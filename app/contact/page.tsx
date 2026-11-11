@@ -125,7 +125,7 @@ export default function ContactPage() {
                       <option>Web Design & Development</option>
                       <option>Mobile App Development</option>
                       <option>E-Commerce Solutions</option>
-                      <option>Cloud Infrastructure & DevOps</option>
+                      <option>Enterprise ERP & Custom Systems</option>
                       <option>Enterprise CMS & HRMS</option>
                       <option>UI / UX Design</option>
                       <option>Digital Marketing & SEO</option>

@@ -11,7 +11,7 @@ export function WhyChooseUs() {
     {
       icon: "cpu",
       title: "Modern Tech Architectures",
-      desc: "Future-proof architectures built on microservices, serverless elasticity, decoupled frontends, and production-tested design patterns.",
+      desc: "Future-proof architectures built with clean code, robust database modeling, decoupled frontends, and production-tested design patterns.",
     },
     {
       icon: "users",

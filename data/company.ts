@@ -3,7 +3,7 @@ export const companyInfo = {
   fullName: "Macreel Infosoft Pvt. Ltd.",
   tagline: "Empowering Enterprises Through Digital Innovation",
   shortAbout:
-    "Macreel Infosoft is a premier IT services, custom software engineering, and technology consulting company based in Noida/Delhi-NCR, India. We empower startups, enterprises, and institutions with custom software, mobile apps, web applications, and cloud solutions.",
+    "Macreel Infosoft is a premier custom software development and technology consulting company based in Noida/Delhi-NCR, India. We empower startups, enterprises, and institutions with custom software, mobile apps, and enterprise web applications.",
   experienceYears: 12,
   completedProjects: 650,
   clientSatisfaction: 98,
@@ -47,7 +47,7 @@ export const companyInfo = {
     {
       title: "Continuous Innovation",
       description:
-        "Constantly adopting modern frameworks, cloud-native paradigms, and AI-assisted workflows.",
+        "Constantly adopting modern software frameworks, robust architectures, and scalable engineering practices.",
     },
   ],
   stats: [

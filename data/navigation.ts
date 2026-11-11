@@ -16,7 +16,7 @@ export const footerServices: NavItem[] = [
   { title: "Web Development", href: "/services/web-development" },
   { title: "Mobile App Development", href: "/services/mobile-app-development" },
   { title: "E-Commerce Solutions", href: "/services/ecommerce-solutions" },
-  { title: "Cloud Infrastructure", href: "/services/cloud-solutions" },
+  { title: "ERP & Custom Software", href: "/services/custom-software-development" },
   { title: "Enterprise Solutions & CMS", href: "/services/enterprise-solutions" },
   { title: "UI / UX Design", href: "/services/ui-ux-design" },
   { title: "Digital Marketing", href: "/services/digital-marketing" },

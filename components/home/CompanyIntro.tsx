@@ -77,7 +77,7 @@ export function CompanyIntro() {
                   <Icon name="code" size={16} />
                 </div>
                 <div className="font-bold text-sm text-slate-900">Scalable Tech</div>
-                <p className="text-xs text-slate-500 mt-1">Microsoft .NET, React, and cloud architectures built for heavy concurrency.</p>
+                <p className="text-xs text-slate-500 mt-1">Microsoft .NET, React, and robust database architectures built for heavy enterprise scale.</p>
               </div>
 
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">

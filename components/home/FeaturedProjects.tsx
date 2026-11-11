@@ -10,8 +10,8 @@ export function FeaturedProjects() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Proof of Delivery"
-          title="Featured Digital Products & Case Studies"
-          subtitle="Explore selected enterprise platforms and high-scale applications architected, developed, and maintained by Macreel Infosoft."
+          title="Featured Software Projects & Case Studies"
+          subtitle="Explore selected enterprise software platforms and custom applications architected, developed, and maintained by Macreel Infosoft."
         />
 
         <div className="mt-14 space-y-12">

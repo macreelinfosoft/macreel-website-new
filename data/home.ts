@@ -72,7 +72,7 @@ export const ourProcessSteps: ProcessStep[] = [
     title: "Plan",
     tagline: "System Architecture & Sprint Roadmap",
     description:
-      "Database schema modeling, REST API contracts, cloud infrastructure design, and milestone mapping in 2-week agile sprints.",
+      "Database schema modeling, REST API contracts, software architecture design, and milestone mapping in 2-week agile sprints.",
     image:
       "https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=600&q=80",
     deliverables: [
@@ -117,7 +117,7 @@ export const ourProcessSteps: ProcessStep[] = [
     title: "Launch",
     tagline: "Deployment, Handover & SLA Support",
     description:
-      "Load testing, security audits, managed cloud deployments, complete source code handover, and post-launch SLA monitoring.",
+      "Load testing, security audits, production deployment, complete source code handover, and post-launch SLA monitoring.",
     image:
       "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80",
     deliverables: [
@@ -139,7 +139,7 @@ export const featuredProjects: FeaturedProject[] = [
       "A centralized enterprise workforce platform handling biometric attendance, multi-tier leave approval hierarchies, automated statutory compliance, and one-click salary disbursement for 3,500+ distributed workers.",
     image:
       "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1000&q=80",
-    technologies: [".NET Core", "React.js", "SQL Server", "Azure Cloud", "REST APIs"],
+    technologies: [".NET Core", "React.js", "SQL Server", "ASP.NET MVC", "REST APIs"],
     metrics: [
       { label: "Payroll Processing Time", value: "-65%" },
       { label: "Active Employees Managed", value: "3,500+" },
@@ -226,7 +226,7 @@ export const clientTestimonials: Testimonial[] = [
   {
     id: "test-3",
     quote:
-      "As an educational foundation managing 6 campuses, we needed a modern web portal and fee processing engine that could handle heavy peak traffic without crashing. Macreel’s cloud architecture proved rock-solid.",
+      "As an educational foundation managing 6 campuses, we needed a modern web portal and fee processing engine that could handle heavy peak traffic without crashing. Macreel’s software architecture proved rock-solid.",
     clientName: "Dr. Arvind Tripathi",
     designation: "Director - Academic Administration",
     company: "Heritage Educational Institutions",
@@ -274,7 +274,7 @@ export const homeFAQItems: FAQItem[] = [
     category: "Support & SLA",
     question: "Can Macreel modernize or integrate with our existing legacy systems and databases?",
     answer:
-      "Yes. Our engineering leads have extensive experience in legacy system modernization, database migration, and building secure REST/GraphQL API wrappers around on-premise systems (.NET, SQL Server, Oracle) to connect them with modern cloud and web interfaces.",
+      "Yes. Our engineering leads have extensive experience in legacy system modernization, database migration, and building secure REST/GraphQL API wrappers around on-premise systems (.NET, SQL Server, Oracle) to connect them with modern web and mobile applications.",
   },
 ];
 

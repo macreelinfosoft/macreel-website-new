@@ -4,18 +4,18 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "Macreel Infosoft | Enterprise IT Services & Technology Solutions",
+  title: "Macreel Infosoft | Custom Software Development Company",
   description:
-    "Leading IT solutions company specializing in custom software development, web applications, mobile apps, cloud DevOps, and digital transformation.",
+    "Leading custom software development company specializing in enterprise software, web applications, mobile apps, and digital solutions.",
   keywords: [
     "Macreel Infosoft",
-    "custom software development",
-    "web development",
+    "custom software development company",
+    "enterprise software development",
+    "web application development",
     "mobile app development",
     "ASP.NET development",
     "React Next.js developers",
-    "cloud devops",
-    "Noida IT company",
+    "Noida software company",
   ],
 };
 

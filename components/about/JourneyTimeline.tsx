@@ -4,7 +4,7 @@ import { companyTimeline } from "@/data/about";
 export function JourneyTimeline() {
   const verifiedStats = [
     { value: "12+", label: "Years in IT", detail: "Continuous delivery since 2011" },
-    { value: "650+", label: "Completed Projects", detail: "Enterprise, Mobile & Cloud" },
+    { value: "650+", label: "Completed Projects", detail: "Custom Software, Web & Mobile" },
     { value: "320+", label: "Global Clients", detail: "India, UAE, US & Europe" },
     { value: "50+", label: "In-House Engineers", detail: "Full-Time Developers & Leads" },
     { value: "98%", label: "Client Retention", detail: "Predictable Delivery SLA" },

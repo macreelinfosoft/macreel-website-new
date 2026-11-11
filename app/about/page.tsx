@@ -24,7 +24,7 @@ export default function AboutPage() {
             {/* Left Column: Editorial Headline & Narrative */}
             <div className="lg:col-span-7 space-y-5">
               <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200">
-                Macreel Infosoft Pvt. Ltd. • Est. 2011 • Noida Sector 63
+                Software Development Company • Est. 2011 • Noida Sector 63
               </span>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
@@ -33,7 +33,7 @@ export default function AboutPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-                Founded in 2011 in Delhi-NCR, <strong className="text-slate-900 font-semibold">Macreel Infosoft Pvt. Ltd.</strong> is a specialized technology consulting and bespoke software engineering house headquartered in Noida Sector 63. Over 12+ years, we have architected, delivered, and scaled digital systems for 320+ enterprises and high-growth businesses.
+                Founded in 2011 in Delhi-NCR, <strong className="text-slate-900 font-semibold">Macreel Infosoft Pvt. Ltd.</strong> is a specialized custom software development company headquartered in Noida Sector 63. Over 12+ years, we have designed, engineered, and delivered business software systems for 320+ enterprises and high-growth organizations.
               </p>
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">

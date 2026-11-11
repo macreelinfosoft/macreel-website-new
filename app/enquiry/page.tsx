@@ -28,7 +28,7 @@ export default function EnquiryPage() {
     "Custom Software Development",
     "Web Application Development",
     "Mobile App Development (Android & iOS)",
-    "Enterprise Solutions & Cloud Migration",
+    "Enterprise Software & ERP Solutions",
     "E-Commerce & Digital Commerce Platforms",
     "Dedicated Engineering Team / Augmentation",
     "Software Modernization & Maintenance",

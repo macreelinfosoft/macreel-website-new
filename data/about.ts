@@ -43,7 +43,7 @@ export const directorsData: DirectorProfile[] = [
       "True software engineering is not about complexity—it is about writing clean, reliable, and scalable architectures that quietly transform how enterprises work every single day.",
     specialties: [
       "Enterprise Architecture (.NET / C#)",
-      "High-Concurrency Cloud Systems",
+      "High-Concurrency Software Architectures",
       "Software Engineering Governance",
       "Large-Scale Database Design",
     ],
@@ -87,9 +87,9 @@ export const companyTimeline: TimelineMilestone[] = [
   },
   {
     year: "2019",
-    title: "Mobile App & Cloud Expansion",
+    title: "Mobile App & Enterprise Web Expansion",
     description:
-      "Formed dedicated cross-platform mobile engineering (React Native, Android, iOS) and cloud infrastructure practices on AWS and Microsoft Azure.",
+      "Formed dedicated cross-platform mobile engineering (React Native, Android, iOS) and full-stack web application development practices.",
     metric: "350+ Projects",
   },
   {
@@ -129,7 +129,7 @@ export const companyValuesStories: CompanyValueStory[] = [
     title: "100% In-House Technical Accountability",
     tagline: "Engineered by Real Leads in Noida",
     description:
-      "We never outsource client work to unvetted third-party contractors. Every line of code, database migration, and cloud architecture is crafted in-house by full-time software engineers at our Noida development center.",
+      "We never outsource client work to unvetted third-party contractors. Every line of code, database design, and software architecture is crafted in-house by full-time software engineers at our Noida development center.",
     image:
       "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
     bulletPoints: [

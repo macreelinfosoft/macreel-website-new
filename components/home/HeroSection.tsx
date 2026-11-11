@@ -4,7 +4,13 @@ import { Icon } from "@/components/icons";
 
 export function HeroSection() {
   return (
-    <section className="w-full py-12 sm:py-16 lg:py-20 bg-slate-50/80 border-b border-slate-200/80">
+    <section
+      className="w-full py-12 sm:py-16 lg:py-10 border-b border-slate-200/80"
+      style={{
+        background:
+          "radial-gradient(circle at 75% 60%, rgba(59, 130, 246, 0.18) 0%, transparent 50%), radial-gradient(circle at 20% 20%, rgba(147, 197, 253, 0.25) 0%, transparent 40%), linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%)",
+      }}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column: Headline, Narrative & CTAs */}
@@ -12,18 +18,18 @@ export function HeroSection() {
             {/* Subtle Origin Badge */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-slate-700 border border-slate-200 shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-blue-600" />
-              <span>Macreel Infosoft Pvt. Ltd. • Est. 2011 • Noida Sector 63</span>
+              <span>Software Development Company • Est. 2011 • Noida Sector 63</span>
             </div>
 
             {/* Clean, Non-Gimmicky Headline */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
-              Enterprise Software, Web &{" "}
-              <span className="text-blue-600">Cloud Engineering.</span>
+              Custom Software &{" "}
+              <span className="text-blue-600">Web App Development.</span>
             </h1>
 
             {/* Crisp Description */}
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal max-w-2xl">
-              We architect, build, and scale mission-critical custom software, high-performance web applications, and cross-platform mobile solutions with 100% in-house engineering accountability.
+              We design, build, and scale mission-critical custom software, high-performance web applications, and mobile apps with 100% in-house software engineering accountability.
             </p>
 
             {/* Action Buttons */}
@@ -68,28 +74,12 @@ export function HeroSection() {
 
           {/* Right Column: Clean, Compact Visual Frame */}
           <div className="lg:col-span-5 relative">
-            <div className="relative rounded-2xl overflow-hidden border border-slate-200/90 bg-white shadow-lg">
+            <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+                src="/assets/hero-right.png"
                 alt="Macreel Engineering Team"
-                className="w-full h-72 sm:h-80 object-cover"
+                className="w-full object-cover animate-float"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
-
-              {/* Minimal Bottom Trust Pill */}
-              <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-xl bg-white/95 backdrop-blur-md border border-slate-200/80 shadow-sm flex items-center justify-between">
-                <div>
-                  <div className="text-xs font-bold text-slate-900">
-                    ISO 9001:2015 Certified SDLC
-                  </div>
-                  <div className="text-[11px] text-slate-500">
-                    Dedicated In-House Engineers in Noida
-                  </div>
-                </div>
-                <span className="text-[11px] font-bold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200">
-                  Verified
-                </span>
-              </div>
             </div>
           </div>
         </div>

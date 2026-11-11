@@ -26,7 +26,7 @@ export const jobOpeningsData: JobOpening[] = [
       "Extensive experience with C#, ASP.NET Core, and Entity Framework Core",
       "Solid understanding of RESTful API design, microservices, and asynchronous programming",
       "Proficiency with Microsoft SQL Server, stored procedures, indexing, and performance tuning",
-      "Familiarity with Git, CI/CD pipelines, and Azure cloud deployments",
+      "Familiarity with Git, CI/CD pipelines, and modern deployment environments",
     ],
     skills: [".NET Core", "C#", "ASP.NET MVC", "MSSQL", "Web APIs", "Azure"],
   },
@@ -125,7 +125,7 @@ export const jobOpeningsData: JobOpening[] = [
 export const careerPerks = [
   {
     title: "Cutting-Edge Tech Stack",
-    desc: "Work on live enterprise systems using .NET Core, MERN, MEAN, React Native, and Cloud DevOps.",
+    desc: "Work on live enterprise systems using .NET Core, MERN, MEAN, React Native, and modern full-stack architectures.",
   },
   {
     title: "Fast-Track Career Growth",

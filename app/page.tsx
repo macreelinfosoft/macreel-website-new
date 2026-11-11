@@ -4,7 +4,6 @@ import { CompanyIntro } from "@/components/home/CompanyIntro";
 import { ServicesOverview } from "@/components/home/ServicesOverview";
 import { ProcessSection } from "@/components/home/ProcessSection";
 import { AchievementsSection } from "@/components/home/AchievementsSection";
-import { FeaturedProjects } from "@/components/home/FeaturedProjects";
 import { IndustryDomains } from "@/components/home/IndustryDomains";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { TestimonialsSection } from "@/components/home/TestimonialsSection";

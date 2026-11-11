@@ -12,7 +12,7 @@ interface CTASectionProps {
 
 export function CTASection({
   title = "Ready to Build Your Next Digital Product?",
-  subtitle = "Partner with Macreel Infosoft's expert software engineers, cloud architects, and digital strategists to transform your business vision into reality.",
+  subtitle = "Partner with Macreel Infosoft's expert software engineers, developers, and system architects to transform your business vision into reality.",
   buttonText = "Schedule a Free Consultation",
   buttonLink = "/contact",
   fullWidth = true,

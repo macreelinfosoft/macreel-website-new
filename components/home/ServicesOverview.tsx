@@ -10,8 +10,8 @@ export function ServicesOverview() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="What We Do"
-          title="Enterprise IT & Digital Services"
-          subtitle="From bespoke enterprise platforms to consumer-facing mobile apps, we design, develop, and scale digital systems tailored to your growth goals."
+          title="Software Development Services"
+          subtitle="From bespoke enterprise platforms to robust web applications and mobile apps, we design, develop, and deliver high-performance software tailored to your business needs."
         />
 
         <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
