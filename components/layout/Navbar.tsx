@@ -5,12 +5,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Icon } from "@/components/icons";
 import { servicesData } from "@/data/services";
-import { technologiesData } from "@/data/technologies";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
-  const [technologiesOpen, setTechnologiesOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
 
@@ -27,7 +25,6 @@ export function Navbar() {
     setPrevPathname(pathname);
     setIsOpen(false);
     setServicesOpen(false);
-    setTechnologiesOpen(false);
   }
 
   return (
@@ -136,60 +133,15 @@ export function Navbar() {
               )}
             </div>
 
-            {/* Technologies Dropdown */}
-            <div
-              className="relative group"
-              onMouseEnter={() => setTechnologiesOpen(true)}
-              onMouseLeave={() => setTechnologiesOpen(false)}
+            <Link
+              href="/technologies"
+              className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname.startsWith("/technologies")
+                ? "text-blue-600 bg-blue-50/60"
+                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                }`}
             >
-              <Link
-                href="/technologies"
-                className={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname.startsWith("/technologies")
-                  ? "text-blue-600 bg-blue-50/60"
-                  : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
-                  }`}
-              >
-                Technologies
-                <Icon
-                  name="chevron-down"
-                  size={14}
-                  className={`transition-transform duration-200 ${technologiesOpen ? "rotate-180" : ""
-                    }`}
-                />
-              </Link>
-
-              {/* Technologies Dropdown Panel */}
-              {technologiesOpen && (
-                <div className="absolute top-full -left-20 w-[520px] bg-white rounded-2xl shadow-xl border border-slate-100 p-4 grid grid-cols-2 gap-2 transition-all animate-in fade-in slide-in-from-top-2 duration-150">
-                  <div className="col-span-2 pb-2 border-b border-slate-100 flex items-center justify-between">
-                    <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                      Technologies & Tech Stacks
-                    </span>
-                    <Link
-                      href="/technologies"
-                      className="text-xs font-semibold text-blue-600 hover:underline flex items-center gap-1"
-                    >
-                      View All
-                      <Icon name="arrow-right" size={12} />
-                    </Link>
-                  </div>
-                  {technologiesData.map((tech) => (
-                    <Link
-                      key={tech.id}
-                      href={`/technologies/${tech.slug}`}
-                      className="p-2 rounded-xl hover:bg-slate-50 transition-all flex items-center gap-2.5 group/item border border-transparent hover:border-slate-100"
-                    >
-                      <div className="w-7 h-7 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 group-hover/item:bg-indigo-600 group-hover/item:text-white transition-colors">
-                        <Icon name={tech.iconName} size={15} />
-                      </div>
-                      <span className="font-semibold text-xs text-slate-900 group-hover/item:text-indigo-600 transition-colors">
-                        {tech.name}
-                      </span>
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
+              Technologies
+            </Link>
 
             <Link
               href="/blog"
@@ -277,25 +229,12 @@ export function Navbar() {
               ))}
             </div>
           </div>
-          <div className="space-y-1">
-            <Link
-              href="/technologies"
-              className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50"
-            >
-              Technologies
-            </Link>
-            <div className="pl-4 space-y-1">
-              {technologiesData.slice(0, 6).map((t) => (
-                <Link
-                  key={t.id}
-                  href={`/technologies/${t.slug}`}
-                  className="block px-3 py-1 text-xs text-slate-600 hover:text-blue-600"
-                >
-                  {t.name}
-                </Link>
-              ))}
-            </div>
-          </div>
+          <Link
+            href="/technologies"
+            className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50"
+          >
+            Technologies
+          </Link>
           <Link
             href="/blog"
             className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50"
