@@ -192,6 +192,16 @@ export function Navbar() {
             </div>
 
             <Link
+              href="/blog"
+              className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname === "/blog"
+                ? "text-blue-600 bg-blue-50/60"
+                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                }`}
+            >
+              Blog
+            </Link>
+
+            <Link
               href="/careers"
               className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname === "/careers"
                 ? "text-blue-600 bg-blue-50/60"
@@ -286,6 +296,12 @@ export function Navbar() {
               ))}
             </div>
           </div>
+          <Link
+            href="/blog"
+            className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50"
+          >
+            Blog
+          </Link>
           <Link
             href="/careers"
             className="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-800 hover:bg-slate-50"

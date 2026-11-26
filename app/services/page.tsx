@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 
 export default function ServicesPage() {
   return (
-    <main className="min-h-screen bg-slate-50 py-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-slate-50 pt-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
         <Breadcrumb items={[{ label: "Services" }]} />
 
         <div className="pt-6 pb-12">
@@ -29,9 +29,11 @@ export default function ServicesPage() {
 
         {/* Services List with Images */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {servicesData.map((service) => (
+          {servicesData.map((service, idx) => (
             <div
               key={service.id}
+              data-aos="fade-up"
+              data-aos-delay={(idx % 3) * 100}
               className="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1.5"
             >
               <div>
@@ -114,12 +116,12 @@ export default function ServicesPage() {
             </div>
           ))}
         </div>
-
-        <CTASection
-          title="Looking for a Custom Software Solution?"
-          subtitle="Speak with our solutions architects to design an architecture that matches your business objectives."
-        />
       </div>
+
+      <CTASection
+        title="Looking for a Custom Software Solution?"
+        subtitle="Speak with our solutions architects to design an architecture that matches your business objectives."
+      />
     </main>
   );
 }

@@ -42,8 +42,8 @@ export default async function TechnologyDetailPage({
   }
 
   return (
-    <main className="min-h-screen bg-slate-50 py-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-slate-50 pt-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
         <Breadcrumb
           items={[
             { label: "Technologies", href: "/technologies" },
@@ -90,7 +90,7 @@ export default async function TechnologyDetailPage({
         </section>
 
         {/* Core Capabilities and Common Use Cases */}
-        <section className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <section data-aos="fade-up" className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Key Capabilities */}
           <div className="bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
             <h2 className="text-xl font-extrabold text-slate-900 mb-5 flex items-center gap-2">
@@ -156,14 +156,14 @@ export default async function TechnologyDetailPage({
             </div>
           </section>
         )}
-
-        <CTASection
-          title={`Looking to Build with ${tech.name}?`}
-          subtitle="Connect with our solutions team to discuss your project requirements and technical specifications."
-          buttonText="Start Project Enquiry"
-          buttonLink={`/enquiry?service=${encodeURIComponent(tech.name)}`}
-        />
       </div>
+
+      <CTASection
+        title={`Looking to Build with ${tech.name}?`}
+        subtitle="Connect with our solutions team to discuss your project requirements and technical specifications."
+        buttonText="Start Project Enquiry"
+        buttonLink={`/enquiry?service=${encodeURIComponent(tech.name)}`}
+      />
     </main>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { AOSInit } from "@/components/common/AOSInit";
 
 export const metadata: Metadata = {
   title: "Macreel Infosoft | Custom Software Development Company",
@@ -27,6 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body className="min-h-screen flex flex-col bg-slate-50 text-slate-900 antialiased font-sans">
+        <AOSInit />
         <Navbar />
         <div className="flex-1">{children}</div>
         <Footer />

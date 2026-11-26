@@ -428,143 +428,143 @@ export const servicesData: Service[] = [
       },
     ],
   },
-  {
-    id: "ui-ux",
-    slug: "ui-ux-design",
-    title: "UI / UX Design & Prototyping",
-    shortDescription:
-      "Human-centered user experience research, design systems, wireframes, and interactive product prototypes.",
-    fullDescription:
-      "Great software begins with intuitive design. We design seamless user journeys and accessible interfaces that simplify complex workflows. Our UI/UX designers create design systems in Figma that your developers and users will love.",
-    category: "Design",
-    iconName: "design",
-    badge: "Creative Lab",
-    image: "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80",
-    features: [
-      "User Experience (UX) Research & Personas",
-      "Information Architecture & Wireframing",
-      "High-Fidelity UI Design in Figma",
-      "Interactive Clickable Prototypes",
-      "Comprehensive Design Systems & Component Libraries",
-      "Usability Testing & Design Audits",
-    ],
-    technologies: [
-      "Figma",
-      "Adobe XD",
-      "FigJam",
-      "Tailwind Design System",
-      "Zeplin",
-    ],
-    benefits: [
-      "Reduced development rework through validated design prototypes",
-      "Intuitive layouts resulting in higher adoption rates and lower churn",
-      "Consistent brand aesthetic across all digital touchpoints",
-      "Developer-ready Figma specs with tokens and exportable assets",
-    ],
-    deliverables: [
-      "Interactive Figma Prototype",
-      "Design System with Tokens, Typography, and Components",
-      "UX Research & User Journey Maps",
-      "Exportable SVG/WebP Assets for Engineers",
-    ],
-    process: [
-      {
-        step: "01",
-        title: "User Research",
-        description: "Understanding user behavior, pain points, and product goals.",
-      },
-      {
-        step: "02",
-        title: "Information Architecture",
-        description: "Defining site maps, screen hierarchies, and low-fidelity wireframes.",
-      },
-      {
-        step: "03",
-        title: "Visual Design",
-        description: "Crafting beautiful, accessible color schemes, typography, and UI elements.",
-      },
-      {
-        step: "04",
-        title: "Design Handoff",
-        description: "Organizing Figma components and tokens for seamless developer implementation.",
-      },
-    ],
-    faqs: [
-      {
-        question: "Can we review and test the designs before coding begins?",
-        answer:
-          "Yes, we deliver interactive clickable Figma prototypes so you can click through every flow and experience the exact look and feel before any development starts.",
-      },
-    ],
-  },
-  {
-    id: "enterprise-cms",
-    slug: "enterprise-solutions",
-    title: "Enterprise Solutions & Macreel CMS",
-    shortDescription:
-      "Specialized enterprise solutions including Macreel CMS, smart HRMS, payroll, attendance, and governance tools.",
-    fullDescription:
-      "Macreel has engineered specialized enterprise products and frameworks including Macreel CMS / Employee Hub, smart payroll engines, attendance biometrics, and vertical solutions for healthcare, education, and government governance.",
-    category: "Enterprise",
-    iconName: "enterprise",
-    badge: "Proprietary Product",
-    image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
-    features: [
-      "Macreel CMS & Employee Hub Integration",
-      "Smart Payroll & Automated Tax Compliance",
-      "Biometric Attendance & Leave Management",
-      "Role-Based Access Control & Audit Trails",
-      "Education & Student Information Portals",
-      "Healthcare Records & Patient Workflow Systems",
-    ],
-    technologies: [
-      "ASP.NET Core",
-      "Angular",
-      "Microsoft SQL Server",
-      "Node.js",
-      "Docker",
-    ],
-    benefits: [
-      "Eliminate repetitive manual paperwork and payroll errors",
-      "Centralized employee directory and records management",
-      "Instant real-time business reports and analytics",
-      "Customizable to your organization's specific HR and operational policies",
-    ],
-    deliverables: [
-      "Customized Enterprise Software Deployment",
-      "Database setup with high encryption",
-      "Staff onboarding training sessions",
-      "Annual maintenance contract & dedicated support desk",
-    ],
-    process: [
-      {
-        step: "01",
-        title: "Policy Alignment",
-        description: "Mapping your organizational HR, payroll, or governance workflows.",
-      },
-      {
-        step: "02",
-        title: "Customization & Setup",
-        description: "Configuring the enterprise engine with custom fields, branding, and approval chains.",
-      },
-      {
-        step: "03",
-        title: "Pilot Testing",
-        description: "Running a parallel pilot with actual departmental data to ensure accuracy.",
-      },
-      {
-        step: "04",
-        title: "Enterprise Rollout",
-        description: "Full staff rollout, documentation, and continuous technical maintenance.",
-      },
-    ],
-    faqs: [
-      {
-        question: "Can Macreel CMS be customized for our company's unique leave and salary rules?",
-        answer:
-          "Yes, Macreel CMS is built with highly flexible rule engines that can be customized to match any company's specific shift patterns, leave types, deductions, and organizational structure.",
-      },
-    ],
-  },
+  // {
+  //   id: "ui-ux",
+  //   slug: "ui-ux-design",
+  //   title: "UI / UX Design & Prototyping",
+  //   shortDescription:
+  //     "Human-centered user experience research, design systems, wireframes, and interactive product prototypes.",
+  //   fullDescription:
+  //     "Great software begins with intuitive design. We design seamless user journeys and accessible interfaces that simplify complex workflows. Our UI/UX designers create design systems in Figma that your developers and users will love.",
+  //   category: "Design",
+  //   iconName: "design",
+  //   badge: "Creative Lab",
+  //   image: "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80",
+  //   features: [
+  //     "User Experience (UX) Research & Personas",
+  //     "Information Architecture & Wireframing",
+  //     "High-Fidelity UI Design in Figma",
+  //     "Interactive Clickable Prototypes",
+  //     "Comprehensive Design Systems & Component Libraries",
+  //     "Usability Testing & Design Audits",
+  //   ],
+  //   technologies: [
+  //     "Figma",
+  //     "Adobe XD",
+  //     "FigJam",
+  //     "Tailwind Design System",
+  //     "Zeplin",
+  //   ],
+  //   benefits: [
+  //     "Reduced development rework through validated design prototypes",
+  //     "Intuitive layouts resulting in higher adoption rates and lower churn",
+  //     "Consistent brand aesthetic across all digital touchpoints",
+  //     "Developer-ready Figma specs with tokens and exportable assets",
+  //   ],
+  //   deliverables: [
+  //     "Interactive Figma Prototype",
+  //     "Design System with Tokens, Typography, and Components",
+  //     "UX Research & User Journey Maps",
+  //     "Exportable SVG/WebP Assets for Engineers",
+  //   ],
+  //   process: [
+  //     {
+  //       step: "01",
+  //       title: "User Research",
+  //       description: "Understanding user behavior, pain points, and product goals.",
+  //     },
+  //     {
+  //       step: "02",
+  //       title: "Information Architecture",
+  //       description: "Defining site maps, screen hierarchies, and low-fidelity wireframes.",
+  //     },
+  //     {
+  //       step: "03",
+  //       title: "Visual Design",
+  //       description: "Crafting beautiful, accessible color schemes, typography, and UI elements.",
+  //     },
+  //     {
+  //       step: "04",
+  //       title: "Design Handoff",
+  //       description: "Organizing Figma components and tokens for seamless developer implementation.",
+  //     },
+  //   ],
+  //   faqs: [
+  //     {
+  //       question: "Can we review and test the designs before coding begins?",
+  //       answer:
+  //         "Yes, we deliver interactive clickable Figma prototypes so you can click through every flow and experience the exact look and feel before any development starts.",
+  //     },
+  //   ],
+  // },
+  // {
+  //   id: "enterprise-cms",
+  //   slug: "enterprise-solutions",
+  //   title: "Enterprise Solutions & Macreel CMS",
+  //   shortDescription:
+  //     "Specialized enterprise solutions including Macreel CMS, smart HRMS, payroll, attendance, and governance tools.",
+  //   fullDescription:
+  //     "Macreel has engineered specialized enterprise products and frameworks including Macreel CMS / Employee Hub, smart payroll engines, attendance biometrics, and vertical solutions for healthcare, education, and government governance.",
+  //   category: "Enterprise",
+  //   iconName: "enterprise",
+  //   badge: "Proprietary Product",
+  //   image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
+  //   features: [
+  //     "Macreel CMS & Employee Hub Integration",
+  //     "Smart Payroll & Automated Tax Compliance",
+  //     "Biometric Attendance & Leave Management",
+  //     "Role-Based Access Control & Audit Trails",
+  //     "Education & Student Information Portals",
+  //     "Healthcare Records & Patient Workflow Systems",
+  //   ],
+  //   technologies: [
+  //     "ASP.NET Core",
+  //     "Angular",
+  //     "Microsoft SQL Server",
+  //     "Node.js",
+  //     "Docker",
+  //   ],
+  //   benefits: [
+  //     "Eliminate repetitive manual paperwork and payroll errors",
+  //     "Centralized employee directory and records management",
+  //     "Instant real-time business reports and analytics",
+  //     "Customizable to your organization's specific HR and operational policies",
+  //   ],
+  //   deliverables: [
+  //     "Customized Enterprise Software Deployment",
+  //     "Database setup with high encryption",
+  //     "Staff onboarding training sessions",
+  //     "Annual maintenance contract & dedicated support desk",
+  //   ],
+  //   process: [
+  //     {
+  //       step: "01",
+  //       title: "Policy Alignment",
+  //       description: "Mapping your organizational HR, payroll, or governance workflows.",
+  //     },
+  //     {
+  //       step: "02",
+  //       title: "Customization & Setup",
+  //       description: "Configuring the enterprise engine with custom fields, branding, and approval chains.",
+  //     },
+  //     {
+  //       step: "03",
+  //       title: "Pilot Testing",
+  //       description: "Running a parallel pilot with actual departmental data to ensure accuracy.",
+  //     },
+  //     {
+  //       step: "04",
+  //       title: "Enterprise Rollout",
+  //       description: "Full staff rollout, documentation, and continuous technical maintenance.",
+  //     },
+  //   ],
+  //   faqs: [
+  //     {
+  //       question: "Can Macreel CMS be customized for our company's unique leave and salary rules?",
+  //       answer:
+  //         "Yes, Macreel CMS is built with highly flexible rule engines that can be customized to match any company's specific shift patterns, leave types, deductions, and organizational structure.",
+  //     },
+  //   ],
+  // },
 ];
 

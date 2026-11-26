@@ -24,8 +24,8 @@ const categoryKeys: TechCategory[] = [
 
 export default function TechnologiesPage() {
   return (
-    <main className="min-h-screen bg-slate-50 py-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-slate-50 pt-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
         <Breadcrumb items={[{ label: "Technologies" }]} />
 
         <div className="pt-6 pb-12">
@@ -42,7 +42,7 @@ export default function TechnologiesPage() {
             const items = technologiesData.filter((t) => t.category === catKey);
             if (items.length === 0) return null;
             return (
-              <section key={catKey} className="space-y-6">
+              <section key={catKey} data-aos="fade-up" className="space-y-6">
                 <div className="flex items-center gap-3 border-b border-slate-200/80 pb-4">
                   <span className="w-3 h-3 rounded-full bg-blue-600" />
                   <h2 className="text-xl sm:text-2xl font-black text-slate-900">
@@ -54,9 +54,11 @@ export default function TechnologiesPage() {
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  {items.map((tech) => (
+                  {items.map((tech, idx) => (
                     <div
                       key={tech.id}
+                      data-aos="fade-up"
+                      data-aos-delay={(idx % 3) * 100}
                       className="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-xs hover:shadow-lg transition-all duration-200 flex flex-col justify-between group hover:-translate-y-1"
                     >
                       <div>
@@ -116,14 +118,14 @@ export default function TechnologiesPage() {
             );
           })}
         </div>
-
-        <CTASection
-          title="Need Architecture Advisory on Your Tech Stack?"
-          subtitle="Our engineering leads will evaluate your product requirements and recommend the optimal technology stack."
-          buttonText="Start Project Enquiry"
-          buttonLink="/enquiry"
-        />
       </div>
+
+      <CTASection
+        title="Need Architecture Advisory on Your Tech Stack?"
+        subtitle="Our engineering leads will evaluate your product requirements and recommend the optimal technology stack."
+        buttonText="Start Project Enquiry"
+        buttonLink="/enquiry"
+      />
     </main>
   );
 }

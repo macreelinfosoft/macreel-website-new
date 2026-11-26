@@ -8,6 +8,7 @@ import { IndustryDomains } from "@/components/home/IndustryDomains";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { FAQSection } from "@/components/home/FAQSection";
+import { BlogSection } from "@/components/home/BlogSection";
 import { CTASection } from "@/components/common/CTASection";
 
 export default function HomePage() {
@@ -17,39 +18,62 @@ export default function HomePage() {
       <HeroSection />
 
       {/* 2. Clear Company Introduction */}
-      <CompanyIntro />
+      <div data-aos="fade-up">
+        <CompanyIntro />
+      </div>
 
       {/* 3. Main Services Overview */}
-      <ServicesOverview />
+      <div data-aos="fade-up">
+        <ServicesOverview />
+      </div>
 
       {/* 4. Our Process: Discover → Plan → Design → Develop → Launch */}
-      <ProcessSection />
+      <div data-aos="fade-up">
+        <ProcessSection />
+      </div>
 
       {/* 5. Our Achievements: Verified Numbers */}
-      <AchievementsSection />
+      <div data-aos="fade-up">
+        <AchievementsSection />
+      </div>
 
       {/* 6. Featured Projects / Case Studies */}
       {/* <FeaturedProjects /> */}
 
       {/* 7. Industry Domains & Solutions */}
-      <IndustryDomains />
+      <div data-aos="fade-up">
+        <IndustryDomains />
+      </div>
 
       {/* 8. Why Choose Us */}
-      <WhyChooseUs />
+      <div data-aos="fade-up">
+        <WhyChooseUs />
+      </div>
 
       {/* 9. Client Testimonials */}
-      <TestimonialsSection />
+      <div data-aos="fade-up">
+        <TestimonialsSection />
+      </div>
 
       {/* 10. Frequently Asked Questions */}
-      <FAQSection />
+      <div data-aos="fade-up">
+        <FAQSection />
+      </div>
 
-      {/* 11. Strong Enquiry CTA */}
-      <CTASection
-        title="Ready to Build Your Enterprise Digital Solution?"
-        subtitle="Connect directly with our senior software architects to review your technical specifications under NDA."
-        buttonText="Request Project Proposal"
-        buttonLink="/enquiry"
-      />
+      {/* 11. Engineering Blog */}
+      <div data-aos="fade-up">
+        <BlogSection />
+      </div>
+
+      {/* 12. Strong Enquiry CTA */}
+      <div data-aos="fade-up">
+        <CTASection
+          title="Ready to Build Your Enterprise Digital Solution?"
+          subtitle="Connect directly with our senior software architects to review your technical specifications under NDA."
+          buttonText="Request Project Proposal"
+          buttonLink="/enquiry"
+        />
+      </div>
     </main>
   );
 }

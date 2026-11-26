@@ -90,24 +90,34 @@ export default function AboutPage() {
       </section>
 
       {/* 2. Full-Width Soft Gray Section: Board of Directors & Leadership */}
-      <LeadershipSection />
+      <div data-aos="fade-up">
+        <LeadershipSection />
+      </div>
 
       {/* 3. Full-Width Bold Royal Blue Section: Our Journey Through the Years */}
-      <JourneyTimeline />
+      <div data-aos="fade-up">
+        <JourneyTimeline />
+      </div>
 
       {/* 4. Full-Width Crisp White Section: What We Stand For (Editorial Stories) */}
-      <ValuesStories />
+      <div data-aos="fade-up">
+        <ValuesStories />
+      </div>
 
       {/* 5. Full-Width Soft Slate Section: Noida Innovation Hub */}
-      <OfficeLocation />
+      <div data-aos="fade-up">
+        <OfficeLocation />
+      </div>
 
       {/* 6. Full-Width Midnight Black Section: Executive Consultation CTA */}
-      <CTASection
-        title="Looking to Collaborate With Our Leadership & Engineering Team?"
-        subtitle="Speak with Director Manish Tyagi and our enterprise architecture panel to discuss your digital transformation roadmap."
-        buttonText="Start Executive Discussion"
-        buttonLink="/enquiry"
-      />
+      <div data-aos="fade-up">
+        <CTASection
+          title="Looking to Collaborate With Our Leadership & Engineering Team?"
+          subtitle="Speak with Director Manish Tyagi and our enterprise architecture panel to discuss your digital transformation roadmap."
+          buttonText="Start Executive Discussion"
+          buttonLink="/enquiry"
+        />
+      </div>
     </main>
   );
 }

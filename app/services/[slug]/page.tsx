@@ -42,8 +42,8 @@ export default async function ServiceDetailPage({
   }
 
   return (
-    <main className="min-h-screen bg-slate-50 py-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-slate-50 pt-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
         <Breadcrumb
           items={[
             { label: "Services", href: "/services" },
@@ -111,7 +111,7 @@ export default async function ServiceDetailPage({
         </section>
 
         {/* Capabilities and Benefits */}
-        <section className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <section data-aos="fade-up" className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Capabilities */}
           <div className="bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
             <div className="flex items-center gap-2 text-blue-600 font-bold text-xs uppercase tracking-wider mb-2">
@@ -156,7 +156,7 @@ export default async function ServiceDetailPage({
         </section>
 
         {/* Associated Technologies */}
-        <section className="mt-12 bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
+        <section data-aos="fade-up" className="mt-12 bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
           <div className="flex items-center gap-2 text-blue-600 font-bold text-xs uppercase tracking-wider mb-2">
             <Icon name="code" size={16} />
             Tech Stack
@@ -180,7 +180,7 @@ export default async function ServiceDetailPage({
         </section>
 
         {/* Execution Process Steps */}
-        <section className="mt-12 bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
+        <section data-aos="fade-up" className="mt-12 bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
               Methodology
@@ -212,7 +212,7 @@ export default async function ServiceDetailPage({
 
         {/* FAQs */}
         {service.faqs && service.faqs.length > 0 && (
-          <section className="mt-12 bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
+          <section data-aos="fade-up" className="mt-12 bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
             <h2 className="text-2xl font-extrabold text-slate-900 mb-6">
               Frequently Asked Questions
             </h2>
@@ -233,12 +233,12 @@ export default async function ServiceDetailPage({
             </div>
           </section>
         )}
-
-        <CTASection
-          title={`Start Your ${service.title} Project`}
-          subtitle="Get in touch with Macreel's senior engineering team to discuss scope, timeline, and an accurate estimate."
-        />
       </div>
+
+      <CTASection
+        title={`Start Your ${service.title} Project`}
+        subtitle="Get in touch with Macreel's senior engineering team to discuss scope, timeline, and an accurate estimate."
+      />
     </main>
   );
 }

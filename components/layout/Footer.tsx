@@ -72,7 +72,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-2 text-xs">
               {footerServices.map((item) => (
-                <li key={item.href}>
+                <li key={`${item.href}-${item.title}`}>
                   <Link
                     href={item.href}
                     className="hover:text-white transition-colors inline-block"

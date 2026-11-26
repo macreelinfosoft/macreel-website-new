@@ -55,7 +55,7 @@ export default function InterviewSchedulePage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div data-aos="fade-up" className="grid grid-cols-1 lg:grid-cols-12 gap-10">
           {/* Scheduling Form */}
           <div className="lg:col-span-8 bg-white p-8 sm:p-10 rounded-3xl border border-slate-200/90 shadow-xs">
             {scheduled ? (

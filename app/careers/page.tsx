@@ -96,7 +96,7 @@ export default function CareersPage() {
         </section>
 
         {/* Why Work With Us */}
-        <section className="mt-14">
+        <section data-aos="fade-up" className="mt-14">
           <SectionHeading
             badge="Culture & Perks"
             title="Why Engineers Love Working at Macreel"
@@ -122,7 +122,7 @@ export default function CareersPage() {
         </section>
 
         {/* Current Job Openings */}
-        <section id="openings" className="mt-20 scroll-mt-24">
+        <section id="openings" data-aos="fade-up" className="mt-20 scroll-mt-24">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-6 mb-8">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-blue-600">

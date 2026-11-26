@@ -49,6 +49,20 @@ export interface IndustryDomain {
   solutions: string[];
 }
 
+export interface BlogPost {
+  id: string;
+  title: string;
+  excerpt: string;
+  fullText: string;
+  category: string;
+  publishedAt: string;
+  readTime: string;
+  image: string;
+  authorName: string;
+  authorRole: string;
+  tags: string[];
+}
+
 // 1. Our Process: Discover → Plan → Design → Develop → Launch (with visual imagery)
 export const ourProcessSteps: ProcessStep[] = [
   {
@@ -327,5 +341,54 @@ export const industryDomains: IndustryDomain[] = [
       "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=800&q=80",
     description: "Secure transaction processing, KYC verification, credit scoring, and client dashboards.",
     solutions: ["Audit Trail Systems", "Loan Origination Portals", "Payment Integration"],
+  },
+];
+
+// 6. Latest Engineering Blog Posts
+export const homeBlogPosts: BlogPost[] = [
+  {
+    id: "blog-1",
+    title: "Modernizing Legacy ERP Systems Without Disrupting Operations",
+    excerpt:
+      "How engineering teams transition monolithic ERP platforms to modular architectures using phased rollouts and clean API layers.",
+    fullText:
+      "Replacing an entire ERP in a single cutover carries high operational risk. By placing a versioned REST API layer in front of legacy databases and migrating one domain at a time—such as inventory, invoicing, or HR—enterprises can modernize user interfaces and reporting without halting daily business workflows.",
+    category: "Enterprise Systems",
+    publishedAt: "Nov 12, 2026",
+    readTime: "5 min read",
+    image: "/assets/phase.jpg",
+    authorName: "Manish Kumar",
+    authorRole: "Principal Software Architect",
+    tags: ["ERP Modernization", ".NET Core", "API Design"],
+  },
+  {
+    id: "blog-2",
+    title: "Designing High-Performance Web Portals With Next.js & React",
+    excerpt:
+      "Practical patterns for building fast, role-aware customer and internal portals using server rendering and strict TypeScript contracts.",
+    fullText:
+      "Enterprise portals must handle complex forms, role-based permissions, and large data tables without feeling sluggish. Pairing Next.js App Router with strongly typed TypeScript schemas keeps initial page loads fast while isolating interactive dashboards into clean, reusable client components.",
+    category: "Web Engineering",
+    publishedAt: "Nov 04, 2026",
+    readTime: "4 min read",
+    image: "/assets/websitedevelopment.png",
+    authorName: "Priyanka Sharma",
+    authorRole: "Lead Frontend Engineer",
+    tags: ["Next.js", "React", "TypeScript"],
+  },
+  {
+    id: "blog-3",
+    title: "Native vs. Cross-Platform Mobile Apps: A Practical Guide",
+    excerpt:
+      "A clear framework for deciding between React Native and native iOS/Android builds based on hardware needs and long-term maintenance.",
+    fullText:
+      "For most B2B field-service tools, customer portals, and e-commerce apps, React Native lets one engineering team share business logic across iOS and Android. Dedicated Swift or Kotlin builds remain ideal when low-latency hardware telemetry or intensive background processing is required.",
+    category: "Mobile Apps",
+    publishedAt: "Oct 22, 2026",
+    readTime: "6 min read",
+    image: "/assets/app.jpg",
+    authorName: "Manish Kumar",
+    authorRole: "Principal Software Architect",
+    tags: ["React Native", "Android", "iOS"],
   },
 ];
