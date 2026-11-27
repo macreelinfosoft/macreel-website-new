@@ -89,7 +89,7 @@ export function BlogSection() {
         <div className="mt-12 text-center">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs sm:text-sm text-slate-800 bg-slate-50 hover:bg-slate-100 border border-slate-200 shadow-xs transition-all"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-bold text-xs sm:text-sm text-slate-800 bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-colors"
           >
             View All Blog Articles
             <Icon name="arrow-right" size={14} />

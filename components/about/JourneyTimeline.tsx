@@ -11,99 +11,91 @@ export function JourneyTimeline() {
   ];
 
   return (
-    <section className="w-full py-24 bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white relative overflow-hidden">
-      {/* Decorative architectural background graphics & ambient glow */}
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600/15 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-950/40 rounded-full blur-3xl pointer-events-none" />
+    <section className="w-full py-20 sm:py-24 bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:28px_28px] opacity-15 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="inline-block px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest bg-white/15 text-white backdrop-blur-md border border-white/25 mb-4">
-            Milestones & Heritage
-          </span>
-          <h2 className="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+        <div className="text-center max-w-3xl mx-auto mb-14">
+          <p className="text-xs font-bold uppercase tracking-widest text-blue-400 mb-3">
+            Milestones &amp; Heritage
+          </p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
             Our Journey Through the Years
           </h2>
-          <p className="mt-4 text-base sm:text-lg text-blue-100 leading-relaxed font-light">
-            From our founding in Delhi-NCR in 2011 to becoming an ISO 9001:2015 certified software development powerhouse trusted by 320+ organizations worldwide.
+          <p className="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+            From our founding in Delhi-NCR in 2011 to becoming an ISO 9001:2015 certified software development partner trusted by 320+ organizations worldwide.
           </p>
         </div>
 
-        {/* Full-Bleed Signature Numbers Bar */}
-        <div className="grid grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-6 mb-20">
+        {/* Divider-Separated Metrics Bar (No Box Grid) */}
+        <div className="grid grid-cols-2 lg:grid-cols-5 border-y border-white/15 divide-y lg:divide-y-0 lg:divide-x divide-white/15 mb-16">
           {verifiedStats.map((stat, idx) => (
             <div
               key={idx}
-              className={`p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 text-center transition-all hover:bg-white/15 ${
+              className={`py-6 lg:px-6 text-center ${
                 idx === 4 ? "col-span-2 lg:col-span-1" : ""
               }`}
             >
-              <div className="text-3xl sm:text-5xl font-black font-mono tracking-tight text-white">
+              <div className="text-3xl sm:text-4xl font-black font-mono text-white">
                 {stat.value}
               </div>
-              <div className="text-sm font-bold text-blue-100 mt-2">
+              <div className="text-sm font-bold text-blue-300 mt-1.5">
                 {stat.label}
               </div>
-              <div className="text-xs text-blue-200/80 mt-1">
-                {stat.detail}
-              </div>
+              <div className="text-xs text-slate-400 mt-0.5">{stat.detail}</div>
             </div>
           ))}
         </div>
 
-        {/* Editorial Timeline Flow (No nested cards - clean flowing milestones) */}
+        {/* Clean Editorial Timeline */}
         <div className="max-w-4xl mx-auto">
-          <div className="border-t border-white/20 pt-12">
-            <h3 className="text-xl font-bold text-center text-blue-100 mb-12 tracking-wide uppercase text-xs">
-              Chronological Growth & Evolution
-            </h3>
+          <h3 className="text-xs font-bold text-center text-blue-300 mb-10 tracking-widest uppercase">
+            Chronological Growth &amp; Evolution
+          </h3>
 
-            <div className="space-y-8 relative before:absolute before:inset-0 before:left-4 sm:before:left-1/2 before:w-0.5 before:bg-white/25 before:-translate-x-1/2">
-              {companyTimeline.map((item, idx) => {
-                const isEven = idx % 2 === 0;
-                return (
+          <div className="space-y-8 relative before:absolute before:inset-0 before:left-4 sm:before:left-1/2 before:w-px before:bg-white/20 before:-translate-x-1/2">
+            {companyTimeline.map((item, idx) => {
+              const isEven = idx % 2 === 0;
+              return (
+                <div
+                  key={idx}
+                  className={`relative flex flex-col sm:flex-row items-start sm:items-center ${
+                    isEven ? "sm:flex-row-reverse" : ""
+                  }`}
+                >
+                  <div className="absolute left-4 sm:left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-blue-500 ring-4 ring-slate-900 z-10" />
+
                   <div
-                    key={idx}
-                    className={`relative flex flex-col sm:flex-row items-start sm:items-center ${
-                      isEven ? "sm:flex-row-reverse" : ""
-                    } group`}
+                    className={`ml-10 sm:ml-0 sm:w-1/2 ${
+                      isEven ? "sm:pl-10 text-left" : "sm:pr-10 sm:text-right text-left"
+                    }`}
                   >
-                    {/* Center Node Indicator */}
-                    <div className="absolute left-4 sm:left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-white text-blue-700 flex items-center justify-center font-bold text-xs shadow-lg ring-4 ring-blue-500/50 z-10">
-                      •
-                    </div>
-
-                    {/* Content Block */}
-                    <div
-                      className={`ml-12 sm:ml-0 sm:w-1/2 ${
-                        isEven ? "sm:pl-10 text-left" : "sm:pr-10 sm:text-right text-left"
-                      }`}
-                    >
-                      <div className="p-5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 hover:border-white/35 transition-all">
-                        <div className={`flex items-center gap-2 mb-1.5 ${isEven ? "justify-start" : "sm:justify-end justify-start"}`}>
-                          <span className="font-mono text-sm font-black text-amber-300">
-                            {item.year}
+                    <div className="border-t border-white/15 pt-4">
+                      <div
+                        className={`flex items-center gap-2.5 mb-1 ${
+                          isEven ? "justify-start" : "sm:justify-end justify-start"
+                        }`}
+                      >
+                        <span className="font-mono text-sm font-bold text-blue-400">
+                          {item.year}
+                        </span>
+                        {item.metric && (
+                          <span className="text-[11px] font-semibold text-slate-300">
+                            • {item.metric}
                           </span>
-                          {item.metric && (
-                            <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-white/20 text-white">
-                              {item.metric}
-                            </span>
-                          )}
-                        </div>
-                        <h4 className="text-lg font-bold text-white">
-                          {item.title}
-                        </h4>
-                        <p className="mt-1 text-xs sm:text-sm text-blue-100/90 leading-relaxed font-light">
-                          {item.description}
-                        </p>
+                        )}
                       </div>
+                      <h4 className="text-base font-bold text-white">
+                        {item.title}
+                      </h4>
+                      <p className="mt-1 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        {item.description}
+                      </p>
                     </div>
                   </div>
-                );
-              })}
-            </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </div>

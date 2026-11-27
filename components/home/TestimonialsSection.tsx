@@ -9,7 +9,7 @@ export function TestimonialsSection() {
   const others = clientTestimonials.slice(1);
 
   return (
-    <section className="w-full py-24 bg-white border-b border-slate-200/80">
+    <section className="w-full py-20 bg-white border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Client Endorsements"
@@ -17,78 +17,68 @@ export function TestimonialsSection() {
           subtitle="Direct feedback from vice presidents of engineering, startup founders, and heads of product who trust Macreel Infosoft with mission-critical systems."
         />
 
-        {/* Editorial Spotlight Layout (Replaces repetitive 3-card grid) */}
-        <div className="mt-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          {/* Featured Spotlight (7 Cols) */}
-          <div className="lg:col-span-7 bg-slate-900 text-white rounded-3xl p-8 sm:p-12 relative overflow-hidden flex flex-col justify-between shadow-2xl">
-            <div className="absolute top-0 right-0 w-80 h-80 bg-blue-600/20 rounded-full blur-3xl pointer-events-none" />
-
-            <div className="relative space-y-6">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-mono font-bold tracking-wider uppercase text-blue-400 bg-blue-500/10 px-3 py-1 rounded-full border border-blue-400/20">
-                  Featured Case Partnership
+        {/* Clean Editorial Endorsement Layout (No Heavy Cards) */}
+        <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          {/* Featured Quote (Left 7 Cols) */}
+          <div className="lg:col-span-7 border-l-4 border-blue-600 bg-slate-50/80 p-8 sm:p-10">
+            <div className="flex items-center justify-between gap-4 mb-5">
+              <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
+                Featured Enterprise Partnership
+              </span>
+              <div className="flex items-center gap-1 text-amber-500">
+                {[...Array(featured.rating)].map((_, i) => (
+                  <Icon key={i} name="star" size={14} />
+                ))}
+                <span className="text-xs font-bold font-mono ml-1 text-slate-700">
+                  5.0
                 </span>
-                <div className="flex items-center gap-1 text-amber-400">
-                  {[...Array(featured.rating)].map((_, i) => (
-                    <Icon key={i} name="star" size={16} />
-                  ))}
-                  <span className="text-xs font-bold font-mono ml-1 text-white">5.0 / 5.0</span>
-                </div>
               </div>
-
-              <blockquote className="text-xl sm:text-2xl font-medium leading-relaxed text-slate-100 font-serif">
-                &ldquo;{featured.quote}&rdquo;
-              </blockquote>
             </div>
 
-            <div className="relative mt-8 pt-6 border-t border-slate-800 flex items-center justify-between flex-wrap gap-4">
-              <div className="flex items-center gap-4">
-                <div className="w-14 h-14 rounded-2xl overflow-hidden border-2 border-blue-500/40 shrink-0">
-                  <img
-                    src={featured.avatar}
-                    alt={featured.clientName}
-                    className="w-full h-full object-cover"
-                  />
+            <blockquote className="text-lg sm:text-2xl font-medium leading-relaxed text-slate-900">
+              &ldquo;{featured.quote}&rdquo;
+            </blockquote>
+
+            <div className="mt-8 pt-6 border-t border-slate-200 flex items-center gap-4">
+              <div className="w-12 h-12 rounded-full overflow-hidden border border-slate-300 shrink-0">
+                <img
+                  src={featured.avatar}
+                  alt={featured.clientName}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div>
+                <div className="font-bold text-sm text-slate-900">
+                  {featured.clientName}
                 </div>
-                <div>
-                  <div className="font-black text-base text-white">{featured.clientName}</div>
-                  <div className="text-xs font-semibold text-blue-400">{featured.designation}</div>
-                  <div className="text-xs text-slate-400">{featured.company} • {featured.industry}</div>
+                <div className="text-xs text-slate-600">
+                  {featured.designation}, {featured.company} • {featured.industry}
                 </div>
               </div>
-
-              <span className="text-xs font-bold text-slate-400 bg-white/5 px-3 py-1.5 rounded-xl border border-white/10">
-                Verified Enterprise Client
-              </span>
             </div>
           </div>
 
-          {/* Secondary Reviews Stack (5 Cols) */}
-          <div className="lg:col-span-5 flex flex-col justify-between gap-6">
+          {/* Secondary Endorsements (Right 5 Cols - Hairline Dividers) */}
+          <div className="lg:col-span-5 divide-y divide-slate-200 border-y border-slate-200">
             {others.map((t) => (
-              <div
-                key={t.id}
-                className="flex-1 bg-slate-50 p-7 rounded-3xl border border-slate-200/90 shadow-xs flex flex-col justify-between hover:border-blue-300 transition-colors"
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-3">
-                    <div className="flex items-center gap-1 text-amber-500">
-                      {[...Array(t.rating)].map((_, i) => (
-                        <Icon key={i} name="star" size={14} />
-                      ))}
-                    </div>
-                    <span className="text-[11px] font-bold text-blue-700 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-200">
-                      {t.industry}
-                    </span>
+              <div key={t.id} className="py-6 first:pt-2 last:pb-2">
+                <div className="flex items-center justify-between mb-2.5">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-blue-600">
+                    {t.industry}
+                  </span>
+                  <div className="flex items-center gap-0.5 text-amber-500">
+                    {[...Array(t.rating)].map((_, i) => (
+                      <Icon key={i} name="star" size={12} />
+                    ))}
                   </div>
-
-                  <p className="text-sm text-slate-700 leading-relaxed italic">
-                    &ldquo;{t.quote}&rdquo;
-                  </p>
                 </div>
 
-                <div className="mt-5 pt-4 border-t border-slate-200/70 flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full overflow-hidden border border-slate-300 shrink-0">
+                <p className="text-sm text-slate-700 leading-relaxed">
+                  &ldquo;{t.quote}&rdquo;
+                </p>
+
+                <div className="mt-4 flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-full overflow-hidden border border-slate-200 shrink-0">
                     <img
                       src={t.avatar}
                       alt={t.clientName}
@@ -96,9 +86,11 @@ export function TestimonialsSection() {
                     />
                   </div>
                   <div>
-                    <div className="font-bold text-xs text-slate-900">{t.clientName}</div>
+                    <div className="font-bold text-xs text-slate-900">
+                      {t.clientName}
+                    </div>
                     <div className="text-[11px] text-slate-500">
-                      {t.designation}, <span className="font-semibold text-slate-700">{t.company}</span>
+                      {t.designation}, {t.company}
                     </div>
                   </div>
                 </div>
@@ -107,8 +99,8 @@ export function TestimonialsSection() {
           </div>
         </div>
 
-        {/* Global Delivery Endorsement Strip */}
-        <div className="mt-14 p-6 rounded-2xl bg-slate-50 border border-slate-200/90 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        {/* Clean Bottom Trust Strip */}
+        <div className="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div>
             <h4 className="font-bold text-sm text-slate-900">
               Trusted by 320+ Organizations Across 12+ Years
@@ -119,9 +111,9 @@ export function TestimonialsSection() {
           </div>
           <Link
             href="/enquiry"
-            className="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-xs"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-blue-600 hover:text-blue-700 shrink-0"
           >
-            Become Our Next Success Story
+            Start Your Project With Us
             <Icon name="arrow-right" size={14} />
           </Link>
         </div>

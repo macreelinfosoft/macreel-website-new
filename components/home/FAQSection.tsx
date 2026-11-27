@@ -22,39 +22,34 @@ export function FAQSection() {
           subtitle="Direct, transparent answers regarding our intellectual property ownership, NDA policies, sprint deliverables, and post-launch SLAs."
         />
 
-        <div className="mt-12 space-y-4">
+        <div className="mt-12 border-y border-slate-200 divide-y divide-slate-200">
           {homeFAQItems.map((item, idx) => {
             const isOpen = openIndex === idx;
             return (
-              <div
-                key={idx}
-                className="bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs transition-all"
-              >
+              <div key={idx}>
                 <button
                   type="button"
                   onClick={() => toggleFAQ(idx)}
-                  className="w-full text-left p-5 sm:p-6 flex items-center justify-between gap-4 hover:bg-slate-50/50 transition-colors"
+                  className="w-full text-left py-5 flex items-center justify-between gap-4 hover:text-blue-600 transition-colors cursor-pointer"
                   aria-expanded={isOpen}
                 >
                   <span className="font-bold text-sm sm:text-base text-slate-900 pr-2">
                     {item.question}
                   </span>
-                  <div
-                    className={`w-7 h-7 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 transition-transform duration-200 ${isOpen ? "rotate-180 bg-blue-600 text-white" : ""
+                  <Icon
+                    name="chevron-down"
+                    size={18}
+                    className={`text-slate-500 shrink-0 transition-transform duration-200 ${isOpen ? "rotate-180 text-blue-600" : ""
                       }`}
-                  >
-                    <Icon name="chevron-down" size={16} />
-                  </div>
+                  />
                 </button>
 
                 {isOpen && (
-                  <div className="px-5 sm:px-6 pb-6 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 animate-in fade-in duration-200">
+                  <div className="pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
                     <p>{item.answer}</p>
-                    <div className="mt-3">
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 bg-slate-100 px-2.5 py-0.5 rounded">
-                        Category: {item.category}
-                      </span>
-                    </div>
+                    <p className="mt-2 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                      {item.category}
+                    </p>
                   </div>
                 )}
               </div>
@@ -62,20 +57,14 @@ export function FAQSection() {
           })}
         </div>
 
-        {/* FAQ Bottom Support Link */}
-        <div className="mt-12 text-center p-6 bg-white rounded-2xl border border-slate-200/90 shadow-xs">
-          <p className="text-xs sm:text-sm text-slate-600">
-            Have a technical question specific to your architecture or project?
-          </p>
-          <div className="mt-3">
-            <Link
-              href="/enquiry"
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-blue-600 hover:text-blue-700 hover:underline"
-            >
-              Ask Our Solutions Architect Directly
-              <Icon name="arrow-right" size={14} />
-            </Link>
-          </div>
+        <div className="mt-10 text-center">
+          <Link
+            href="/enquiry"
+            className="inline-flex items-center gap-1.5 text-sm font-bold text-blue-600 hover:text-blue-700 hover:underline"
+          >
+            Have a specific architecture question? Ask our solutions architect
+            <Icon name="arrow-right" size={14} />
+          </Link>
         </div>
       </div>
     </section>
@@ -83,4 +72,3 @@ export function FAQSection() {
 }
 
 export default FAQSection;
-

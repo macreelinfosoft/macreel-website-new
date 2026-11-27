@@ -42,8 +42,21 @@ export default async function ServiceDetailPage({
   }
 
   return (
-    <main className="min-h-screen bg-slate-50 pt-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <main className="min-h-screen bg-white">
+      {/* Full-Width Dark Banner Header (Matches Reference) */}
+      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+            {service.category}
+          </p>
+          <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
+            {service.title}
+          </h1>
+          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+        </div>
+      </section>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-20">
         <Breadcrumb
           items={[
             { label: "Services", href: "/services" },
@@ -51,188 +64,161 @@ export default async function ServiceDetailPage({
           ]}
         />
 
-        {/* Hero Banner for Service */}
-        <section className="mt-6 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-xs overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 shadow-xs">
-                  <Icon name={service.iconName} size={24} />
-                </span>
-                <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-blue-100 text-blue-800">
-                  {service.category}
-                </span>
-                {service.badge && (
-                  <span className="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 text-slate-700">
-                    {service.badge}
-                  </span>
-                )}
+        {/* Structured 2-Column Layout: Sticky Left Sidebar + Open Editorial Content */}
+        <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          {/* Left Sticky Sidebar */}
+          <aside className="lg:col-span-3 lg:sticky lg:top-24 space-y-6">
+            <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-50/70">
+              <div className="px-4 py-3 bg-slate-900 text-white text-xs font-bold uppercase tracking-wider">
+                Our Services
               </div>
+              <nav className="divide-y divide-slate-200">
+                {servicesData.map((item) => {
+                  const isActive = item.slug === service.slug;
+                  return (
+                    <Link
+                      key={item.id}
+                      href={`/services/${item.slug}`}
+                      className={`flex items-center justify-between px-4 py-3 text-xs font-semibold transition-colors ${
+                        isActive
+                          ? "bg-blue-50 text-blue-700 border-l-2 border-blue-600"
+                          : "text-slate-700 hover:bg-white hover:text-blue-600"
+                      }`}
+                    >
+                      <span>{item.title}</span>
+                      <Icon name="arrow-right" size={12} className="shrink-0 opacity-60" />
+                    </Link>
+                  );
+                })}
+              </nav>
+            </div>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-                {service.title}
-              </h1>
+            <Link
+              href="/enquiry"
+              className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-bold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors"
+            >
+              Request Quote
+              <Icon name="arrow-right" size={14} />
+            </Link>
+          </aside>
 
-              <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+          {/* Right Editorial Content */}
+          <div className="lg:col-span-9 space-y-12">
+            {/* Overview & Visual */}
+            <section className="space-y-6">
+              <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-medium">
                 {service.fullDescription}
               </p>
 
-              <div className="mt-8 flex flex-wrap gap-4">
-                <Link
-                  href="/enquiry"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20"
-                >
-                  Request a Consultation
-                  <Icon name="arrow-right" size={16} />
-                </Link>
-                <Link
-                  href="/services"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all"
-                >
-                  Back to All Services
-                </Link>
-              </div>
-            </div>
-
-            {/* Visual Hero Image for Service */}
-            {service.image && (
-              <div className="lg:col-span-5 relative">
-                <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 group">
+              {service.image && (
+                <div className="overflow-hidden rounded-xl bg-slate-100 max-h-80">
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-72 sm:h-80 object-cover group-hover:scale-105 transition-transform duration-700"
+                    className="w-full h-72 sm:h-80 object-cover"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
                 </div>
+              )}
+            </section>
+
+            {/* Capabilities & Key Benefits (Clean 2-Column Editorial) */}
+            <section data-aos="fade-up" className="pt-8 border-t border-slate-200 grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div>
+                <h2 className="text-xl font-extrabold text-slate-900 mb-4">
+                  What We Deliver
+                </h2>
+                <ul className="space-y-3">
+                  {service.features.map((feature, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-700">
+                      <Icon name="check" size={16} className="text-blue-600 shrink-0 mt-0.5" />
+                      <span>{feature}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
+
+              <div>
+                <h2 className="text-xl font-extrabold text-slate-900 mb-4">
+                  Key Business Benefits
+                </h2>
+                <ul className="space-y-3">
+                  {service.benefits.map((benefit, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-700">
+                      <Icon name="star" size={16} className="text-amber-500 shrink-0 mt-0.5" />
+                      <span>{benefit}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </section>
+
+            {/* Technologies */}
+            <section data-aos="fade-up" className="pt-8 border-t border-slate-200">
+              <h2 className="text-xl font-extrabold text-slate-900 mb-2">
+                Technologies & Tools Used
+              </h2>
+              <p className="text-sm text-slate-600 mb-4">
+                Modern programming languages, frameworks, and databases used to implement {service.title.toLowerCase()}.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {service.technologies.map((tech, idx) => (
+                  <span
+                    key={idx}
+                    className="px-3.5 py-1.5 rounded-md text-xs font-semibold bg-slate-100 text-slate-800"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            </section>
+
+            {/* Software Development Process */}
+            <section data-aos="fade-up" className="pt-8 border-t border-slate-200">
+              <h2 className="text-xl font-extrabold text-slate-900 mb-6">
+                Software Development Process
+              </h2>
+              <div className="space-y-6">
+                {service.process.map((step, idx) => (
+                  <div
+                    key={idx}
+                    className="border-l-2 border-blue-600 pl-5 py-1"
+                  >
+                    <div className="text-xs font-mono font-bold text-blue-600 uppercase tracking-wider">
+                      {step.step}
+                    </div>
+                    <h3 className="text-base font-bold text-slate-900 mt-0.5">
+                      {step.title}
+                    </h3>
+                    <p className="text-sm text-slate-600 leading-relaxed mt-1">
+                      {step.description}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* FAQs */}
+            {service.faqs && service.faqs.length > 0 && (
+              <section data-aos="fade-up" className="pt-8 border-t border-slate-200">
+                <h2 className="text-xl font-extrabold text-slate-900 mb-4">
+                  Frequently Asked Questions
+                </h2>
+                <div className="divide-y divide-slate-200 border-y border-slate-200">
+                  {service.faqs.map((faq, idx) => (
+                    <div key={idx} className="py-4">
+                      <h3 className="font-bold text-sm text-slate-900 mb-1.5">
+                        {faq.question}
+                      </h3>
+                      <p className="text-sm text-slate-600 leading-relaxed">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </section>
             )}
           </div>
-        </section>
-
-        {/* Capabilities and Benefits */}
-        <section data-aos="fade-up" className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
-          {/* Capabilities */}
-          <div className="bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
-            <div className="flex items-center gap-2 text-blue-600 font-bold text-xs uppercase tracking-wider mb-2">
-              <Icon name="check" size={16} />
-              Capabilities
-            </div>
-            <h2 className="text-2xl font-extrabold text-slate-900 mb-6">
-              What We Deliver
-            </h2>
-            <ul className="space-y-4">
-              {service.features.map((feature, idx) => (
-                <li key={idx} className="flex items-start gap-3 text-sm text-slate-700">
-                  <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
-                    <Icon name="check" size={12} />
-                  </div>
-                  <span>{feature}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Business Benefits */}
-          <div className="bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
-            <div className="flex items-center gap-2 text-indigo-600 font-bold text-xs uppercase tracking-wider mb-2">
-              <Icon name="star" size={16} />
-              Value Proposition
-            </div>
-            <h2 className="text-2xl font-extrabold text-slate-900 mb-6">
-              Key Business Benefits
-            </h2>
-            <ul className="space-y-4">
-              {service.benefits.map((benefit, idx) => (
-                <li key={idx} className="flex items-start gap-3 text-sm text-slate-700">
-                  <div className="w-5 h-5 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center shrink-0 mt-0.5">
-                    <Icon name="star" size={12} />
-                  </div>
-                  <span>{benefit}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        {/* Associated Technologies */}
-        <section data-aos="fade-up" className="mt-12 bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
-          <div className="flex items-center gap-2 text-blue-600 font-bold text-xs uppercase tracking-wider mb-2">
-            <Icon name="code" size={16} />
-            Tech Stack
-          </div>
-          <h2 className="text-2xl font-extrabold text-slate-900 mb-4">
-            Technologies Used in this Service
-          </h2>
-          <p className="text-sm text-slate-600 mb-6 max-w-2xl">
-            We use these modern programming languages, frameworks, and tools to implement {service.title.toLowerCase()}.
-          </p>
-          <div className="flex flex-wrap gap-2.5">
-            {service.technologies.map((tech, idx) => (
-              <span
-                key={idx}
-                className="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-800 border border-slate-200"
-              >
-                {tech}
-              </span>
-            ))}
-          </div>
-        </section>
-
-        {/* Execution Process Steps */}
-        <section data-aos="fade-up" className="mt-12 bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
-              Methodology
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
-              Our Agile Delivery Process
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {service.process.map((step, idx) => (
-              <div
-                key={idx}
-                className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 relative"
-              >
-                <div className="text-2xl font-black text-blue-600 font-mono mb-2">
-                  {step.step}
-                </div>
-                <h3 className="font-bold text-base text-slate-900 mb-2">
-                  {step.title}
-                </h3>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  {step.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* FAQs */}
-        {service.faqs && service.faqs.length > 0 && (
-          <section data-aos="fade-up" className="mt-12 bg-white p-8 rounded-3xl border border-slate-200/90 shadow-xs">
-            <h2 className="text-2xl font-extrabold text-slate-900 mb-6">
-              Frequently Asked Questions
-            </h2>
-            <div className="space-y-4">
-              {service.faqs.map((faq, idx) => (
-                <div
-                  key={idx}
-                  className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80"
-                >
-                  <h3 className="font-bold text-sm text-slate-900 mb-2">
-                    {faq.question}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    {faq.answer}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
+        </div>
       </div>
 
       <CTASection

@@ -12,25 +12,28 @@ export const metadata: Metadata = {
 
 export default function BlogPage() {
   return (
-    <main className="min-h-screen bg-slate-50 py-10">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <Breadcrumb items={[{ label: "Blog" }]} />
-
-        {/* Clean Editorial Header (no card wrapper) */}
-        <header className="mt-8 pb-10 border-b border-slate-200">
-          <p className="text-xs font-bold uppercase tracking-wider text-blue-600">
+    <main className="min-h-screen bg-white">
+      {/* Full-Width Dark Banner Header */}
+      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
             Engineering Insights
           </p>
-          <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-            Macreel Software Engineering Blog
+          <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
+            Engineering Blog
           </h1>
-          <p className="mt-3 max-w-2xl text-base sm:text-lg text-slate-600 leading-relaxed">
+          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+          <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
             Practical articles from our engineering team on custom enterprise software, web portals, and mobile application development.
           </p>
-        </header>
+        </div>
+      </section>
+
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
+        <Breadcrumb items={[{ label: "Blog" }]} />
 
         {/* Clean Editorial Article List */}
-        <section className="divide-y divide-slate-200 mb-16">
+        <section className="mt-6 divide-y divide-slate-200">
           {homeBlogPosts.map((post, idx) => (
             <article
               key={post.id}
@@ -38,7 +41,7 @@ export default function BlogPage() {
               data-aos-delay={idx * 100}
               className="py-10 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-start"
             >
-              <div className="md:col-span-4 overflow-hidden rounded-xl bg-slate-200 aspect-[16/10]">
+              <div className="md:col-span-4 overflow-hidden rounded-xl bg-slate-100 aspect-[16/10]">
                 <img
                   src={post.image}
                   alt={post.title}

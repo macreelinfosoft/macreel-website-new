@@ -6,7 +6,7 @@ import { industryDomains } from "@/data/home";
 
 export function IndustryDomains() {
   return (
-    <section className="py-20 bg-slate-50 border-b border-slate-200/80">
+    <section id="industries" className="py-20 bg-slate-50 border-b border-slate-200/80 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Domain Expertise"
@@ -14,80 +14,83 @@ export function IndustryDomains() {
           subtitle="Over 12+ years, we have built domain-specific enterprise software tailored to regulatory, operational, and user requirements across key sectors."
         />
 
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Clean 3-Column Grid with Clearly Visible Industry Photos */}
+        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
           {industryDomains.map((domain, idx) => (
-            <div
-              key={idx}
-              className="bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-xl hover:border-blue-300 transition-all duration-300 overflow-hidden flex flex-col justify-between group hover:-translate-y-1"
-            >
+            <div key={domain.slug} className="flex flex-col justify-between group">
               <div>
-                {/* Visual Industry Photo Header */}
-                <div className="relative h-44 w-full overflow-hidden bg-slate-900">
+                <Link
+                  href={`/industries/${domain.slug}`}
+                  className="block overflow-hidden rounded-xl bg-slate-200 aspect-[16/10]"
+                >
                   <img
                     src={domain.image}
                     alt={domain.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
+                </Link>
 
-                  {/* Icon on Image */}
-                  <div className="absolute top-3 left-3">
-                    <div className="w-10 h-10 rounded-xl bg-white/95 backdrop-blur-md text-blue-600 flex items-center justify-center shadow-md">
-                      <Icon name={domain.iconName} size={20} />
-                    </div>
-                  </div>
-
-                  <div className="absolute bottom-3 left-3 right-3">
-                    <h3 className="text-base sm:text-lg font-bold text-white group-hover:text-blue-300 transition-colors">
-                      {domain.name}
-                    </h3>
-                  </div>
+                <div className="mt-4 flex items-center gap-2.5">
+                  <span className="font-mono text-xs font-bold text-blue-600">
+                    0{idx + 1}
+                  </span>
+                  <h3 className="text-lg font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
+                    <Link href={`/industries/${domain.slug}`}>{domain.name}</Link>
+                  </h3>
                 </div>
 
-                <div className="p-6">
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    {domain.description}
-                  </p>
+                <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                  {domain.description}
+                </p>
 
-                  <div className="mt-4 pt-3 border-t border-slate-100">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-2">
-                      Key Systems Engineered
-                    </span>
-                    <div className="flex flex-wrap gap-1.5">
-                      {domain.solutions.map((sol, sIdx) => (
-                        <span
-                          key={sIdx}
-                          className="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-700"
-                        >
-                          {sol}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </div>
+                <p className="mt-3 text-xs text-slate-500">
+                  <span className="font-semibold text-slate-700">Key Systems: </span>
+                  {domain.solutions.join(" · ")}
+                </p>
               </div>
 
-              <div className="p-6 pt-0">
+              <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
+                <Link
+                  href={`/industries/${domain.slug}`}
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:text-blue-700"
+                >
+                  View Industry Solutions
+                  <Icon name="arrow-right" size={14} />
+                </Link>
                 <Link
                   href={`/enquiry?service=${encodeURIComponent(domain.name)}`}
-                  className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold text-blue-600 bg-blue-50 hover:bg-blue-100 border border-blue-200 transition-all"
+                  className="text-xs font-semibold text-slate-500 hover:text-slate-900"
                 >
-                  Consult for {domain.name}
-                  <Icon name="arrow-right" size={13} />
+                  Enquire
                 </Link>
               </div>
             </div>
           ))}
-        </div>
 
-        <div className="mt-12 text-center">
-          <Link
-            href="/enquiry"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs sm:text-sm text-slate-800 bg-white hover:bg-slate-100 border border-slate-200 shadow-xs transition-all"
-          >
-            Looking for a Domain-Specific Solution? Connect With Us
-            <Icon name="arrow-right" size={14} />
-          </Link>
+          {/* 6th Balanced Consultation Item */}
+          <div className="bg-slate-900 text-white rounded-xl p-8 flex flex-col justify-between">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+                06 • Bespoke Engineering
+              </p>
+              <h3 className="mt-2 text-xl font-bold leading-snug">
+                Have a Specialized Industry Workflow?
+              </h3>
+              <p className="mt-3 text-sm text-slate-300 leading-relaxed">
+                Our senior architects design custom software, portals, and ERP integrations around your exact operational rules and compliance needs.
+              </p>
+            </div>
+
+            <div className="mt-6 pt-4 border-t border-white/15">
+              <Link
+                href="/enquiry"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-400 hover:text-blue-300"
+              >
+                Schedule Technical Discovery
+                <Icon name="arrow-right" size={14} />
+              </Link>
+            </div>
+          </div>
         </div>
       </div>
     </section>

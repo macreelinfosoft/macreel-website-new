@@ -1,126 +1,153 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
-import { SectionHeading } from "@/components/common/SectionHeading";
 import { servicesData } from "@/data/services";
 
 export function ServicesOverview() {
+  const [activeSlug, setActiveSlug] = useState(servicesData[0].slug);
+  const activeService =
+    servicesData.find((s) => s.slug === activeSlug) ?? servicesData[0];
+
   return (
-    <section className="py-20 bg-slate-50 border-t border-slate-200/70">
+    <section className="py-20 bg-slate-900 text-white border-b border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeading
-          badge="What We Do"
-          title="Software Development Services"
-          subtitle="From bespoke enterprise platforms to robust web applications and mobile apps, we design, develop, and deliver high-performance software tailored to your business needs."
-        />
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+              What We Provide
+            </p>
+            <h2 className="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">
+              Custom Software Development Services
+            </h2>
+            <p className="mt-3 max-w-2xl text-sm sm:text-base text-slate-300 leading-relaxed">
+              Select a service area below to inspect our engineering deliverables, technology stack, and business outcomes.
+            </p>
+          </div>
 
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {servicesData.map((service) => (
-            <div
-              key={service.id}
-              className="bg-white rounded-2xl overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 border border-slate-200/80 flex flex-col justify-between group hover:-translate-y-1.5"
-            >
-              <div>
-                {/* Visual Image Header */}
-                <div className="relative h-48 w-full overflow-hidden bg-slate-900">
-                  {service.image && (
-                    <img
-                      src={service.image}
-                      alt={service.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
-                    />
-                  )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
-
-                  {/* Icon & Badge on Image */}
-                  <div className="absolute top-4 left-4">
-                    <div className="w-10 h-10 rounded-xl bg-white/95 backdrop-blur-md text-blue-600 flex items-center justify-center shadow-md">
-                      <Icon name={service.iconName} size={20} />
-                    </div>
-                  </div>
-
-                  {service.badge && (
-                    <div className="absolute top-4 right-4">
-                      <span className="text-[11px] font-bold px-3 py-1 rounded-full bg-slate-900/80 backdrop-blur-md text-blue-300 border border-slate-700">
-                        {service.badge}
-                      </span>
-                    </div>
-                  )}
-
-                  <div className="absolute bottom-3 left-4 right-4">
-                    <h3 className="text-lg font-bold text-white group-hover:text-blue-300 transition-colors">
-                      <Link href={`/services/${service.slug}`}>
-                        {service.title}
-                      </Link>
-                    </h3>
-                  </div>
-                </div>
-
-                {/* Card Body */}
-                <div className="p-6">
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-2">
-                    {service.shortDescription}
-                  </p>
-
-                  {/* Key Highlights */}
-                  <ul className="mt-4 space-y-2 border-t border-slate-100 pt-3">
-                    {service.features.slice(0, 3).map((feat, idx) => (
-                      <li key={idx} className="flex items-start gap-2 text-xs text-slate-600">
-                        <Icon name="check" size={14} className="text-emerald-500 shrink-0 mt-0.5" />
-                        <span className="line-clamp-1">{feat}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  {/* Tech Badges */}
-                  <div className="mt-4 flex flex-wrap gap-1.5 pt-2">
-                    {service.technologies.slice(0, 3).map((tech, idx) => (
-                      <span
-                        key={idx}
-                        className="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              <div className="p-6 pt-0">
-                <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
-                  <Link
-                    href={`/services/${service.slug}`}
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:text-blue-700 group/link transition-colors"
-                  >
-                    Explore Service Details
-                    <Icon
-                      name="arrow-right"
-                      size={14}
-                      className="group-hover/link:translate-x-1 transition-transform"
-                    />
-                  </Link>
-                  <Link
-                    href="/enquiry"
-                    className="text-xs font-semibold text-slate-400 hover:text-slate-700"
-                  >
-                    Get Quote
-                  </Link>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-12 text-center">
           <Link
             href="/services"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-slate-800 bg-white hover:bg-slate-100 border border-slate-200 shadow-xs transition-all hover:scale-[1.02]"
+            className="inline-flex items-center gap-2 text-sm font-bold text-blue-400 hover:text-blue-300 shrink-0"
           >
-            View Complete Services Catalog
-            <Icon name="arrow-right" size={16} />
+            View All Services
+            <Icon name="arrow-right" size={15} />
           </Link>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          {/* Left Vertical Selector */}
+          <div className="lg:col-span-4 divide-y divide-white/10 border-y border-white/10">
+            {servicesData.map((service) => {
+              const isActive = service.slug === activeService.slug;
+              return (
+                <button
+                  key={service.id}
+                  type="button"
+                  onClick={() => setActiveSlug(service.slug)}
+                  className={`w-full text-left px-4 py-4 flex items-center justify-between gap-3 transition-colors cursor-pointer ${
+                    isActive
+                      ? "bg-blue-600 text-white"
+                      : "text-slate-300 hover:bg-white/5 hover:text-white"
+                  }`}
+                >
+                  <div className="flex items-center gap-3">
+                    <Icon name={service.iconName} size={18} className="shrink-0" />
+                    <span className="text-sm font-bold">{service.title}</span>
+                  </div>
+                  <Icon name="arrow-right" size={14} className="shrink-0 opacity-75" />
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Right Active Service Panel */}
+          <div className="lg:col-span-8 bg-white/5 border border-white/10 rounded-xl p-8 space-y-6">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-white/10">
+              <div>
+                <span className="text-xs font-bold uppercase tracking-widest text-blue-400">
+                  {activeService.category}
+                </span>
+                <h3 className="text-2xl font-extrabold text-white mt-1">
+                  {activeService.title}
+                </h3>
+              </div>
+              <Link
+                href={`/services/${activeService.slug}`}
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-xs font-bold text-white bg-blue-600 hover:bg-blue-500 transition-colors shrink-0 self-start sm:self-auto"
+              >
+                Explore Full Details
+                <Icon name="arrow-right" size={14} />
+              </Link>
+            </div>
+
+            {activeService.image && (
+              <div className="overflow-hidden rounded-lg h-52 bg-slate-800">
+                <img
+                  src={activeService.image}
+                  alt={activeService.title}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            )}
+
+            <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
+              {activeService.fullDescription}
+            </p>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-2">
+              <div>
+                <h4 className="text-xs font-bold uppercase tracking-wider text-blue-300 mb-3">
+                  Key Capabilities
+                </h4>
+                <ul className="space-y-2.5 text-sm text-slate-200">
+                  {activeService.features.slice(0, 4).map((feat, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5">
+                      <Icon name="check" size={15} className="text-blue-400 shrink-0 mt-0.5" />
+                      <span>{feat}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="text-xs font-bold uppercase tracking-wider text-blue-300 mb-3">
+                  Business Benefits
+                </h4>
+                <ul className="space-y-2.5 text-sm text-slate-200">
+                  {activeService.benefits.slice(0, 4).map((ben, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5">
+                      <Icon name="star" size={15} className="text-amber-400 shrink-0 mt-0.5" />
+                      <span>{ben}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex flex-wrap gap-2">
+                {activeService.technologies.slice(0, 5).map((tech) => (
+                  <span
+                    key={tech}
+                    className="text-xs font-semibold px-3 py-1 rounded bg-white/10 text-slate-200"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+              <Link
+                href="/enquiry"
+                className="text-xs font-bold text-blue-400 hover:text-blue-300"
+              >
+                Request Estimate →
+              </Link>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   );
 }
+
+export default ServicesOverview;

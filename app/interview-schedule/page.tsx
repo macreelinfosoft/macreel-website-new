@@ -38,26 +38,29 @@ export default function InterviewSchedulePage() {
   };
 
   return (
-    <main className="min-h-screen bg-slate-50 py-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <Breadcrumb items={[{ label: "Interview Scheduling" }]} />
-
-        {/* Header */}
-        <div className="mt-6 text-center max-w-3xl mx-auto mb-12">
-          <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200 mb-3">
+    <main className="min-h-screen bg-slate-50">
+      {/* Full-Width Dark Banner Header */}
+      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
             Recruitment Portal
-          </span>
-          <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-            Schedule Your Technical Interview
+          </p>
+          <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
+            Schedule Technical Interview
           </h1>
-          <p className="mt-4 text-base sm:text-lg text-slate-600">
+          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+          <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
             Choose your preferred date, time slot, and interview format to connect directly with our engineering panel.
           </p>
         </div>
+      </section>
 
-        <div data-aos="fade-up" className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-20">
+        <Breadcrumb items={[{ label: "Interview Scheduling" }]} />
+
+        <div data-aos="fade-up" className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           {/* Scheduling Form */}
-          <div className="lg:col-span-8 bg-white p-8 sm:p-10 rounded-3xl border border-slate-200/90 shadow-xs">
+          <div className="lg:col-span-8 bg-white p-8 sm:p-10 rounded-xl border border-slate-200">
             {scheduled ? (
               <div className="py-12 text-center space-y-6">
                 <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shadow-xs">

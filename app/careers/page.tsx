@@ -39,63 +39,63 @@ export default function CareersPage() {
   };
 
   return (
-    <main className="min-h-screen bg-slate-50 py-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-white">
+      {/* Full-Width Dark Banner Header */}
+      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+            Join Our Engineering Team
+          </p>
+          <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
+            Careers at Macreel Infosoft
+          </h1>
+          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+        </div>
+      </section>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-20">
         <Breadcrumb items={[{ label: "Careers" }]} />
 
-        {/* Hero Section */}
-        <section className="mt-6 bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/90 shadow-xs overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-7">
-              <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200 mb-4">
-                Careers at Macreel Infosoft
-              </span>
-              <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-                Build the Future of Enterprise Software With Us.
-              </h1>
-              <p className="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed">
-                We are always on the lookout for passionate .NET engineers, MERN/MEAN stack developers, mobile app specialists, and UI/UX designers to join our growing innovation center in Noida, India.
-              </p>
+        {/* Clean 2-Column Intro */}
+        <section className="mt-8 pb-14 border-b border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7">
+            <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
+              Build the Future of Enterprise Software With Us.
+            </h2>
+            <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+              We are always on the lookout for passionate .NET engineers, MERN/MEAN stack developers, mobile app specialists, and UI/UX designers to join our growing innovation center in Noida, India.
+            </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-4">
-                <a
-                  href="#openings"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20"
-                >
-                  View Open Positions ({jobOpeningsData.length})
-                  <Icon name="arrow-right" size={16} />
-                </a>
-                <Link
-                  href="/interview-schedule"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition-all"
-                >
-                  <Icon name="briefcase" size={18} />
-                  Schedule an Interview Directly
-                </Link>
-              </div>
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <a
+                href="#openings"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-bold text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors"
+              >
+                View Open Positions ({jobOpeningsData.length})
+                <Icon name="arrow-right" size={15} />
+              </a>
+              <Link
+                href="/interview-schedule"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-sm text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors"
+              >
+                <Icon name="briefcase" size={16} />
+                Schedule an Interview Directly
+              </Link>
             </div>
+          </div>
 
-            {/* Visual Workplace Image */}
-            <div className="lg:col-span-5 relative">
-              <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 group">
-                <img
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
-                  alt="Life at Macreel Infosoft"
-                  className="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
-                <div className="absolute bottom-4 left-4 right-4 p-3 rounded-xl bg-white/95 backdrop-blur-md border border-white/60 shadow-md">
-                  <div className="flex items-center gap-2.5">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
-                    <span className="text-xs font-bold text-slate-900">Engineering-First Work Culture</span>
-                  </div>
-                </div>
-              </div>
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden rounded-xl bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+                alt="Life at Macreel Infosoft"
+                className="w-full h-72 object-cover"
+              />
             </div>
           </div>
         </section>
 
-        {/* Why Work With Us */}
+        {/* Why Work With Us (Clean Top-Ruled Grid) */}
         <section data-aos="fade-up" className="mt-14">
           <SectionHeading
             badge="Culture & Perks"
@@ -103,13 +103,13 @@ export default function CareersPage() {
             subtitle="We foster an engineering-first environment with modern tech stacks, great team camaraderie, and rapid career acceleration."
           />
 
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {careerPerks.map((perk, idx) => (
               <div
                 key={idx}
-                className="bg-white p-7 rounded-2xl border border-slate-200/90 shadow-xs"
+                className="border-t-2 border-slate-200 pt-5"
               >
-                <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-sm mb-4">
+                <div className="font-mono text-sm font-bold text-blue-600 mb-2">
                   0{idx + 1}
                 </div>
                 <h3 className="text-base font-bold text-slate-900">{perk.title}</h3>

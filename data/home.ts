@@ -42,11 +42,17 @@ export interface FAQItem {
 }
 
 export interface IndustryDomain {
+  slug: string;
   name: string;
+  tagline: string;
   iconName: string;
   image: string;
   description: string;
+  fullDescription: string;
   solutions: string[];
+  capabilities: string[];
+  benefits: string[];
+  technologies: string[];
 }
 
 export interface BlogPost {
@@ -292,55 +298,127 @@ export const homeFAQItems: FAQItem[] = [
   },
 ];
 
-// 5. Industry Domains Served (with rich imagery)
+// 5. Industry Domains Served
 export const industryDomains: IndustryDomain[] = [
   {
+    slug: "enterprise-manufacturing",
     name: "Enterprise & Manufacturing",
+    tagline: "Custom ERP, Factory Floor Telemetry & Workforce Automation",
     iconName: "briefcase",
     image:
       "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
     description: "ERP, smart inventory, automated payroll, and IoT factory floor tracking.",
+    fullDescription:
+      "We engineer custom enterprise resource planning (ERP), production scheduling, and multi-warehouse inventory systems tailored to discrete and process manufacturers—eliminating manual spreadsheets and unifying plant-to-finance visibility.",
     solutions: ["Workforce HRMS", "Inventory Ledger", "Vendor Supply Portals"],
+    capabilities: [
+      "Custom Bill of Materials (BOM) & production planning modules",
+      "Real-time multi-warehouse stock, batch, and barcode tracking",
+      "Automated HRMS, biometric attendance, and statutory payroll",
+      "Supplier procurement portals with purchase order & GRN workflows",
+    ],
+    benefits: [
+      "Eliminate stockouts and manual reconciliation delays",
+      "Real-time visibility across plants, vendors, and finance",
+      "100% tailored to your existing operational SOPs",
+    ],
+    technologies: [".NET Core", "React.js", "SQL Server", "Node.js"],
   },
   {
+    slug: "retail-ecommerce",
     name: "Retail & E-Commerce",
+    tagline: "High-Conversion B2B/B2C Storefronts & Order Management",
     iconName: "cart",
     image:
       "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=80",
     description: "B2B/B2C marketplaces, payment gateway integrations, and order routing.",
+    fullDescription:
+      "From multi-vendor B2B wholesale portals to omnichannel D2C storefronts and mobile shopping apps, we build fast, scalable commerce platforms integrated with payment gateways, GST invoicing, and automated shipping partners.",
     solutions: ["Multi-Vendor Portals", "Inventory Sync", "Mobile Shopping Apps"],
+    capabilities: [
+      "Custom B2B dealer portals with tiered pricing & credit limits",
+      "Omnichannel inventory sync across web, mobile, and POS",
+      "Razorpay, Stripe, and PayU checkout with automated GST billing",
+      "Real-time order routing, returns, and courier tracking APIs",
+    ],
+    benefits: [
+      "Faster checkout and higher mobile conversion rates",
+      "Zero overselling with centralized stock synchronization",
+      "Full ownership of customer data and platform codebase",
+    ],
+    technologies: ["Next.js", "React Native", "Node.js", "MongoDB"],
   },
   {
+    slug: "logistics-transport",
     name: "Logistics & Transport",
+    tagline: "Fleet Telematics, Dispatch Consoles & Driver Mobile Apps",
     iconName: "globe",
     image:
       "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=80",
     description: "Fleet tracking, route optimization, consignment status, and driver mobile apps.",
+    fullDescription:
+      "We build end-to-end logistics management software connecting dispatch centers, fleet managers, drivers, and consignees—enabling live GPS tracking, digital proof of delivery (ePOD), and automated freight billing.",
     solutions: ["Live GPS Telematics", "Digital Proof of Delivery", "Dispatch Consoles"],
+    capabilities: [
+      "Centralized trip scheduling, load planning, and dispatch boards",
+      "Cross-platform driver mobile apps with offline ePOD capture",
+      "Live GPS route tracking and automated milestone notifications",
+      "Automated freight invoicing, fuel logs, and fleet maintenance alerts",
+    ],
+    benefits: [
+      "Cut empty-mile costs and dispatch coordination overhead",
+      "Instant digital proof of delivery with photo & signature capture",
+      "Transparent shipment visibility for B2B clients",
+    ],
+    technologies: ["React.js", "React Native", "Node.js", "PostgreSQL"],
   },
   {
+    slug: "education-institutions",
     name: "Education & Institutions",
+    tagline: "Campus ERP, Student Portals & Online Assessment Platforms",
     iconName: "users",
     image:
       "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
     description: "Campus management, examination automation, fee collection, and student portals.",
+    fullDescription:
+      "We develop comprehensive campus management systems, learning portals, and online examination platforms for schools, colleges, and coaching institutions—simplifying admissions, fee collection, attendance, and academic reporting.",
     solutions: ["Student Information Systems", "Fee Gateways", "Online Exam Portals"],
+    capabilities: [
+      "End-to-end admissions, student profiles, and academic records",
+      "Online fee payment portals with automated receipts & reminders",
+      "Timed online examinations, question banks, and instant results",
+      "Parent, faculty, and student mobile apps with live notifications",
+    ],
+    benefits: [
+      "Automate administrative paperwork across departments",
+      "Transparent fee tracking and zero manual reconciliation",
+      "Seamless communication between faculty, students, and parents",
+    ],
+    technologies: [".NET Core", "Angular", "React Native", "SQL Server"],
   },
   {
+    slug: "healthcare-pharmaceuticals",
     name: "Healthcare & Pharmaceuticals",
+    tagline: "Clinic Management, EMR Systems & Pharma Supply Ledgers",
     iconName: "shield",
     image:
       "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
     description: "Patient records, clinic appointment booking, pharmacy billing, and compliance.",
+    fullDescription:
+      "We engineer secure, role-based healthcare and pharmaceutical software—including Electronic Medical Records (EMR), appointment scheduling, teleconsultation apps, and batch-expiry pharmacy inventory ledgers.",
     solutions: ["EMR Management", "Teleconsultation Apps", "Pharmacy Supply Ledgers"],
-  },
-  {
-    name: "FinTech & Banking Services",
-    iconName: "server",
-    image:
-      "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=800&q=80",
-    description: "Secure transaction processing, KYC verification, credit scoring, and client dashboards.",
-    solutions: ["Audit Trail Systems", "Loan Origination Portals", "Payment Integration"],
+    capabilities: [
+      "Structured patient EMR, prescriptions, and lab report history",
+      "Multi-doctor clinic appointment booking and queue management",
+      "Batch, expiry, and GST-compliant pharmacy billing & stock alerts",
+      "Role-based access control and encrypted audit logging",
+    ],
+    benefits: [
+      "Reduce patient wait times and front-desk bottlenecks",
+      "Prevent expired stock losses with automated batch alerts",
+      "Strict data privacy and role-level access governance",
+    ],
+    technologies: [".NET Core", "React.js", "Flutter", "PostgreSQL"],
   },
 ];
 
