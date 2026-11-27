@@ -45,11 +45,10 @@ export function ServicesOverview() {
                   key={service.id}
                   type="button"
                   onClick={() => setActiveSlug(service.slug)}
-                  className={`w-full text-left px-4 py-4 flex items-center justify-between gap-3 transition-colors cursor-pointer ${
-                    isActive
-                      ? "bg-blue-600 text-white"
-                      : "text-slate-300 hover:bg-white/5 hover:text-white"
-                  }`}
+                  className={`w-full text-left px-4 py-4 flex items-center justify-between gap-3 transition-colors cursor-pointer ${isActive
+                    ? "bg-blue-600 text-white"
+                    : "text-slate-300 hover:bg-white/5 hover:text-white"
+                    }`}
                 >
                   <div className="flex items-center gap-3">
                     <Icon name={service.iconName} size={18} className="shrink-0" />
