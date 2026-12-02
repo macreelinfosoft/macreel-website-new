@@ -2,23 +2,23 @@
 
 :root {
   /* Base Page & Surface Colors */
-  --background: #f8fafc;
-  --foreground: #0f172a;
+  --background: #fafafa;
+  --foreground: #18181b;
   --surface: #ffffff;
-  --surface-muted: #f8fafc;
+  --surface-muted: #f4f4f5;
 
-  /* Primary Brand Color Palette — edit these values to re-theme the entire site */
-  --color-primary: #2563eb;
-  --color-primary-hover: #1d4ed8;
-  --color-primary-light: #eff6ff;
-  --color-primary-border: #bfdbfe;
-  --color-primary-soft: #60a5fa;
-  --color-primary-muted: #93c5fd;
-  --color-primary-dark: #172554;
+  /* Primary Brand Color Palette (Deep Teal + Neutral Charcoal — zero blue) */
+  --color-primary: #0d9488;
+  --color-primary-hover: #0f766e;
+  --color-primary-light: #f0fdfa;
+  --color-primary-border: #99f6e4;
+  --color-primary-soft: #2dd4bf;
+  --color-primary-muted: #5eead4;
+  --color-primary-dark: #134e4a;
 
-  /* Dark Section & Banner Backgrounds */
-  --color-dark-bg: #0f172a;
-  --color-dark-base: #020617;
+  /* Dark Section & Banner Backgrounds (Neutral Obsidian / Charcoal) */
+  --color-dark-bg: #18181b;
+  --color-dark-base: #09090b;
 }
 
 @theme inline {

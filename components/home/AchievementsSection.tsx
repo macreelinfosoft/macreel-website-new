@@ -13,45 +13,43 @@ export function AchievementsSection() {
   ];
 
   return (
-    <section className="py-20 bg-dark-gradient text-white relative overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:24px_24px] opacity-15 pointer-events-none" />
-
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-20 bg-primary-light/60 border-y border-primary-border/60 text-foreground">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-14">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft mb-3">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
             Verified Performance &amp; Milestones
           </p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">
             Proven Track Record Built Over 12+ Years.
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+          <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
             Every metric below is backed by 12+ years of enterprise software deliveries, long-standing client relationships, and verified delivery audits.
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 border-y border-white/15 divide-y md:divide-y-0 md:divide-x divide-white/15">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 border-y border-slate-200 divide-y md:divide-y-0 md:divide-x divide-slate-200 bg-white/80 rounded-xl px-6">
           {verifiedStats.map((stat, idx) => (
             <div key={idx} className="py-6 md:px-5 first:md:pl-0 last:md:pr-0">
-              <div className="text-3xl sm:text-4xl font-black font-mono text-white">
+              <div className="text-3xl sm:text-4xl font-black font-mono text-primary">
                 {stat.value}
               </div>
-              <div className="text-sm font-bold text-primary-muted mt-2">
+              <div className="text-sm font-bold text-slate-900 mt-2">
                 {stat.label}
               </div>
-              <div className="text-xs text-slate-400 mt-1 leading-relaxed">
+              <div className="text-xs text-slate-600 mt-1 leading-relaxed">
                 {stat.detail}
               </div>
             </div>
           ))}
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-400">
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-600">
           <span>
-            Official Registered Enterprise: <strong className="text-slate-200">Macreel Infosoft Pvt. Ltd.</strong> • Sector 63, Noida (UP)
+            Official Registered Enterprise: <strong className="text-slate-900">Macreel Infosoft Pvt. Ltd.</strong> • Sector 63, Noida (UP)
           </span>
           <Link
             href="/about"
-            className="text-primary-soft hover:text-primary-muted font-semibold inline-flex items-center gap-1"
+            className="text-primary hover:text-primary-hover font-semibold inline-flex items-center gap-1"
           >
             Read Our Full Corporate Story
             <Icon name="arrow-right" size={13} />

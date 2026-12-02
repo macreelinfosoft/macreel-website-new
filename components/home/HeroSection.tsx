@@ -8,7 +8,7 @@ export function HeroSection() {
       className="w-full py-12 sm:py-16 lg:py-14 border-b border-slate-200/80"
       style={{
         background:
-          "radial-gradient(circle at 75% 60%, rgba(59, 130, 246, 0.18) 0%, transparent 50%), radial-gradient(circle at 20% 20%, rgba(147, 197, 253, 0.25) 0%, transparent 40%), linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%)",
+          "radial-gradient(circle at 75% 60%, color-mix(in srgb, var(--color-primary) 16%, transparent) 0%, transparent 50%), radial-gradient(circle at 20% 20%, color-mix(in srgb, var(--color-primary-muted) 22%, transparent) 0%, transparent 40%), linear-gradient(180deg, #fafafa 0%, #f4f4f5 100%)",
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

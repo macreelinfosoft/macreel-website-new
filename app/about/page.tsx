@@ -42,9 +42,9 @@ export default function AboutPage() {
   return (
     <main className="min-h-screen bg-white">
       {/* Full-Width Dark Banner Header (Matches Reference) */}
-      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-primary-light/70 text-foreground py-12 sm:py-14 border-b border-primary-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary">
             Established 2011 • Noida Sector 63
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">

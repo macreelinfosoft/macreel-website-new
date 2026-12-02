@@ -46,16 +46,16 @@ export default function EnquiryPage() {
   return (
     <main className="min-h-screen bg-slate-50">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-primary-light/70 text-foreground py-12 sm:py-14 border-b border-primary-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary">
             Direct Business Enquiry
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             Project Enquiry
           </h1>
           <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
-          <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
+          <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-600 leading-relaxed">
             Have a project in mind or need software engineering expertise? Share your requirement below and we will respond within 24 business hours.
           </p>
         </div>
@@ -354,12 +354,12 @@ export default function EnquiryPage() {
             </div>
 
             {/* Response Assurance Card */}
-            <div className="bg-dark-gradient text-white p-7 rounded-3xl shadow-xl space-y-3">
-              <span className="text-xs font-bold uppercase tracking-wider text-primary-soft">
+            <div className="bg-primary-light border border-primary-border text-foreground p-7 rounded-xl space-y-3">
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
                 Service Level Assurance
               </span>
-              <h4 className="font-bold text-base">What Happens After You Submit?</h4>
-              <ul className="space-y-2.5 text-xs text-slate-300 pt-1">
+              <h4 className="font-bold text-base text-slate-900">What Happens After You Submit?</h4>
+              <ul className="space-y-2.5 text-xs text-slate-600 pt-1">
                 <li className="flex items-start gap-2">
                   <span className="w-5 h-5 rounded-full bg-primary text-white font-bold flex items-center justify-center shrink-0 text-[10px]">
                     1

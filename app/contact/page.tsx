@@ -23,16 +23,16 @@ export default function ContactPage() {
   return (
     <main className="min-h-screen bg-slate-50">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-primary-light/70 text-foreground py-12 sm:py-14 border-b border-primary-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary">
             Get In Touch
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             Contact Us
           </h1>
           <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
-          <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
+          <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-600 leading-relaxed">
             Have an RFP, custom software requirement, or technical question? Reach out to our solutions consultants for an initial discussion within 24 hours.
           </p>
         </div>
@@ -266,14 +266,14 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="bg-dark-gradient text-white p-7 rounded-3xl shadow-xl">
-              <span className="text-xs uppercase font-bold tracking-wider text-primary-soft">
+            <div className="bg-primary-light border border-primary-border text-foreground p-7 rounded-xl">
+              <span className="text-xs uppercase font-bold tracking-wider text-primary">
                 Fast Turnaround
               </span>
-              <h4 className="text-lg font-bold mt-1">
+              <h4 className="text-lg font-bold mt-1 text-slate-900">
                 24-Hour SLA for Inquiries
               </h4>
-              <p className="mt-2 text-xs text-slate-300 leading-relaxed">
+              <p className="mt-2 text-xs text-slate-600 leading-relaxed">
                 We review technical briefs promptly and provide architectural evaluations, NDAs if required, and a ballpark estimate within 1 business day.
               </p>
             </div>

@@ -21,7 +21,7 @@ export function StatsSection() {
               <div className="w-10 h-10 rounded-xl bg-primary/10 text-primary-soft flex items-center justify-center mb-3">
                 <Icon name={statIcons[index % statIcons.length]} size={20} />
               </div>
-              <div className="text-3xl sm:text-4xl lg:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-sky-300 to-indigo-300">
+              <div className="text-3xl sm:text-4xl lg:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-primary-soft via-primary-muted to-primary-light">
                 {item.value}
               </div>
               <div className="mt-2 text-xs sm:text-sm font-semibold text-slate-300">

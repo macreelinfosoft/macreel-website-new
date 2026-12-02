@@ -40,16 +40,16 @@ export default function InterviewSchedulePage() {
   return (
     <main className="min-h-screen bg-slate-50">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-primary-light/70 text-foreground py-12 sm:py-14 border-b border-primary-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary">
             Recruitment Portal
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             Schedule Technical Interview
           </h1>
           <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
-          <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
+          <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-600 leading-relaxed">
             Choose your preferred date, time slot, and interview format to connect directly with our engineering panel.
           </p>
         </div>
@@ -398,15 +398,15 @@ export default function InterviewSchedulePage() {
               </div>
             </div>
 
-            <div className="bg-dark-gradient text-white p-7 rounded-3xl shadow-xl space-y-3">
-              <span className="text-xs font-bold uppercase tracking-wider text-primary-soft">
+            <div className="bg-primary-light border border-primary-border text-foreground p-7 rounded-xl space-y-3">
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
                 Direct HR Contact
               </span>
-              <h4 className="font-bold text-base">Questions About Your Interview?</h4>
-              <p className="text-xs text-slate-300 leading-relaxed">
+              <h4 className="font-bold text-base text-slate-900">Questions About Your Interview?</h4>
+              <p className="text-xs text-slate-600 leading-relaxed">
                 Reach out to our talent acquisition desk directly if you need to reschedule or clarify any technical requirements:
               </p>
-              <div className="pt-2 text-xs text-primary-muted space-y-1 font-mono">
+              <div className="pt-2 text-xs text-primary-hover space-y-1 font-mono font-semibold">
                 <p>Email: careers@macreel.co.in</p>
                 <p>Desk: +91 120 422 4777</p>
               </div>

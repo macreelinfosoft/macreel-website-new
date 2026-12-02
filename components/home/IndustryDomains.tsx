@@ -68,23 +68,23 @@ export function IndustryDomains() {
           ))}
 
           {/* 6th Balanced Consultation Item */}
-          <div className="bg-dark-bg text-white rounded-xl p-8 flex flex-col justify-between">
+          <div className="bg-primary-light border border-primary-border text-foreground rounded-xl p-8 flex flex-col justify-between">
             <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">
                 06 • Bespoke Engineering
               </p>
-              <h3 className="mt-2 text-xl font-bold leading-snug">
+              <h3 className="mt-2 text-xl font-bold leading-snug text-slate-900">
                 Have a Specialized Industry Workflow?
               </h3>
-              <p className="mt-3 text-sm text-slate-300 leading-relaxed">
+              <p className="mt-3 text-sm text-slate-600 leading-relaxed">
                 Our senior architects design custom software, portals, and ERP integrations around your exact operational rules and compliance needs.
               </p>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-white/15">
+            <div className="mt-6 pt-4 border-t border-primary-border">
               <Link
                 href="/enquiry"
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-primary-soft hover:text-primary-muted"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:text-primary-hover"
               >
                 Schedule Technical Discovery
                 <Icon name="arrow-right" size={14} />

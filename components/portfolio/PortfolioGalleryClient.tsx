@@ -43,7 +43,7 @@ export function PortfolioGalleryClient() {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
                   isActive
-                    ? "bg-dark-bg text-white"
+                    ? "bg-primary text-white"
                     : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
                 }`}
               >

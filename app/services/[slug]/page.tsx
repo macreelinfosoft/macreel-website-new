@@ -44,9 +44,9 @@ export default async function ServiceDetailPage({
   return (
     <main className="min-h-screen bg-white">
       {/* Full-Width Dark Banner Header (Matches Reference) */}
-      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-primary-light/70 text-foreground py-12 sm:py-14 border-b border-primary-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary">
             {service.category}
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
@@ -69,7 +69,7 @@ export default async function ServiceDetailPage({
           {/* Left Sticky Sidebar */}
           <aside className="lg:col-span-3 lg:sticky lg:top-24 space-y-6">
             <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-50/70">
-              <div className="px-4 py-3 bg-dark-bg text-white text-xs font-bold uppercase tracking-wider">
+              <div className="px-4 py-3 bg-primary text-white text-xs font-bold uppercase tracking-wider">
                 Our Services
               </div>
               <nav className="divide-y divide-slate-200">
