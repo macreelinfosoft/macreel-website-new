@@ -13,7 +13,7 @@ export function AchievementsSection() {
   ];
 
   return (
-    <section className="py-20 bg-primary-light/60 border-y border-primary-border/60 text-foreground">
+    <section className="py-20 bg-soft-grid border-y border-primary-border/60 text-foreground">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-14">
           <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">

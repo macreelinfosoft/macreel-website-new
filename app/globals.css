@@ -46,6 +46,25 @@
       var(--color-primary-dark));
 }
 
+/* Subtle architectural grid + soft primary glow for light banners & feature bands */
+.bg-soft-grid {
+  background-color: var(--color-primary-light);
+  background-image:
+    radial-gradient(circle at 85% 15%, color-mix(in srgb, var(--color-primary) 10%, transparent) 0%, transparent 45%),
+    radial-gradient(circle at 15% 85%, color-mix(in srgb, var(--color-primary-soft) 14%, transparent) 0%, transparent 45%),
+    linear-gradient(to right, color-mix(in srgb, var(--color-primary) 6%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-primary) 6%, transparent) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+/* Subtle ambient corner glow for white sections */
+.bg-soft-glow {
+  background-color: var(--surface);
+  background-image:
+    radial-gradient(circle at 90% 10%, color-mix(in srgb, var(--color-primary) 6%, transparent) 0%, transparent 40%),
+    radial-gradient(circle at 10% 90%, color-mix(in srgb, var(--color-primary-muted) 10%, transparent) 0%, transparent 40%);
+}
+
 body {
   background: var(--background);
   color: var(--foreground);

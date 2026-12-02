@@ -30,7 +30,7 @@ export function WhyChooseUs() {
   ];
 
   return (
-    <section className="w-full py-20 bg-white text-foreground border-b border-slate-200">
+    <section className="w-full py-20 bg-soft-glow text-foreground border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Left Column: Clearly Visible Photography + Editorial Intro */}

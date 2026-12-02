@@ -16,7 +16,7 @@ export function CTASection({
   buttonLink = "/contact",
 }: CTASectionProps) {
   return (
-    <section className="w-full relative overflow-hidden py-16 sm:py-20 bg-primary-light border-t border-primary-border text-foreground">
+    <section className="w-full relative overflow-hidden py-16 sm:py-20 bg-soft-grid border-t border-primary-border text-foreground">
       <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
           Start Your Project With Us

@@ -14,7 +14,7 @@ export default function TechnologiesPage() {
   return (
     <main className="min-h-screen bg-white">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-primary-light/70 text-foreground py-12 sm:py-14 border-b border-primary-border/60">
+      <section className="w-full bg-soft-grid text-foreground py-12 sm:py-14 border-b border-primary-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-bold uppercase tracking-widest text-primary">
             Engineering Capabilities
