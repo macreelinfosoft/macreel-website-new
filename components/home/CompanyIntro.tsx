@@ -20,7 +20,7 @@ export function CompanyIntro() {
               <img
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
                 alt="Macreel Engineering Team Discussion"
-                className="w-full h-80 sm:h-96 object-cover"
+                className="w-full h-72 sm:h-80 object-cover"
               />
             </div>
 
@@ -41,7 +41,7 @@ export function CompanyIntro() {
           {/* Right Column: Narrative */}
           <div className="lg:col-span-7 space-y-5 order-1 lg:order-2">
             <p className="text-xs font-bold uppercase tracking-widest text-primary">
-              {"// About Macreel Infosoft • Est. 2011"}
+              {"About Macreel Infosoft • Est. 2011"}
             </p>
 
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
@@ -49,20 +49,16 @@ export function CompanyIntro() {
               <span className="text-primary">12+ Years of Experience</span>
             </h2>
 
-            <div className="space-y-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+            <div className="space-y-3.5 text-sm sm:text-base text-slate-600 leading-relaxed">
               <p>
                 <strong className="text-slate-900 font-semibold">
                   Macreel Infosoft Pvt. Ltd.
                 </strong>{" "}
-                is a leading software development company in Delhi NCR, India, recognised for delivering innovative IT solutions across website design and development, Software Development, Mobile App Development, and Digital Marketing. With over a decade of experience, we focus on creating scalable and customised software solutions tailored to your business goals.
+                is a leading software development company in Delhi NCR, delivering scalable custom software, responsive websites, and user-friendly mobile apps built with modern technologies.
               </p>
 
               <p>
-                Our talented team excels in developing responsive and user-friendly mobile apps and software using the latest technologies to ensure swift project delivery and seamless post-launch support. As a top software development company in Noida, we combine creativity and technical expertise to build engaging UI designs that drive business growth.
-              </p>
-
-              <p>
-                Beyond software, we are also a trusted digital marketing agency specialising in boosting your online presence, engaging your audience, and driving conversions. Choose Macreel Infosoft to elevate your business with end-to-end digital solutions crafted to meet your unique needs.
+                Based in Noida, we combine creative UI design, swift agile delivery, and results-driven digital marketing with seamless post-launch support to help businesses grow online.
               </p>
             </div>
 

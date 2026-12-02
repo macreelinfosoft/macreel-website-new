@@ -71,13 +71,12 @@ export default function HomePage() {
         <BlogSection />
       </div>
 
-      {/* 12. Strong Enquiry CTA */}
+      {/* 13. Strong Enquiry CTA */}
       <div data-aos="fade-up">
         <CTASection
-          title="Ready to Build Your Enterprise Digital Solution?"
-          subtitle="Connect directly with our senior software architects to review your technical specifications under NDA."
-          buttonText="Request Project Proposal"
-          buttonLink="/enquiry"
+          title="Let's Build Your Software & Website!"
+          buttonText="Contact Us"
+          buttonLink="/contact"
         />
       </div>
     </main>
