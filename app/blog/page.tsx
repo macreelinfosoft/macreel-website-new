@@ -14,15 +14,15 @@ export default function BlogPage() {
   return (
     <main className="min-h-screen bg-white">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
             Engineering Insights
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             Engineering Blog
           </h1>
-          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+          <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
           <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
             Practical articles from our engineering team on custom enterprise software, web portals, and mobile application development.
           </p>
@@ -51,7 +51,7 @@ export default function BlogPage() {
 
               <div className="md:col-span-8">
                 <div className="flex flex-wrap items-center gap-2.5 text-xs font-medium text-slate-500">
-                  <span className="font-bold uppercase tracking-wider text-blue-600">
+                  <span className="font-bold uppercase tracking-wider text-primary">
                     {post.category}
                   </span>
                   <span>•</span>

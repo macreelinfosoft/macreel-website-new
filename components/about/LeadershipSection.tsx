@@ -6,7 +6,7 @@ export function LeadershipSection() {
     <section id="leadership" className="w-full py-20 bg-slate-50 border-b border-slate-200/80 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-600 mb-2">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
             Board of Directors &amp; Governance
           </p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
@@ -47,7 +47,7 @@ export function LeadershipSection() {
                 }`}
               >
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-blue-600">
+                  <p className="text-xs font-bold uppercase tracking-wider text-primary">
                     {director.role} • {director.experience}
                   </p>
                   <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mt-1">
@@ -62,7 +62,7 @@ export function LeadershipSection() {
                   {director.bio}
                 </p>
 
-                <blockquote className="border-l-2 border-blue-600 pl-5 py-1 text-sm sm:text-base text-slate-800 italic leading-relaxed">
+                <blockquote className="border-l-2 border-primary pl-5 py-1 text-sm sm:text-base text-slate-800 italic leading-relaxed">
                   &ldquo;{director.quote}&rdquo;
                 </blockquote>
 

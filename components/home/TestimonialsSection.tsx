@@ -20,9 +20,9 @@ export function TestimonialsSection() {
         {/* Clean Editorial Endorsement Layout (No Heavy Cards) */}
         <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Featured Quote (Left 7 Cols) */}
-          <div className="lg:col-span-7 border-l-4 border-blue-600 bg-slate-50/80 p-8 sm:p-10">
+          <div className="lg:col-span-7 border-l-4 border-primary bg-slate-50/80 p-8 sm:p-10">
             <div className="flex items-center justify-between gap-4 mb-5">
-              <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
                 Featured Enterprise Partnership
               </span>
               <div className="flex items-center gap-1 text-amber-500">
@@ -63,7 +63,7 @@ export function TestimonialsSection() {
             {others.map((t) => (
               <div key={t.id} className="py-6 first:pt-2 last:pb-2">
                 <div className="flex items-center justify-between mb-2.5">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-blue-600">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-primary">
                     {t.industry}
                   </span>
                   <div className="flex items-center gap-0.5 text-amber-500">
@@ -111,7 +111,7 @@ export function TestimonialsSection() {
           </div>
           <Link
             href="/enquiry"
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-blue-600 hover:text-blue-700 shrink-0"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-primary hover:text-primary-hover shrink-0"
           >
             Start Your Project With Us
             <Icon name="arrow-right" size={14} />

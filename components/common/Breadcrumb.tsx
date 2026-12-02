@@ -17,7 +17,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
         <li>
           <Link
             href="/"
-            className="hover:text-blue-600 transition-colors flex items-center gap-1"
+            className="hover:text-primary transition-colors flex items-center gap-1"
           >
             Home
           </Link>
@@ -34,7 +34,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
               ) : (
                 <Link
                   href={item.href}
-                  className="hover:text-blue-600 transition-colors"
+                  className="hover:text-primary transition-colors"
                 >
                   {item.label}
                 </Link>

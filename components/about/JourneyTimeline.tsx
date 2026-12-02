@@ -11,12 +11,12 @@ export function JourneyTimeline() {
   ];
 
   return (
-    <section className="w-full py-20 sm:py-24 bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white relative overflow-hidden">
+    <section className="w-full py-20 sm:py-24 bg-dark-gradient text-white relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:28px_28px] opacity-15 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-400 mb-3">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft mb-3">
             Milestones &amp; Heritage
           </p>
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
@@ -39,7 +39,7 @@ export function JourneyTimeline() {
               <div className="text-3xl sm:text-4xl font-black font-mono text-white">
                 {stat.value}
               </div>
-              <div className="text-sm font-bold text-blue-300 mt-1.5">
+              <div className="text-sm font-bold text-primary-muted mt-1.5">
                 {stat.label}
               </div>
               <div className="text-xs text-slate-400 mt-0.5">{stat.detail}</div>
@@ -49,7 +49,7 @@ export function JourneyTimeline() {
 
         {/* Clean Editorial Timeline */}
         <div className="max-w-4xl mx-auto">
-          <h3 className="text-xs font-bold text-center text-blue-300 mb-10 tracking-widest uppercase">
+          <h3 className="text-xs font-bold text-center text-primary-muted mb-10 tracking-widest uppercase">
             Chronological Growth &amp; Evolution
           </h3>
 
@@ -63,7 +63,7 @@ export function JourneyTimeline() {
                     isEven ? "sm:flex-row-reverse" : ""
                   }`}
                 >
-                  <div className="absolute left-4 sm:left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-blue-500 ring-4 ring-slate-900 z-10" />
+                  <div className="absolute left-4 sm:left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-primary ring-4 ring-dark-bg z-10" />
 
                   <div
                     className={`ml-10 sm:ml-0 sm:w-1/2 ${
@@ -76,7 +76,7 @@ export function JourneyTimeline() {
                           isEven ? "justify-start" : "sm:justify-end justify-start"
                         }`}
                       >
-                        <span className="font-mono text-sm font-bold text-blue-400">
+                        <span className="font-mono text-sm font-bold text-primary-soft">
                           {item.year}
                         </span>
                         {item.metric && (

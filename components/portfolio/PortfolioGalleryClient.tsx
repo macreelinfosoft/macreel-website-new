@@ -43,7 +43,7 @@ export function PortfolioGalleryClient() {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
                   isActive
-                    ? "bg-slate-900 text-white"
+                    ? "bg-dark-bg text-white"
                     : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
                 }`}
               >
@@ -81,13 +81,13 @@ export function PortfolioGalleryClient() {
                   alt={project.title}
                   className="w-full h-full object-cover object-top group-hover:object-bottom transition-[object-position] duration-[3500ms] ease-linear"
                 />
-                <span className="absolute bottom-3 right-3 px-2.5 py-1 rounded bg-slate-950/80 text-white text-[11px] font-semibold opacity-0 group-hover:opacity-100 transition-opacity">
+                <span className="absolute bottom-3 right-3 px-2.5 py-1 rounded bg-dark-base/80 text-white text-[11px] font-semibold opacity-0 group-hover:opacity-100 transition-opacity">
                   View Preview
                 </span>
               </button>
 
               <div className="mt-4 flex items-center justify-between gap-2 text-xs">
-                <span className="font-bold uppercase tracking-wider text-blue-600">
+                <span className="font-bold uppercase tracking-wider text-primary">
                   {project.category}
                 </span>
                 <span className="text-slate-400 font-medium truncate">
@@ -95,7 +95,7 @@ export function PortfolioGalleryClient() {
                 </span>
               </div>
 
-              <h2 className="mt-1.5 text-lg font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
+              <h2 className="mt-1.5 text-lg font-bold text-slate-900 group-hover:text-primary transition-colors">
                 <button
                   type="button"
                   onClick={() => setSelectedProject(project)}
@@ -114,7 +114,7 @@ export function PortfolioGalleryClient() {
               <button
                 type="button"
                 onClick={() => setSelectedProject(project)}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:text-blue-700 cursor-pointer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:text-primary-hover cursor-pointer"
               >
                 Inspect Project
                 <Icon name="arrow-right" size={14} />
@@ -133,7 +133,7 @@ export function PortfolioGalleryClient() {
       {/* Lightbox Modal for Project Preview */}
       {selectedProject && (
         <div
-          className="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-xs flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-dark-base/80 backdrop-blur-xs flex items-center justify-center p-4"
           onClick={() => setSelectedProject(null)}
         >
           <div
@@ -142,7 +142,7 @@ export function PortfolioGalleryClient() {
           >
             <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 sticky top-0 bg-white z-10">
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-wider text-blue-600">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-primary">
                   {selectedProject.category} • {selectedProject.client}
                 </p>
                 <h3 className="text-lg sm:text-xl font-extrabold text-slate-900">
@@ -182,7 +182,7 @@ export function PortfolioGalleryClient() {
                       <Icon
                         name="check"
                         size={15}
-                        className="text-blue-600 shrink-0 mt-0.5"
+                        className="text-primary shrink-0 mt-0.5"
                       />
                       <span>{del}</span>
                     </li>
@@ -200,7 +200,7 @@ export function PortfolioGalleryClient() {
                 </button>
                 <Link
                   href={`/enquiry?service=${encodeURIComponent(selectedProject.title)}`}
-                  className="inline-flex items-center gap-1.5 px-5 py-2 rounded-lg text-xs font-bold text-white bg-blue-600 hover:bg-blue-700"
+                  className="inline-flex items-center gap-1.5 px-5 py-2 rounded-lg text-xs font-bold text-white bg-primary hover:bg-primary-hover"
                 >
                   Request Similar Solution
                   <Icon name="arrow-right" size={14} />

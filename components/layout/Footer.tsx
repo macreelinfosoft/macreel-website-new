@@ -8,7 +8,7 @@ import { footerServices, footerTechnologies, quickLinks } from "@/data/navigatio
 
 export function Footer() {
   return (
-    <footer className="bg-slate-950 text-slate-400 pt-16 pb-12 border-t border-slate-900 mt-auto">
+    <footer className="bg-dark-base text-slate-400 pt-16 pb-12 border-t border-slate-900 mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
           {/* Company Bio */}
@@ -25,7 +25,7 @@ export function Footer() {
                 <span className="font-extrabold text-xl leading-none text-white tracking-tight">
                   MACREEL
                 </span>
-                <span className="text-[10px] uppercase font-bold tracking-widest text-blue-400 mt-0.5">
+                <span className="text-[10px] uppercase font-bold tracking-widest text-primary-soft mt-0.5">
                   Infosoft
                 </span>
               </div>
@@ -35,7 +35,7 @@ export function Footer() {
             </p>
             <div className="pt-2 space-y-2 text-xs text-slate-400">
               <div className="flex items-start gap-2.5">
-                <Icon name="map-pin" size={16} className="text-blue-400 shrink-0 mt-0.5" />
+                <Icon name="map-pin" size={16} className="text-primary-soft shrink-0 mt-0.5" />
                 <span>
                   {companyInfo.contact.address.street},{" "}
                   {companyInfo.contact.address.city},{" "}
@@ -45,7 +45,7 @@ export function Footer() {
                 </span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Icon name="phone" size={16} className="text-blue-400 shrink-0" />
+                <Icon name="phone" size={16} className="text-primary-soft shrink-0" />
                 <a
                   href={`tel:${companyInfo.contact.phone}`}
                   className="hover:text-white transition-colors"
@@ -54,7 +54,7 @@ export function Footer() {
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
-                <Icon name="mail" size={16} className="text-blue-400 shrink-0" />
+                <Icon name="mail" size={16} className="text-primary-soft shrink-0" />
                 <a
                   href={`mailto:${companyInfo.contact.email}`}
                   className="hover:text-white transition-colors"
@@ -120,7 +120,7 @@ export function Footer() {
                 </li>
               ))}
             </ul>
-            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
+            <div className="p-4 rounded-xl bg-dark-bg border border-slate-800 space-y-2">
               <span className="block text-xs font-semibold text-white">
                 Client Project Enquiry
               </span>
@@ -129,7 +129,7 @@ export function Footer() {
               </p>
               <Link
                 href="/enquiry"
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-400 hover:text-blue-300 transition-colors pt-1"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-primary-soft hover:text-primary-muted transition-colors pt-1"
               >
                 Submit Project Enquiry
                 <Icon name="arrow-right" size={14} />

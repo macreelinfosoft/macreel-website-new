@@ -19,7 +19,7 @@ export function OfficeLocation() {
           </div>
 
           <div className="lg:col-span-7 space-y-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-blue-600">
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
               Infrastructure &amp; Operations
             </p>
 
@@ -32,7 +32,7 @@ export function OfficeLocation() {
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-slate-200">
-              <div className="border-l-2 border-blue-600 pl-4">
+              <div className="border-l-2 border-primary pl-4">
                 <strong className="block text-xs font-bold uppercase tracking-wider text-slate-400">
                   Registered Address
                 </strong>
@@ -47,7 +47,7 @@ export function OfficeLocation() {
                 </strong>
                 <a
                   href={`tel:${companyInfo.contact.phone}`}
-                  className="text-sm font-semibold text-slate-800 hover:text-blue-600 transition-colors mt-1 block"
+                  className="text-sm font-semibold text-slate-800 hover:text-primary transition-colors mt-1 block"
                 >
                   {companyInfo.contact.phone}
                 </a>
@@ -60,14 +60,14 @@ export function OfficeLocation() {
             <div className="pt-2 flex flex-wrap items-center gap-5">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-xs sm:text-sm text-white bg-primary hover:bg-primary-hover transition-colors"
               >
                 Schedule an In-Person Meeting
                 <Icon name="arrow-right" size={15} />
               </Link>
               <Link
                 href="/enquiry"
-                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-700 hover:text-blue-600 transition-colors"
+                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-700 hover:text-primary transition-colors"
               >
                 Request Digital Proposal
                 <Icon name="arrow-right" size={14} />

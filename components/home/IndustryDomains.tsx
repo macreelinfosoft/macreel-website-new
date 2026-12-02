@@ -31,10 +31,10 @@ export function IndustryDomains() {
                 </Link>
 
                 <div className="mt-4 flex items-center gap-2.5">
-                  <span className="font-mono text-xs font-bold text-blue-600">
+                  <span className="font-mono text-xs font-bold text-primary">
                     0{idx + 1}
                   </span>
-                  <h3 className="text-lg font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
+                  <h3 className="text-lg font-bold text-slate-900 group-hover:text-primary transition-colors">
                     <Link href={`/industries/${domain.slug}`}>{domain.name}</Link>
                   </h3>
                 </div>
@@ -52,7 +52,7 @@ export function IndustryDomains() {
               <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
                 <Link
                   href={`/industries/${domain.slug}`}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:text-blue-700"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:text-primary-hover"
                 >
                   View Industry Solutions
                   <Icon name="arrow-right" size={14} />
@@ -68,9 +68,9 @@ export function IndustryDomains() {
           ))}
 
           {/* 6th Balanced Consultation Item */}
-          <div className="bg-slate-900 text-white rounded-xl p-8 flex flex-col justify-between">
+          <div className="bg-dark-bg text-white rounded-xl p-8 flex flex-col justify-between">
             <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+              <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
                 06 • Bespoke Engineering
               </p>
               <h3 className="mt-2 text-xl font-bold leading-snug">
@@ -84,7 +84,7 @@ export function IndustryDomains() {
             <div className="mt-6 pt-4 border-t border-white/15">
               <Link
                 href="/enquiry"
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-400 hover:text-blue-300"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-primary-soft hover:text-primary-muted"
               >
                 Schedule Technical Discovery
                 <Icon name="arrow-right" size={14} />

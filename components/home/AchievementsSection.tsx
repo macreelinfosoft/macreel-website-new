@@ -13,12 +13,12 @@ export function AchievementsSection() {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white relative overflow-hidden">
+    <section className="py-20 bg-dark-gradient text-white relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:24px_24px] opacity-15 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-14">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-400 mb-3">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft mb-3">
             Verified Performance &amp; Milestones
           </p>
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
@@ -35,7 +35,7 @@ export function AchievementsSection() {
               <div className="text-3xl sm:text-4xl font-black font-mono text-white">
                 {stat.value}
               </div>
-              <div className="text-sm font-bold text-blue-300 mt-2">
+              <div className="text-sm font-bold text-primary-muted mt-2">
                 {stat.label}
               </div>
               <div className="text-xs text-slate-400 mt-1 leading-relaxed">
@@ -51,7 +51,7 @@ export function AchievementsSection() {
           </span>
           <Link
             href="/about"
-            className="text-blue-400 hover:text-blue-300 font-semibold inline-flex items-center gap-1"
+            className="text-primary-soft hover:text-primary-muted font-semibold inline-flex items-center gap-1"
           >
             Read Our Full Corporate Story
             <Icon name="arrow-right" size={13} />

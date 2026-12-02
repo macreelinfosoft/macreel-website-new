@@ -30,7 +30,7 @@ export function FAQSection() {
                 <button
                   type="button"
                   onClick={() => toggleFAQ(idx)}
-                  className="w-full text-left py-5 flex items-center justify-between gap-4 hover:text-blue-600 transition-colors cursor-pointer"
+                  className="w-full text-left py-5 flex items-center justify-between gap-4 hover:text-primary transition-colors cursor-pointer"
                   aria-expanded={isOpen}
                 >
                   <span className="font-bold text-sm sm:text-base text-slate-900 pr-2">
@@ -39,7 +39,7 @@ export function FAQSection() {
                   <Icon
                     name="chevron-down"
                     size={18}
-                    className={`text-slate-500 shrink-0 transition-transform duration-200 ${isOpen ? "rotate-180 text-blue-600" : ""
+                    className={`text-slate-500 shrink-0 transition-transform duration-200 ${isOpen ? "rotate-180 text-primary" : ""
                       }`}
                   />
                 </button>
@@ -60,7 +60,7 @@ export function FAQSection() {
         <div className="mt-10 text-center">
           <Link
             href="/enquiry"
-            className="inline-flex items-center gap-1.5 text-sm font-bold text-blue-600 hover:text-blue-700 hover:underline"
+            className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:text-primary-hover hover:underline"
           >
             Have a specific architecture question? Ask our solutions architect
             <Icon name="arrow-right" size={14} />

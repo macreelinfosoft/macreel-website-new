@@ -41,15 +41,15 @@ export default function CareersPage() {
   return (
     <main className="min-h-screen bg-white">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
             Join Our Engineering Team
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             Careers at Macreel Infosoft
           </h1>
-          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+          <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
         </div>
       </section>
 
@@ -69,7 +69,7 @@ export default function CareersPage() {
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <a
                 href="#openings"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-bold text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-bold text-sm text-white bg-primary hover:bg-primary-hover transition-colors"
               >
                 View Open Positions ({jobOpeningsData.length})
                 <Icon name="arrow-right" size={15} />
@@ -109,7 +109,7 @@ export default function CareersPage() {
                 key={idx}
                 className="border-t-2 border-slate-200 pt-5"
               >
-                <div className="font-mono text-sm font-bold text-blue-600 mb-2">
+                <div className="font-mono text-sm font-bold text-primary mb-2">
                   0{idx + 1}
                 </div>
                 <h3 className="text-base font-bold text-slate-900">{perk.title}</h3>
@@ -125,7 +125,7 @@ export default function CareersPage() {
         <section id="openings" data-aos="fade-up" className="mt-20 scroll-mt-24">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-6 mb-8">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
                 Join the Team
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
@@ -141,7 +141,7 @@ export default function CareersPage() {
                   onClick={() => setSelectedDept(dept)}
                   className={`px-4 py-2 rounded-xl text-xs font-bold transition-all ${
                     selectedDept === dept
-                      ? "bg-blue-600 text-white shadow-xs"
+                      ? "bg-primary text-white shadow-xs"
                       : "bg-white text-slate-700 hover:bg-slate-100 border border-slate-200"
                   }`}
                 >
@@ -155,12 +155,12 @@ export default function CareersPage() {
             {filteredJobs.map((job) => (
               <div
                 key={job.id}
-                className="bg-white p-7 rounded-3xl border border-slate-200/90 shadow-xs hover:border-blue-300 hover:shadow-md transition-all"
+                className="bg-white p-7 rounded-3xl border border-slate-200/90 shadow-xs hover:border-primary-border hover:shadow-md transition-all"
               >
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-100">
                   <div>
                     <div className="flex items-center gap-2.5 mb-2">
-                      <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200">
+                      <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-primary-light text-primary-hover border border-primary-border">
                         {job.department}
                       </span>
                       <span className="text-xs font-medium text-slate-500">
@@ -180,13 +180,13 @@ export default function CareersPage() {
                   <div className="flex flex-wrap items-center gap-3">
                     <button
                       onClick={() => handleApply(job.title)}
-                      className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-xs"
+                      className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-primary hover:bg-primary-hover transition-all shadow-xs"
                     >
                       Apply for Position
                     </button>
                     <Link
                       href={`/interview-schedule?role=${encodeURIComponent(job.title)}`}
-                      className="px-5 py-2.5 rounded-xl text-xs font-bold text-blue-600 bg-blue-50 hover:bg-blue-100 border border-blue-200 transition-all"
+                      className="px-5 py-2.5 rounded-xl text-xs font-bold text-primary bg-primary-light hover:bg-primary-light border border-primary-border transition-all"
                     >
                       Schedule Interview
                     </Link>
@@ -236,7 +236,7 @@ export default function CareersPage() {
         <section id="application-form" className="mt-20 scroll-mt-24">
           <div className="bg-white p-8 sm:p-12 rounded-3xl border border-slate-200/90 shadow-sm max-w-4xl mx-auto">
             <div className="text-center mb-8">
-              <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
                 Direct Candidate Application
               </span>
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mt-1">
@@ -261,7 +261,7 @@ export default function CareersPage() {
                 <div className="pt-2">
                   <Link
                     href={`/interview-schedule?name=${encodeURIComponent(candidateName)}&role=${encodeURIComponent(appliedRole)}`}
-                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700"
+                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl text-xs font-bold text-white bg-primary hover:bg-primary-hover"
                   >
                     Select an Interview Date & Slot
                     <Icon name="arrow-right" size={14} />
@@ -281,7 +281,7 @@ export default function CareersPage() {
                       placeholder="e.g. Vikas Verma"
                       value={candidateName}
                       onChange={(e) => setCandidateName(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                     />
                   </div>
                   <div>
@@ -294,7 +294,7 @@ export default function CareersPage() {
                       placeholder="e.g. vikas.verma@example.com"
                       value={candidateEmail}
                       onChange={(e) => setCandidateEmail(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                     />
                   </div>
                 </div>
@@ -310,7 +310,7 @@ export default function CareersPage() {
                       placeholder="+91 98765 43210"
                       value={candidatePhone}
                       onChange={(e) => setCandidatePhone(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                     />
                   </div>
                   <div>
@@ -320,7 +320,7 @@ export default function CareersPage() {
                     <select
                       value={appliedRole}
                       onChange={(e) => setAppliedRole(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all bg-white"
                     >
                       {jobOpeningsData.map((j) => (
                         <option key={j.id} value={j.title}>
@@ -336,7 +336,7 @@ export default function CareersPage() {
                     <select
                       value={candidateExp}
                       onChange={(e) => setCandidateExp(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all bg-white"
                     >
                       <option>1 - 2 Years</option>
                       <option>3 - 4 Years</option>
@@ -356,7 +356,7 @@ export default function CareersPage() {
                     placeholder="https://drive.google.com/file/... or https://linkedin.com/in/..."
                     value={candidateResume}
                     onChange={(e) => setCandidateResume(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                   />
                 </div>
 
@@ -369,21 +369,21 @@ export default function CareersPage() {
                     placeholder="Mention primary frameworks, top projects, current notice period, and CTC expectations..."
                     value={candidateCover}
                     onChange={(e) => setCandidateCover(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                   />
                 </div>
 
                 <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
                   <button
                     type="submit"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl font-bold text-white bg-primary hover:bg-primary-hover transition-all shadow-md shadow-primary/20"
                   >
                     Submit Application
                     <Icon name="arrow-right" size={16} />
                   </button>
                   <Link
                     href="/interview-schedule"
-                    className="text-xs font-bold text-blue-600 hover:underline flex items-center gap-1"
+                    className="text-xs font-bold text-primary hover:underline flex items-center gap-1"
                   >
                     Want to pick an exact interview slot? Click here
                     <Icon name="arrow-right" size={14} />

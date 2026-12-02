@@ -27,7 +27,7 @@ export function FeaturedProjects() {
                   }`}
               >
                 <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-blue-100 text-blue-800">
+                  <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-primary-light text-primary-hover">
                     {project.industry}
                   </span>
                   <span className="text-xs font-medium text-slate-500">
@@ -50,7 +50,7 @@ export function FeaturedProjects() {
                       key={mIdx}
                       className="bg-white p-3.5 rounded-xl border border-slate-200/80 text-center"
                     >
-                      <div className="text-xl sm:text-2xl font-black text-blue-600 font-mono">
+                      <div className="text-xl sm:text-2xl font-black text-primary font-mono">
                         {m.value}
                       </div>
                       <div className="text-[11px] font-medium text-slate-500 mt-0.5 leading-tight">
@@ -81,7 +81,7 @@ export function FeaturedProjects() {
                 <div className="pt-3">
                   <Link
                     href={`/enquiry?service=${encodeURIComponent(project.title)}`}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-xs"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-primary hover:bg-primary-hover transition-all shadow-xs"
                   >
                     Discuss a Similar Project
                     <Icon name="arrow-right" size={14} />
@@ -100,7 +100,7 @@ export function FeaturedProjects() {
                     alt={project.title}
                     className="w-full h-72 sm:h-84 object-cover group-hover:scale-105 transition-transform duration-700"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-dark-base/60 via-transparent to-transparent" />
                   <div className="absolute bottom-4 left-4 right-4 p-3 rounded-xl bg-white/95 backdrop-blur-md border border-white/60 shadow-md">
                     <span className="text-xs font-bold text-slate-900 block truncate">
                       {project.title}

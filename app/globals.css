@@ -1,8 +1,49 @@
 @import "tailwindcss";
 
 :root {
+  /* Base Page & Surface Colors */
   --background: #f8fafc;
   --foreground: #0f172a;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+
+  /* Primary Brand Color Palette — edit these values to re-theme the entire site */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-light: #eff6ff;
+  --color-primary-border: #bfdbfe;
+  --color-primary-soft: #60a5fa;
+  --color-primary-muted: #93c5fd;
+  --color-primary-dark: #172554;
+
+  /* Dark Section & Banner Backgrounds */
+  --color-dark-bg: #0f172a;
+  --color-dark-base: #020617;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-light: var(--color-primary-light);
+  --color-primary-border: var(--color-primary-border);
+  --color-primary-soft: var(--color-primary-soft);
+  --color-primary-muted: var(--color-primary-muted);
+  --color-primary-dark: var(--color-primary-dark);
+
+  --color-dark-bg: var(--color-dark-bg);
+  --color-dark-base: var(--color-dark-base);
+}
+
+.bg-dark-gradient {
+  background: linear-gradient(to bottom right,
+      var(--color-dark-base),
+      var(--color-dark-bg),
+      var(--color-primary-dark));
 }
 
 body {
@@ -33,9 +74,12 @@ body {
 
 /* Floating animation for hero elements */
 @keyframes float {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0px);
   }
+
   50% {
     transform: translateY(-12px);
   }

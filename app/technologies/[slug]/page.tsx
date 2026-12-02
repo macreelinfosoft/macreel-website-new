@@ -44,15 +44,15 @@ export default async function TechnologyDetailPage({
   return (
     <main className="min-h-screen bg-white">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
             {tech.categoryLabel}
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             {tech.name}
           </h1>
-          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+          <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
         </div>
       </section>
 
@@ -69,7 +69,7 @@ export default async function TechnologyDetailPage({
           {/* Left Sticky Sidebar */}
           <aside className="lg:col-span-3 lg:sticky lg:top-24 space-y-6">
             <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-50/70">
-              <div className="px-4 py-3 bg-slate-900 text-white text-xs font-bold uppercase tracking-wider">
+              <div className="px-4 py-3 bg-dark-bg text-white text-xs font-bold uppercase tracking-wider">
                 Technologies
               </div>
               <nav className="divide-y divide-slate-200">
@@ -80,8 +80,8 @@ export default async function TechnologyDetailPage({
                       key={item.id}
                       href={`/technologies/${item.slug}`}
                       className={`flex items-center justify-between px-4 py-2.5 text-xs font-semibold transition-colors ${isActive
-                        ? "bg-blue-50 text-blue-700 border-l-2 border-blue-600"
-                        : "text-slate-700 hover:bg-white hover:text-blue-600"
+                        ? "bg-primary-light text-primary-hover border-l-2 border-primary"
+                        : "text-slate-700 hover:bg-white hover:text-primary"
                         }`}
                     >
                       <span>{item.name}</span>
@@ -94,7 +94,7 @@ export default async function TechnologyDetailPage({
 
             <Link
               href={`/enquiry?service=${encodeURIComponent(tech.name)}`}
-              className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-bold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors"
+              className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-bold text-xs sm:text-sm text-white bg-primary hover:bg-primary-hover transition-colors"
             >
               Enquire About {tech.name}
               <Icon name="arrow-right" size={14} />
@@ -118,7 +118,7 @@ export default async function TechnologyDetailPage({
                 <ul className="space-y-3">
                   {tech.keyFeatures.map((feat, idx) => (
                     <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-700">
-                      <Icon name="check" size={16} className="text-blue-600 shrink-0 mt-0.5" />
+                      <Icon name="check" size={16} className="text-primary shrink-0 mt-0.5" />
                       <span>{feat}</span>
                     </li>
                   ))}
@@ -151,15 +151,15 @@ export default async function TechnologyDetailPage({
                     <Link
                       key={idx}
                       href={`/services/${rel.slug}`}
-                      className="p-4 border-l-2 border-slate-200 hover:border-blue-600 bg-slate-50/70 hover:bg-blue-50/50 transition-all flex items-center justify-between group"
+                      className="p-4 border-l-2 border-slate-200 hover:border-primary bg-slate-50/70 hover:bg-primary-light/50 transition-all flex items-center justify-between group"
                     >
-                      <span className="font-bold text-sm text-slate-900 group-hover:text-blue-600 transition-colors">
+                      <span className="font-bold text-sm text-slate-900 group-hover:text-primary transition-colors">
                         {rel.title}
                       </span>
                       <Icon
                         name="arrow-right"
                         size={15}
-                        className="text-slate-400 group-hover:text-blue-600 transition-colors"
+                        className="text-slate-400 group-hover:text-primary transition-colors"
                       />
                     </Link>
                   ))}

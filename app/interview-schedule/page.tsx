@@ -40,15 +40,15 @@ export default function InterviewSchedulePage() {
   return (
     <main className="min-h-screen bg-slate-50">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
             Recruitment Portal
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             Schedule Technical Interview
           </h1>
-          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+          <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
           <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
             Choose your preferred date, time slot, and interview format to connect directly with our engineering panel.
           </p>
@@ -70,7 +70,7 @@ export default function InterviewSchedulePage() {
                   <h2 className="text-2xl font-black text-slate-900">
                     Interview Request Confirmed!
                   </h2>
-                  <p className="text-xs uppercase font-bold tracking-widest text-blue-600 mt-1">
+                  <p className="text-xs uppercase font-bold tracking-widest text-primary mt-1">
                     Booking Reference: MAC-INT-{bookingRef}
                   </p>
                 </div>
@@ -86,11 +86,11 @@ export default function InterviewSchedulePage() {
                   </div>
                   <div className="flex justify-between border-b border-slate-200/80 pb-2">
                     <span className="text-slate-500">Scheduled Date:</span>
-                    <span className="font-bold text-blue-600">{formData.preferredDate}</span>
+                    <span className="font-bold text-primary">{formData.preferredDate}</span>
                   </div>
                   <div className="flex justify-between border-b border-slate-200/80 pb-2">
                     <span className="text-slate-500">Time Slot:</span>
-                    <span className="font-bold text-blue-600">{formData.preferredTime}</span>
+                    <span className="font-bold text-primary">{formData.preferredTime}</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-500">Interview Mode:</span>
@@ -116,7 +116,7 @@ export default function InterviewSchedulePage() {
                   </button>
                   <Link
                     href="/careers"
-                    className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700"
+                    className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-primary hover:bg-primary-hover"
                   >
                     Return to Careers
                   </Link>
@@ -136,7 +136,7 @@ export default function InterviewSchedulePage() {
                       }
                       className={`cursor-pointer p-4 rounded-2xl border transition-all flex items-start gap-3 ${
                         formData.interviewMode === "virtual"
-                          ? "border-blue-600 bg-blue-50/60 ring-2 ring-blue-500/20"
+                          ? "border-primary bg-primary-light/60 ring-2 ring-blue-500/20"
                           : "border-slate-200 hover:bg-slate-50"
                       }`}
                     >
@@ -145,7 +145,7 @@ export default function InterviewSchedulePage() {
                         name="interviewMode"
                         checked={formData.interviewMode === "virtual"}
                         onChange={() => {}}
-                        className="mt-1 text-blue-600"
+                        className="mt-1 text-primary"
                       />
                       <div>
                         <div className="font-bold text-sm text-slate-900">
@@ -163,7 +163,7 @@ export default function InterviewSchedulePage() {
                       }
                       className={`cursor-pointer p-4 rounded-2xl border transition-all flex items-start gap-3 ${
                         formData.interviewMode === "in-person"
-                          ? "border-blue-600 bg-blue-50/60 ring-2 ring-blue-500/20"
+                          ? "border-primary bg-primary-light/60 ring-2 ring-blue-500/20"
                           : "border-slate-200 hover:bg-slate-50"
                       }`}
                     >
@@ -172,7 +172,7 @@ export default function InterviewSchedulePage() {
                         name="interviewMode"
                         checked={formData.interviewMode === "in-person"}
                         onChange={() => {}}
-                        className="mt-1 text-blue-600"
+                        className="mt-1 text-primary"
                       />
                       <div>
                         <div className="font-bold text-sm text-slate-900">
@@ -201,7 +201,7 @@ export default function InterviewSchedulePage() {
                         onChange={(e) =>
                           setFormData({ ...formData, name: e.target.value })
                         }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                       />
                     </div>
                     <div>
@@ -213,7 +213,7 @@ export default function InterviewSchedulePage() {
                         onChange={(e) =>
                           setFormData({ ...formData, email: e.target.value })
                         }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                       />
                     </div>
                   </div>
@@ -228,7 +228,7 @@ export default function InterviewSchedulePage() {
                         onChange={(e) =>
                           setFormData({ ...formData, phone: e.target.value })
                         }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                       />
                     </div>
                     <div>
@@ -237,7 +237,7 @@ export default function InterviewSchedulePage() {
                         onChange={(e) =>
                           setFormData({ ...formData, position: e.target.value })
                         }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all bg-white"
                       >
                         {jobOpeningsData.map((j) => (
                           <option key={j.id} value={j.title}>
@@ -269,7 +269,7 @@ export default function InterviewSchedulePage() {
                             preferredDate: e.target.value,
                           })
                         }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all bg-white"
                       />
                     </div>
                     <div>
@@ -284,7 +284,7 @@ export default function InterviewSchedulePage() {
                             preferredTime: e.target.value,
                           })
                         }
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all bg-white"
                       >
                         {timeSlots.map((slot, idx) => (
                           <option key={idx} value={slot}>
@@ -310,7 +310,7 @@ export default function InterviewSchedulePage() {
                           currentNoticePeriod: e.target.value,
                         })
                       }
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all bg-white"
                     >
                       <option>Immediate Joiner</option>
                       <option>15 Days</option>
@@ -330,7 +330,7 @@ export default function InterviewSchedulePage() {
                       onChange={(e) =>
                         setFormData({ ...formData, resumeUrl: e.target.value })
                       }
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                     />
                   </div>
                 </div>
@@ -346,13 +346,13 @@ export default function InterviewSchedulePage() {
                     onChange={(e) =>
                       setFormData({ ...formData, notes: e.target.value })
                     }
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20 hover:scale-[1.01] active:scale-[0.99]"
+                  className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-bold text-white bg-primary hover:bg-primary-hover transition-all shadow-md shadow-primary/20 hover:scale-[1.01] active:scale-[0.99]"
                 >
                   <Icon name="check" size={18} />
                   Confirm and Book Technical Interview
@@ -369,7 +369,7 @@ export default function InterviewSchedulePage() {
               </h3>
               <div className="space-y-4 text-xs text-slate-600">
                 <div className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold flex items-center justify-center shrink-0">
+                  <span className="w-6 h-6 rounded-full bg-primary-light text-primary-hover font-bold flex items-center justify-center shrink-0">
                     1
                   </span>
                   <div>
@@ -378,7 +378,7 @@ export default function InterviewSchedulePage() {
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold flex items-center justify-center shrink-0">
+                  <span className="w-6 h-6 rounded-full bg-primary-light text-primary-hover font-bold flex items-center justify-center shrink-0">
                     2
                   </span>
                   <div>
@@ -387,7 +387,7 @@ export default function InterviewSchedulePage() {
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold flex items-center justify-center shrink-0">
+                  <span className="w-6 h-6 rounded-full bg-primary-light text-primary-hover font-bold flex items-center justify-center shrink-0">
                     3
                   </span>
                   <div>
@@ -398,15 +398,15 @@ export default function InterviewSchedulePage() {
               </div>
             </div>
 
-            <div className="bg-gradient-to-br from-slate-900 to-blue-950 text-white p-7 rounded-3xl shadow-xl space-y-3">
-              <span className="text-xs font-bold uppercase tracking-wider text-blue-400">
+            <div className="bg-dark-gradient text-white p-7 rounded-3xl shadow-xl space-y-3">
+              <span className="text-xs font-bold uppercase tracking-wider text-primary-soft">
                 Direct HR Contact
               </span>
               <h4 className="font-bold text-base">Questions About Your Interview?</h4>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Reach out to our talent acquisition desk directly if you need to reschedule or clarify any technical requirements:
               </p>
-              <div className="pt-2 text-xs text-blue-300 space-y-1 font-mono">
+              <div className="pt-2 text-xs text-primary-muted space-y-1 font-mono">
                 <p>Email: careers@macreel.co.in</p>
                 <p>Desk: +91 120 422 4777</p>
               </div>

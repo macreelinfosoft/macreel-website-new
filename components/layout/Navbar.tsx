@@ -45,7 +45,7 @@ export function Navbar() {
               <span className="font-extrabold text-xl leading-none text-slate-900 tracking-tight">
                 MACREEL
               </span>
-              <span className="text-[10px] uppercase font-bold tracking-widest text-blue-600 mt-0.5">
+              <span className="text-[10px] uppercase font-bold tracking-widest text-primary mt-0.5">
                 Infosoft
               </span>
             </div>
@@ -56,8 +56,8 @@ export function Navbar() {
             <Link
               href="/"
               className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname === "/"
-                ? "text-blue-600 bg-blue-50/60"
-                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                ? "text-primary bg-primary-light/60"
+                : "text-slate-700 hover:text-primary hover:bg-slate-50"
                 }`}
             >
               Home
@@ -66,8 +66,8 @@ export function Navbar() {
             <Link
               href="/about"
               className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname === "/about"
-                ? "text-blue-600 bg-blue-50/60"
-                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                ? "text-primary bg-primary-light/60"
+                : "text-slate-700 hover:text-primary hover:bg-slate-50"
                 }`}
             >
               About Us
@@ -82,8 +82,8 @@ export function Navbar() {
               <Link
                 href="/services"
                 className={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname.startsWith("/services")
-                  ? "text-blue-600 bg-blue-50/60"
-                  : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                  ? "text-primary bg-primary-light/60"
+                  : "text-slate-700 hover:text-primary hover:bg-slate-50"
                   }`}
               >
                 Services
@@ -104,7 +104,7 @@ export function Navbar() {
                     </span>
                     <Link
                       href="/services"
-                      className="text-xs font-semibold text-blue-600 hover:underline flex items-center gap-1"
+                      className="text-xs font-semibold text-primary hover:underline flex items-center gap-1"
                     >
                       View All Services
                       <Icon name="arrow-right" size={12} />
@@ -116,11 +116,11 @@ export function Navbar() {
                       href={`/services/${srv.slug}`}
                       className="p-2.5 rounded-xl hover:bg-slate-50 transition-all flex items-start gap-3 group/item border border-transparent hover:border-slate-100"
                     >
-                      <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 group-hover/item:bg-blue-600 group-hover/item:text-white transition-colors">
+                      <div className="w-8 h-8 rounded-lg bg-primary-light text-primary flex items-center justify-center shrink-0 group-hover/item:bg-primary group-hover/item:text-white transition-colors">
                         <Icon name={srv.iconName} size={16} />
                       </div>
                       <div>
-                        <div className="font-semibold text-xs text-slate-900 group-hover/item:text-blue-600 transition-colors">
+                        <div className="font-semibold text-xs text-slate-900 group-hover/item:text-primary transition-colors">
                           {srv.title}
                         </div>
                         <p className="text-[11px] text-slate-500 line-clamp-1 mt-0.5">
@@ -136,8 +136,8 @@ export function Navbar() {
             <Link
               href="/technologies"
               className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname.startsWith("/technologies")
-                ? "text-blue-600 bg-blue-50/60"
-                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                ? "text-primary bg-primary-light/60"
+                : "text-slate-700 hover:text-primary hover:bg-slate-50"
                 }`}
             >
               Technologies
@@ -146,8 +146,8 @@ export function Navbar() {
             <Link
               href="/portfolio"
               className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname === "/portfolio"
-                ? "text-blue-600 bg-blue-50/60"
-                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                ? "text-primary bg-primary-light/60"
+                : "text-slate-700 hover:text-primary hover:bg-slate-50"
                 }`}
             >
               Portfolio
@@ -156,8 +156,8 @@ export function Navbar() {
             <Link
               href="/blog"
               className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname === "/blog"
-                ? "text-blue-600 bg-blue-50/60"
-                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                ? "text-primary bg-primary-light/60"
+                : "text-slate-700 hover:text-primary hover:bg-slate-50"
                 }`}
             >
               Blog
@@ -166,8 +166,8 @@ export function Navbar() {
             <Link
               href="/careers"
               className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname === "/careers"
-                ? "text-blue-600 bg-blue-50/60"
-                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                ? "text-primary bg-primary-light/60"
+                : "text-slate-700 hover:text-primary hover:bg-slate-50"
                 }`}
             >
               Careers
@@ -176,8 +176,8 @@ export function Navbar() {
             <Link
               href="/contact"
               className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors ${pathname === "/contact"
-                ? "text-blue-600 bg-blue-50/60"
-                : "text-slate-700 hover:text-blue-600 hover:bg-slate-50"
+                ? "text-primary bg-primary-light/60"
+                : "text-slate-700 hover:text-primary hover:bg-slate-50"
                 }`}
             >
               Contact Us
@@ -188,7 +188,7 @@ export function Navbar() {
           <div className="flex items-center gap-2 sm:gap-3">
             <Link
               href="/enquiry"
-              className="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-xs hover:shadow transition-all"
+              className="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-primary hover:bg-primary-hover shadow-xs hover:shadow transition-all"
             >
               <Icon name="arrow-right" size={14} />
               Enquiry
@@ -196,7 +196,7 @@ export function Navbar() {
 
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="xl:hidden p-2 rounded-lg text-slate-700 hover:text-blue-600 hover:bg-slate-100"
+              className="xl:hidden p-2 rounded-lg text-slate-700 hover:text-primary hover:bg-slate-100"
               aria-label="Toggle navigation"
             >
               <Icon name={isOpen ? "close" : "menu"} size={24} />
@@ -232,7 +232,7 @@ export function Navbar() {
                 <Link
                   key={s.id}
                   href={`/services/${s.slug}`}
-                  className="block px-3 py-1 text-xs text-slate-600 hover:text-blue-600"
+                  className="block px-3 py-1 text-xs text-slate-600 hover:text-primary"
                 >
                   {s.title}
                 </Link>
@@ -278,7 +278,7 @@ export function Navbar() {
           <div className="pt-2">
             <Link
               href="/enquiry"
-              className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700"
+              className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-bold text-white bg-primary hover:bg-primary-hover"
             >
               <Icon name="arrow-right" size={14} />
               Request Project Enquiry

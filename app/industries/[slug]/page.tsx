@@ -44,15 +44,15 @@ export default async function IndustryDetailPage({
   return (
     <main className="min-h-screen bg-white">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
             Industry Solutions
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             {domain.name}
           </h1>
-          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+          <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
           <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
             {domain.tagline}
           </p>
@@ -72,7 +72,7 @@ export default async function IndustryDetailPage({
           {/* Left Sticky Sidebar */}
           <aside className="lg:col-span-3 lg:sticky lg:top-24 space-y-6">
             <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-50/70">
-              <div className="px-4 py-3 bg-slate-900 text-white text-xs font-bold uppercase tracking-wider">
+              <div className="px-4 py-3 bg-dark-bg text-white text-xs font-bold uppercase tracking-wider">
                 Industries We Serve
               </div>
               <nav className="divide-y divide-slate-200">
@@ -84,8 +84,8 @@ export default async function IndustryDetailPage({
                       href={`/industries/${item.slug}`}
                       className={`flex items-center justify-between px-4 py-3 text-xs font-semibold transition-colors ${
                         isActive
-                          ? "bg-blue-50 text-blue-700 border-l-2 border-blue-600"
-                          : "text-slate-700 hover:bg-white hover:text-blue-600"
+                          ? "bg-primary-light text-primary-hover border-l-2 border-primary"
+                          : "text-slate-700 hover:bg-white hover:text-primary"
                       }`}
                     >
                       <span>{item.name}</span>
@@ -98,7 +98,7 @@ export default async function IndustryDetailPage({
 
             <Link
               href={`/enquiry?service=${encodeURIComponent(domain.name)}`}
-              className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-bold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors"
+              className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-bold text-xs sm:text-sm text-white bg-primary hover:bg-primary-hover transition-colors"
             >
               Consult for {domain.name}
               <Icon name="arrow-right" size={14} />
@@ -131,7 +131,7 @@ export default async function IndustryDetailPage({
                 <ul className="space-y-3">
                   {domain.capabilities.map((cap, idx) => (
                     <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-700">
-                      <Icon name="check" size={16} className="text-blue-600 shrink-0 mt-0.5" />
+                      <Icon name="check" size={16} className="text-primary shrink-0 mt-0.5" />
                       <span>{cap}</span>
                     </li>
                   ))}
@@ -162,7 +162,7 @@ export default async function IndustryDetailPage({
                 {domain.solutions.map((sol) => (
                   <div
                     key={sol}
-                    className="border-l-2 border-blue-600 pl-4 py-2 bg-slate-50/70"
+                    className="border-l-2 border-primary pl-4 py-2 bg-slate-50/70"
                   >
                     <div className="text-sm font-bold text-slate-900">{sol}</div>
                   </div>

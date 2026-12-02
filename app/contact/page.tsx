@@ -23,15 +23,15 @@ export default function ContactPage() {
   return (
     <main className="min-h-screen bg-slate-50">
       {/* Full-Width Dark Banner Header */}
-      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
             Get In Touch
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             Contact Us
           </h1>
-          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+          <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
           <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-300 leading-relaxed">
             Have an RFP, custom software requirement, or technical question? Reach out to our solutions consultants for an initial discussion within 24 hours.
           </p>
@@ -59,7 +59,7 @@ export default function ContactPage() {
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
-                  className="mt-4 px-6 py-2.5 rounded-xl text-xs font-bold text-blue-600 bg-blue-50 hover:bg-blue-100"
+                  className="mt-4 px-6 py-2.5 rounded-xl text-xs font-bold text-primary bg-primary-light hover:bg-primary-light"
                 >
                   Send another inquiry
                 </button>
@@ -79,7 +79,7 @@ export default function ContactPage() {
                       onChange={(e) =>
                         setFormData({ ...formData, name: e.target.value })
                       }
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                     />
                   </div>
                   <div>
@@ -94,7 +94,7 @@ export default function ContactPage() {
                       onChange={(e) =>
                         setFormData({ ...formData, email: e.target.value })
                       }
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                     />
                   </div>
                 </div>
@@ -111,7 +111,7 @@ export default function ContactPage() {
                       onChange={(e) =>
                         setFormData({ ...formData, phone: e.target.value })
                       }
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                     />
                   </div>
                   <div>
@@ -123,7 +123,7 @@ export default function ContactPage() {
                       onChange={(e) =>
                         setFormData({ ...formData, service: e.target.value })
                       }
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all bg-white"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all bg-white"
                     >
                       <option>Custom Software Development</option>
                       <option>Web Design & Development</option>
@@ -149,13 +149,13 @@ export default function ContactPage() {
                     onChange={(e) =>
                       setFormData({ ...formData, message: e.target.value })
                     }
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-hidden focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all shadow-md shadow-blue-500/20 hover:scale-[1.01] active:scale-[0.99]"
+                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-white bg-primary hover:bg-primary-hover transition-all shadow-md shadow-primary/20 hover:scale-[1.01] active:scale-[0.99]"
                 >
                   Send Inquiry & Request Consultation
                   <Icon name="arrow-right" size={16} />
@@ -174,10 +174,10 @@ export default function ContactPage() {
                   alt="Macreel Corporate Office Hub - Noida Electronic City"
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-dark-base/80 via-transparent to-transparent" />
                 <div className="absolute bottom-3 left-4 right-4">
                   <span className="text-xs font-bold text-white flex items-center gap-1.5">
-                    <Icon name="map-pin" size={14} className="text-blue-400" />
+                    <Icon name="map-pin" size={14} className="text-primary-soft" />
                     Sector 63, Noida • Electronic City Metro
                   </span>
                 </div>
@@ -189,7 +189,7 @@ export default function ContactPage() {
 
               <div className="space-y-5 text-sm text-slate-600">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-primary-light text-primary flex items-center justify-center shrink-0">
                     <Icon name="map-pin" size={20} />
                   </div>
                   <div>
@@ -207,7 +207,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-primary-light text-primary flex items-center justify-center shrink-0">
                     <Icon name="phone" size={20} />
                   </div>
                   <div>
@@ -218,7 +218,7 @@ export default function ContactPage() {
                       <p>
                         <a
                           href={`tel:${companyInfo.contact.phone}`}
-                          className="hover:text-blue-600"
+                          className="hover:text-primary"
                         >
                           {companyInfo.contact.phone}
                         </a>
@@ -226,7 +226,7 @@ export default function ContactPage() {
                       <p>
                         <a
                           href={`tel:${companyInfo.contact.phoneSecondary}`}
-                          className="hover:text-blue-600"
+                          className="hover:text-primary"
                         >
                           {companyInfo.contact.phoneSecondary}
                         </a>
@@ -236,7 +236,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-primary-light text-primary flex items-center justify-center shrink-0">
                     <Icon name="mail" size={20} />
                   </div>
                   <div>
@@ -247,7 +247,7 @@ export default function ContactPage() {
                       <p>
                         <a
                           href={`mailto:${companyInfo.contact.email}`}
-                          className="hover:text-blue-600"
+                          className="hover:text-primary"
                         >
                           {companyInfo.contact.email}
                         </a>
@@ -255,7 +255,7 @@ export default function ContactPage() {
                       <p>
                         <a
                           href={`mailto:${companyInfo.contact.supportEmail}`}
-                          className="hover:text-blue-600"
+                          className="hover:text-primary"
                         >
                           {companyInfo.contact.supportEmail}
                         </a>
@@ -266,8 +266,8 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="bg-gradient-to-br from-slate-900 to-blue-950 text-white p-7 rounded-3xl shadow-xl">
-              <span className="text-xs uppercase font-bold tracking-wider text-blue-400">
+            <div className="bg-dark-gradient text-white p-7 rounded-3xl shadow-xl">
+              <span className="text-xs uppercase font-bold tracking-wider text-primary-soft">
                 Fast Turnaround
               </span>
               <h4 className="text-lg font-bold mt-1">

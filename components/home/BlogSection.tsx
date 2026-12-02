@@ -42,7 +42,7 @@ export function BlogSection() {
                   </div>
 
                   <div className="mt-4 flex items-center gap-2 text-xs text-slate-500 font-medium">
-                    <span className="font-bold uppercase tracking-wider text-blue-600">
+                    <span className="font-bold uppercase tracking-wider text-primary">
                       {post.category}
                     </span>
                     <span>•</span>
@@ -51,7 +51,7 @@ export function BlogSection() {
                     <span>{post.readTime}</span>
                   </div>
 
-                  <h3 className="mt-2 text-lg font-bold text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                  <h3 className="mt-2 text-lg font-bold text-slate-900 group-hover:text-primary transition-colors leading-snug">
                     {post.title}
                   </h3>
 
@@ -75,7 +75,7 @@ export function BlogSection() {
                   <button
                     type="button"
                     onClick={() => togglePost(post.id)}
-                    className="inline-flex items-center gap-1 text-xs font-bold text-blue-600 hover:text-blue-700 cursor-pointer shrink-0"
+                    className="inline-flex items-center gap-1 text-xs font-bold text-primary hover:text-primary-hover cursor-pointer shrink-0"
                   >
                     {isExpanded ? "Show Less" : "Read More"}
                     <Icon name={isExpanded ? "chevron-down" : "arrow-right"} size={13} />

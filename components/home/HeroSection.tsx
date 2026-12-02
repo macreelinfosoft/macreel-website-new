@@ -15,13 +15,13 @@ export function HeroSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column: Headline, Narrative & CTAs */}
           <div className="lg:col-span-7 space-y-6 text-left">
-            <p className="text-xs font-bold uppercase tracking-widest text-blue-600">
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
               Custom Software Development Company • Est. 2011 • Noida Sector 63
             </p>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
               Custom Software &amp;{" "}
-              <span className="text-blue-600">Web App Development.</span>
+              <span className="text-primary">Web App Development.</span>
             </h1>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
@@ -31,7 +31,7 @@ export function HeroSection() {
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <Link
                 href="/enquiry"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-sm text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-sm text-white bg-primary hover:bg-primary-hover shadow-sm transition-colors"
               >
                 Request Project Proposal
                 <Icon name="arrow-right" size={15} />
@@ -52,7 +52,7 @@ export function HeroSection() {
                 <div className="text-xs text-slate-500 mt-0.5">Years in IT</div>
               </div>
               <div>
-                <div className="text-2xl sm:text-3xl font-bold font-mono text-blue-600">
+                <div className="text-2xl sm:text-3xl font-bold font-mono text-primary">
                   650+
                 </div>
                 <div className="text-xs text-slate-500 mt-0.5">Delivered Projects</div>

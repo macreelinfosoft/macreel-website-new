@@ -7,7 +7,7 @@ export function ValuesStories() {
     <section className="w-full py-20 bg-white border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-600 mb-2">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
             Engineering Culture &amp; Philosophy
           </p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
@@ -45,7 +45,7 @@ export function ValuesStories() {
                   idx % 2 === 1 ? "lg:col-start-1" : ""
                 }`}
               >
-                <p className="text-xs font-bold uppercase tracking-widest text-blue-600">
+                <p className="text-xs font-bold uppercase tracking-widest text-primary">
                   Pillar {story.number} • {story.tagline}
                 </p>
 
@@ -60,7 +60,7 @@ export function ValuesStories() {
                 <ul className="space-y-2.5 pt-2 border-t border-slate-200">
                   {story.bulletPoints.map((bullet, bIdx) => (
                     <li key={bIdx} className="flex items-start gap-2.5 text-sm text-slate-700">
-                      <Icon name="check" size={16} className="text-blue-600 shrink-0 mt-0.5" />
+                      <Icon name="check" size={16} className="text-primary shrink-0 mt-0.5" />
                       <span>{bullet}</span>
                     </li>
                   ))}

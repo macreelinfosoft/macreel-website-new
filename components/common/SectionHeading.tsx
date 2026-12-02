@@ -25,8 +25,8 @@ export function SectionHeading({
       )}
     >
       {badge && (
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200 mb-3 shadow-xs">
-          <span className="w-1.5 h-1.5 rounded-full bg-blue-600 animate-pulse" />
+        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-primary-light text-primary-hover border border-primary-border mb-3 shadow-xs">
+          <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
           {badge}
         </div>
       )}

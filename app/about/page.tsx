@@ -42,15 +42,15 @@ export default function AboutPage() {
   return (
     <main className="min-h-screen bg-white">
       {/* Full-Width Dark Banner Header (Matches Reference) */}
-      <section className="w-full bg-slate-900 text-white py-14 sm:py-16 border-b border-slate-800">
+      <section className="w-full bg-dark-bg text-white py-14 sm:py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-blue-400">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary-soft">
             Established 2011 • Noida Sector 63
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
             About Company
           </h1>
-          <div className="w-12 h-0.5 bg-blue-500 mx-auto mt-4" />
+          <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
         </div>
       </section>
 
@@ -62,13 +62,13 @@ export default function AboutPage() {
           <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left Column: Editorial Headline & Narrative */}
             <div className="lg:col-span-6 space-y-5">
-              <p className="text-xs font-bold uppercase tracking-widest text-blue-600">
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">
                 Custom Software Development Company
               </p>
 
               <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
                 Engineering Enterprise Software on Principles of{" "}
-                <span className="text-blue-600">Rigor, Quality & Trust.</span>
+                <span className="text-primary">Rigor, Quality & Trust.</span>
               </h2>
 
               <p className="text-base text-slate-600 leading-relaxed">
@@ -84,14 +84,14 @@ export default function AboutPage() {
               <div className="pt-2 flex flex-wrap gap-4">
                 <a
                   href="#leadership"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-xs sm:text-sm text-white bg-primary hover:bg-primary-hover transition-colors"
                 >
                   Meet Our Directors
                   <Icon name="arrow-right" size={15} />
                 </a>
                 <Link
                   href="/services"
-                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-700 hover:text-blue-600 transition-colors px-2 py-3"
+                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-700 hover:text-primary transition-colors px-2 py-3"
                 >
                   Explore Services
                   <Icon name="arrow-right" size={14} />
@@ -104,14 +104,14 @@ export default function AboutPage() {
               {pillars.map((pillar) => (
                 <div
                   key={pillar.label}
-                  className="relative h-44 sm:h-48 overflow-hidden rounded-lg bg-slate-900 group"
+                  className="relative h-44 sm:h-48 overflow-hidden rounded-lg bg-dark-bg group"
                 >
                   <img
                     src={pillar.image}
                     alt={pillar.label}
                     className="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-slate-950/45 flex items-center justify-center">
+                  <div className="absolute inset-0 bg-dark-base/45 flex items-center justify-center">
                     <span className="text-sm sm:text-base font-bold text-white tracking-wide">
                       {pillar.label}
                     </span>

@@ -24,7 +24,7 @@ export function CompanyIntro() {
 
           {/* Right Column: Narrative & Clean Left-Accented Pillars */}
           <div className="lg:col-span-7 space-y-6 order-1 lg:order-2">
-            <p className="text-xs font-bold uppercase tracking-widest text-blue-600">
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
               Company Introduction • Established 2011
             </p>
 
@@ -43,7 +43,7 @@ export function CompanyIntro() {
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-4 border-t border-slate-200">
-              <div className="border-l-2 border-blue-600 pl-4">
+              <div className="border-l-2 border-primary pl-4">
                 <div className="font-bold text-sm text-slate-900">100% In-House</div>
                 <p className="text-xs text-slate-600 mt-1 leading-relaxed">
                   Zero third-party outsourcing. Full accountability from start to finish.
@@ -68,14 +68,14 @@ export function CompanyIntro() {
             <div className="pt-2 flex flex-wrap items-center gap-5">
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-xs sm:text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-xs sm:text-sm text-white bg-primary hover:bg-primary-hover transition-colors"
               >
                 Read Our Story &amp; Leadership
                 <Icon name="arrow-right" size={14} />
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-700 hover:text-blue-600 transition-colors"
+                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-700 hover:text-primary transition-colors"
               >
                 Visit Our Corporate Office
                 <Icon name="arrow-right" size={14} />
