@@ -6,7 +6,7 @@ export interface IconProps extends React.SVGProps<SVGSVGElement> {
   size?: number;
 }
 
-export function Icon({ name, className = "w-5 h-5", size = 20, ...props }: IconProps) {
+export function Icon({ name, className = "", size = 20, ...props }: IconProps) {
   switch (name) {
     case "code":
     case "software":
