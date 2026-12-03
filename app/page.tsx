@@ -7,6 +7,7 @@ import { AchievementsSection } from "@/components/home/AchievementsSection";
 import { IndustryDomains } from "@/components/home/IndustryDomains";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { MeetOurTeam } from "@/components/home/MeetOurTeam";
+import { PremiumClientsSection } from "@/components/home/PremiumClientsSection";
 import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { FAQSection } from "@/components/home/FAQSection";
 import { BlogSection } from "@/components/home/BlogSection";
@@ -56,7 +57,12 @@ export default function HomePage() {
         <MeetOurTeam />
       </div>
 
-      {/* 10. Client Testimonials */}
+      {/* 10. Our Premium Clients */}
+      <div data-aos="fade-up">
+        <PremiumClientsSection />
+      </div>
+
+      {/* 11. Client Testimonials */}
       <div data-aos="fade-up">
         <TestimonialsSection />
       </div>

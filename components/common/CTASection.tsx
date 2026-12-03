@@ -10,7 +10,7 @@ interface CTASectionProps {
 }
 
 export function CTASection({
-  eyebrow = "// We Carry More Than Just Good Coding Skills",
+  eyebrow = "We Carry More Than Just Good Coding Skills",
   title = "Let's Build Your Software!",
   subtitle,
   buttonText = "Contact Us",

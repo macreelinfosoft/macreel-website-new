@@ -1,6 +1,10 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useRef } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay, Navigation } from "swiper/modules";
+import type { Swiper as SwiperType } from "swiper";
+import "swiper/css";
 import { Icon } from "@/components/icons";
 
 interface TeamMember {
@@ -10,53 +14,40 @@ interface TeamMember {
 }
 
 const teamMembers: TeamMember[] = [
-
   {
-    name: "NR Tyagi",
-    role: "(Chairman)",
+    name: "Priyanka Maindolia",
+    role: "DIRECTOR & OPERATIONS HEAD",
+    image: "/assets/team/priyanka.png",
+  },
+  {
+    name: "Aarav Verma",
+    role: "LEAD .NET ARCHITECT",
     image: "/assets/team/team-1.jpg",
   },
   {
-    name: "Manish Tyagi",
-    role: "(Director)",
+    name: "Rohan Malhotra",
+    role: "SENIOR FULL-STACK ENGINEER",
     image: "/assets/team/team-2.jpg",
   },
   {
-    name: "Priyanka Maindolia",
-    role: "(Director)",
-    image: "/assets/team/priyankas.jpeg",
-  },
-  {
-    name: "Himanhsu Gupta",
-    role: "(HR Head)",
+    name: "Neha Kapoor",
+    role: "UI/UX & PRODUCT LEAD",
     image: "/assets/team/team-3.jpg",
   },
 ];
 
 export function MeetOurTeam() {
-  const [startIndex, setStartIndex] = useState(0);
-
-  const handlePrev = () => {
-    setStartIndex((prev) => (prev - 1 + teamMembers.length) % teamMembers.length);
-  };
-
-  const handleNext = () => {
-    setStartIndex((prev) => (prev + 1) % teamMembers.length);
-  };
-
-  const visibleMembers = [0, 1, 2].map(
-    (offset) => teamMembers[(startIndex + offset) % teamMembers.length]
-  );
+  const swiperRef = useRef<SwiperType | null>(null);
 
   return (
     <section className="py-20 bg-white text-foreground border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Top Row: Left Heading + Arrows, Right 3 Team Portraits */}
+        {/* Top Row: Left Heading + Arrows, Right Swiper Team Slider */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
           {/* Left Column */}
           <div className="lg:col-span-3 flex flex-col justify-between lg:min-h-[320px]">
             <div>
-              <span className="inline-block px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest bg-primary-light text-primary border border-primary-border">
+              <span className="inline-block py-1 rounded text-[10px] font-bold uppercase tracking-widest  text-primary ">
                 Meet Our Team
               </span>
               <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
@@ -67,7 +58,7 @@ export function MeetOurTeam() {
             <div className="mt-8 lg:mt-0 flex items-center gap-3">
               <button
                 type="button"
-                onClick={handlePrev}
+                onClick={() => swiperRef.current?.slidePrev()}
                 aria-label="Previous team member"
                 className="w-10 h-10 rounded-full border border-slate-200 text-slate-600 hover:border-primary hover:text-primary flex items-center justify-center transition-colors cursor-pointer"
               >
@@ -75,7 +66,7 @@ export function MeetOurTeam() {
               </button>
               <button
                 type="button"
-                onClick={handleNext}
+                onClick={() => swiperRef.current?.slideNext()}
                 aria-label="Next team member"
                 className="w-10 h-10 rounded-full border border-slate-200 text-slate-600 hover:border-primary hover:text-primary flex items-center justify-center transition-colors cursor-pointer"
               >
@@ -84,29 +75,50 @@ export function MeetOurTeam() {
             </div>
           </div>
 
-          {/* Right 3-Column Team Portraits */}
-          <div className="lg:col-span-9 grid grid-cols-1 sm:grid-cols-3 gap-6">
-            {visibleMembers.map((member) => (
-              <div key={member.image} className="group">
-                <div className="overflow-hidden rounded-lg bg-slate-100 aspect-square">
-                  <img
-                    src={member.image}
-                    alt={member.name}
-                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-                <h3 className="mt-4 text-base font-bold text-slate-900">
-                  {member.name}
-                </h3>
-                <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-                  {member.role}
-                </p>
-              </div>
-            ))}
+          {/* Right 3-Column Swiper Slider */}
+          <div className="lg:col-span-9 min-w-0">
+            <Swiper
+              modules={[Navigation, Autoplay]}
+              onSwiper={(swiper) => {
+                swiperRef.current = swiper;
+              }}
+              spaceBetween={24}
+              slidesPerView={1}
+              loop
+              autoplay={{
+                delay: 4000,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true,
+              }}
+              breakpoints={{
+                640: { slidesPerView: 2 },
+                1024: { slidesPerView: 3 },
+              }}
+            >
+              {teamMembers.map((member) => (
+                <SwiperSlide key={member.image}>
+                  <div className="group">
+                    <div className="overflow-hidden rounded-lg bg-slate-100 aspect-square">
+                      <img
+                        src={member.image}
+                        alt={member.name}
+                        className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                      />
+                    </div>
+                    <h3 className="mt-4 text-base font-bold text-slate-900">
+                      {member.name}
+                    </h3>
+                    <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                      {member.role}
+                    </p>
+                  </div>
+                </SwiperSlide>
+              ))}
+            </Swiper>
           </div>
         </div>
 
-        {/* Bottom Summary Strip (Matches Reference) */}
+        {/* Bottom Summary Strip */}
         <div className="mt-14 bg-white border border-slate-200 rounded-lg shadow-xs px-6 sm:px-10 py-6 grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
           <div className="text-sm font-bold text-slate-900 leading-snug">
             Engineering software tailored for enterprise success

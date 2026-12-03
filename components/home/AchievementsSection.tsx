@@ -4,60 +4,105 @@ import { Icon } from "@/components/icons";
 
 export function AchievementsSection() {
   const verifiedStats = [
-    { value: "12+", label: "Years of Engineering", detail: "Continuous delivery since 2011" },
-    { value: "650+", label: "Completed Projects", detail: "Enterprise, web & mobile systems" },
-    { value: "320+", label: "Global Clients", detail: "India, UAE, North America & Europe" },
-    { value: "98%", label: "Client Retention", detail: "Audited on-time milestone SLA" },
-    { value: "50+", label: "In-House Engineers", detail: "Full-time developers & architects" },
-    { value: "ISO 9001", label: "Quality Certified", detail: "Standardized SDLC & code review" },
+    {
+      value: "12+",
+      label: "Years of Engineering",
+      detail: "Continuous delivery since 2011",
+      icon: "shield",
+    },
+    {
+      value: "650+",
+      label: "Completed Projects",
+      detail: "Enterprise, web & mobile systems",
+      icon: "software",
+    },
+    {
+      value: "320+",
+      label: "Global Clients",
+      detail: "India, UAE, North America & Europe",
+      icon: "globe",
+    },
+    {
+      value: "98%",
+      label: "Client Retention",
+      detail: "Audited on-time milestone SLA",
+      icon: "check",
+    },
+    {
+      value: "50+",
+      label: "In-House Engineers",
+      detail: "Full-time developers & architects",
+      icon: "users",
+    },
+    {
+      value: "ISO 9001",
+      label: "Quality Certified",
+      detail: "Standardized SDLC & code review",
+      icon: "star",
+    },
   ];
 
   return (
     <section className="py-20 bg-soft-grid border-y border-primary-border/60 text-foreground">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="max-w-3xl mb-14">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">
-            Verified Performance &amp; Milestones
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">
-            Proven Track Record Built Over 12+ Years.
-          </h2>
-          <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-            Every metric below is backed by 12+ years of enterprise software deliveries, long-standing client relationships, and verified delivery audits.
-          </p>
-        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          {/* Left Editorial Summary */}
+          <div className="lg:col-span-5 space-y-5">
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
+              {"Verified Performance & Milestones"}
+            </p>
+            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">
+              Proven Track Record Built Over{" "}
+              <span className="text-primary">12+ Years.</span>
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Every metric is backed by over a decade of enterprise software deliveries, long-standing client relationships, and audited engineering quality.
+            </p>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 border-y border-slate-200 divide-y md:divide-y-0 md:divide-x divide-slate-200 bg-white/80 rounded-xl px-6">
-          {verifiedStats.map((stat, idx) => (
-            <div key={idx} className="py-6 md:px-5 first:md:pl-0 last:md:pr-0">
-              <div className="text-3xl sm:text-4xl font-black font-mono text-primary">
-                {stat.value}
-              </div>
-              <div className="text-sm font-bold text-slate-900 mt-2">
-                {stat.label}
-              </div>
-              <div className="text-xs text-slate-600 mt-1 leading-relaxed">
-                {stat.detail}
+                  <div className="pt-4 border-t border-slate-200/80 space-y-3">
+                    <p className="text-xs text-slate-500">
+                      Registered Enterprise:{" "}
+                      <strong className="text-slate-900">Macreel Infosoft Pvt. Ltd.</strong>{" "}
+                      • Sector 63, Noida (UP)
+                    </p>
+                    <Link
+                      href="/about"
+                      className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-primary hover:text-primary-hover transition-colors"
+                    >
+                      Read Our Full Corporate Story
+                      <Icon name="arrow-right" size={14} />
+                    </Link>
+                  </div>
+          </div>
+
+              {/* Right 3x2 Top-Ruled Milestones Grid */}
+              <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-x-8 gap-y-10">
+                {verifiedStats.map((stat) => (
+                  <div
+                    key={stat.label}
+                    className="border-t-2 border-primary-border hover:border-primary pt-5 transition-colors group"
+                  >
+                    <div className="flex items-center justify-between mb-3">
+                      <span className="text-2xl sm:text-3xl font-black font-mono text-slate-900 group-hover:text-primary transition-colors">
+                        {stat.value}
+                      </span>
+                      <span className="text-primary/80 group-hover:text-primary transition-colors">
+                        <Icon name={stat.icon} size={20} strokeWidth={1.75} />
+                      </span>
+                    </div>
+                    <div className="text-sm font-bold text-slate-900">
+                      {stat.label}
+                    </div>
+                    <p className="text-xs text-slate-600 mt-1 leading-relaxed">
+                      {stat.detail}
+                    </p>
+                  </div>
+                ))}
               </div>
             </div>
-          ))}
-        </div>
-
-        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-600">
-          <span>
-            Official Registered Enterprise: <strong className="text-slate-900">Macreel Infosoft Pvt. Ltd.</strong> • Sector 63, Noida (UP)
-          </span>
-          <Link
-            href="/about"
-            className="text-primary hover:text-primary-hover font-semibold inline-flex items-center gap-1"
-          >
-            Read Our Full Corporate Story
-            <Icon name="arrow-right" size={13} />
-          </Link>
-        </div>
-      </div>
-    </section>
-  );
+          </div>
+        </section>
+        );
 }
 
-export default AchievementsSection;
+        export default AchievementsSection;
