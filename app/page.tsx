@@ -19,6 +19,11 @@ export default function HomePage() {
       {/* 1. Professional Hero Section */}
       <HeroSection />
 
+      {/* 2. Our Premium Clients */}
+      <div data-aos="fade-up">
+        <PremiumClientsSection />
+      </div>
+
       {/* 2. Clear Company Introduction */}
       <div data-aos="fade-up">
         <CompanyIntro />
@@ -55,11 +60,6 @@ export default function HomePage() {
       {/* 9. Meet Our Team */}
       <div data-aos="fade-up">
         <MeetOurTeam />
-      </div>
-
-      {/* 10. Our Premium Clients */}
-      <div data-aos="fade-up">
-        <PremiumClientsSection />
       </div>
 
       {/* 11. Client Testimonials */}

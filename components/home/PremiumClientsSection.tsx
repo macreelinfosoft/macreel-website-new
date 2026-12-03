@@ -26,53 +26,51 @@ const premiumClients = [
 
 export function PremiumClientsSection() {
   return (
-    <section className="py-20 bg-soft-grid border-y border-primary-border/60">
+    <section className="py-10 sm:py-12 bg-white border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-12">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary">
-            Our Premium Clients
-          </p>
-          <h2 className="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Trusted by Leading Institutions &amp; Enterprises
-          </h2>
-          <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-            Government departments, educational institutions, healthcare centers, and global businesses powered by our custom software solutions.
-          </p>
-        </div>
+        <p className="text-center text-xs font-bold uppercase tracking-widest text-primary mb-8">
+          Trusted by 320+ Leading Organizations
+        </p>
 
-        {/* Swiper Client Logo Carousel */}
-        <Swiper
-          modules={[Autoplay]}
-          spaceBetween={16}
-          slidesPerView={2}
-          loop
-          speed={2500}
-          autoplay={{
-            delay: 1500,
-            disableOnInteraction: false,
-            pauseOnMouseEnter: true,
-          }}
-          breakpoints={{
-            640: { slidesPerView: 3 },
-            768: { slidesPerView: 4 },
-            1024: { slidesPerView: 6 },
-          }}
-        >
-          {premiumClients.map((client) => (
-            <SwiperSlide key={client.name}>
-              <div
-                className="bg-white border border-slate-200 rounded-lg p-5 h-28 flex items-center justify-center group hover:border-primary-border hover:bg-primary-light/20 transition-colors"
-                title={client.name}
-              >
-                <img
-                  src={client.logo}
-                  alt={client.name}
-                  className="h-12 sm:h-14 w-auto max-w-[130px] object-contain opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
-                />
-              </div>
-            </SwiperSlide>
-          ))}
-        </Swiper>
+        {/* Clean Cardless Logo Marquee with Soft Edge Fades */}
+        <div className="relative">
+          <div className="pointer-events-none absolute inset-y-0 left-0 w-12 sm:w-20 bg-gradient-to-r from-white to-transparent z-10" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 w-12 sm:w-20 bg-gradient-to-l from-white to-transparent z-10" />
+
+          <Swiper
+            modules={[Autoplay]}
+            spaceBetween={32}
+            slidesPerView={2}
+            loop
+            speed={3500}
+            autoplay={{
+              delay: 0,
+              disableOnInteraction: false,
+              pauseOnMouseEnter: true,
+            }}
+            breakpoints={{
+              640: { slidesPerView: 3 },
+              768: { slidesPerView: 5 },
+              1024: { slidesPerView: 6 },
+            }}
+            className="[&_.swiper-wrapper]:!ease-linear"
+          >
+            {premiumClients.map((client) => (
+              <SwiperSlide key={client.name}>
+                <div
+                  className="h-16 flex items-center justify-center group"
+                  title={client.name}
+                >
+                  <img
+                    src={client.logo}
+                    alt={client.name}
+                    className="h-11 sm:h-12 w-auto max-w-[160px] object-contain grayscale-[35%] opacity-95 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
+                  />
+                </div>
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
       </div>
     </section>
   );
