@@ -6,7 +6,7 @@ import { industryDomains } from "@/data/home";
 
 export function IndustryDomains() {
   return (
-    <section id="industries" className="py-20 bg-slate-50 border-b border-slate-200/80 scroll-mt-20">
+    <section id="industries" className="py-20 bg-white border-b border-slate-200 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Domain Expertise"

@@ -18,7 +18,7 @@ export function TestimonialsSection() {
   };
 
   return (
-    <section className="w-full py-20 lg:py-24 bg-soft-glow border-b border-slate-200 overflow-hidden">
+    <section className="w-full py-20 bg-white border-b border-slate-200 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
           {/* Left Editorial Column */}

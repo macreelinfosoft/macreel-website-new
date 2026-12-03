@@ -15,23 +15,23 @@ interface TeamMember {
 
 const teamMembers: TeamMember[] = [
   {
-    name: "Priyanka Maindolia",
-    role: "DIRECTOR & OPERATIONS HEAD",
-    image: "/assets/team/priyanka.png",
-  },
-  {
-    name: "Aarav Verma",
-    role: "LEAD .NET ARCHITECT",
+    name: "NR Tyagi",
+    role: "CHAIRMAN",
     image: "/assets/team/team-1.jpg",
   },
   {
-    name: "Rohan Malhotra",
-    role: "SENIOR FULL-STACK ENGINEER",
-    image: "/assets/team/team-2.jpg",
+    name: "Manish Tyagi",
+    role: "DIRECTOR",
+    image: "/assets/team/manish.png",
   },
   {
-    name: "Neha Kapoor",
-    role: "UI/UX & PRODUCT LEAD",
+    name: "Priyanka Maindolia",
+    role: "DIRECTOR",
+    image: "/assets/team/priyankas.jpeg",
+  },
+  {
+    name: "Himanshu Gupta",
+    role: "HR HEAD",
     image: "/assets/team/team-3.jpg",
   },
 ];
@@ -47,10 +47,10 @@ export function MeetOurTeam() {
           {/* Left Column */}
           <div className="lg:col-span-3 flex flex-col justify-between lg:min-h-[320px]">
             <div>
-              <span className="inline-block py-1 rounded text-[10px] font-bold uppercase tracking-widest  text-primary ">
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">
                 Meet Our Team
-              </span>
-              <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+              </p>
+              <h2 className="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
                 Engineering &amp; product team
               </h2>
             </div>
@@ -125,7 +125,7 @@ export function MeetOurTeam() {
           </div>
 
           <div className="flex items-center gap-4 md:border-l md:border-slate-200 md:pl-8">
-            <span className="text-3xl sm:text-4xl font-extrabold text-slate-900 font-mono">
+            <span className="text-3xl sm:text-4xl font-extrabold text-primary font-mono">
               98%
             </span>
             <span className="text-xs text-slate-500 leading-relaxed">
@@ -134,7 +134,7 @@ export function MeetOurTeam() {
           </div>
 
           <div className="flex items-center gap-4 md:border-l md:border-slate-200 md:pl-8">
-            <span className="text-3xl sm:text-4xl font-extrabold text-slate-900 font-mono">
+            <span className="text-3xl sm:text-4xl font-extrabold text-primary font-mono">
               4.9
             </span>
             <div>
