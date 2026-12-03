@@ -14,13 +14,11 @@ export const primaryNavItems: NavItem[] = [
 ];
 
 export const footerServices: NavItem[] = [
-  { title: "Custom Software Development", href: "/services/custom-software-development" },
+  { title: "Web Design", href: "/services/ui-ux-design" },
   { title: "Web Development", href: "/services/web-development" },
-  { title: "Mobile App Development", href: "/services/mobile-app-development" },
-  { title: "E-Commerce Solutions", href: "/services/ecommerce-solutions" },
-  { title: "ERP & Custom Software", href: "/services/custom-software-development" },
-  { title: "Enterprise Solutions & CMS", href: "/services/enterprise-solutions" },
-  { title: "UI / UX Design", href: "/services/ui-ux-design" },
+  { title: "Software Development", href: "/services/custom-software-development" },
+  { title: "Mobile Application", href: "/services/mobile-app-development" },
+  { title: "SEO", href: "/services/digital-marketing" },
   { title: "Digital Marketing", href: "/services/digital-marketing" },
 ];
 
@@ -39,13 +37,12 @@ export const footerTechnologies: NavItem[] = [
 ];
 
 export const quickLinks: NavItem[] = [
-  { title: "About Macreel Infosoft", href: "/about" },
-  { title: "All IT Services", href: "/services" },
-  { title: "Technology Stack", href: "/technologies" },
-  { title: "Client Portfolio", href: "/portfolio" },
   { title: "Blog", href: "/blog" },
-  { title: "Careers & Current Openings", href: "/careers" },
-  { title: "Schedule an Interview", href: "/interview-schedule" },
-  { title: "Project Enquiry", href: "/enquiry" },
-  { title: "Contact Us", href: "/contact" },
+  { title: "College ERP", href: "/services/enterprise-solutions" },
+  { title: "Contact us", href: "/contact" },
+];
+
+export const footerLegalLinks: NavItem[] = [
+  { title: "Privacy Policy", href: "/privacy-policy" },
+  { title: "Terms & Conditions", href: "/terms-and-conditions" },
 ];

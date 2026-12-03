@@ -97,7 +97,7 @@ export default function InterviewSchedulePage() {
                     <span className="font-bold capitalize text-slate-900">
                       {formData.interviewMode === "virtual"
                         ? "Google Meet Video Call"
-                        : "In-Person (Noida Sector 62)"}
+                        : "In-Person (Noida Sector 63)"}
                     </span>
                   </div>
                 </div>
@@ -179,7 +179,7 @@ export default function InterviewSchedulePage() {
                           In-Person Interview
                         </div>
                         <p className="text-xs text-slate-500 mt-0.5">
-                          Macreel Infosoft Office, Electronic City, Sector 62, Noida
+                          H 32, Sayadwad, Business Park, Sector - 63, Noida, Uttar Pradesh 201301
                         </p>
                       </div>
                     </label>
@@ -407,8 +407,8 @@ export default function InterviewSchedulePage() {
                 Reach out to our talent acquisition desk directly if you need to reschedule or clarify any technical requirements:
               </p>
               <div className="pt-2 text-xs text-primary-hover space-y-1 font-mono font-semibold">
-                <p>Email: careers@macreel.co.in</p>
-                <p>Desk: +91 120 422 4777</p>
+                <p>Email: sales@macreel.co.in</p>
+                <p>Call Us: (+91) 8368648746</p>
               </div>
             </div>
           </div>

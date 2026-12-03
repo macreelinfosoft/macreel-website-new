@@ -4,7 +4,12 @@ import React from "react";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { companyInfo } from "@/data/company";
-import { footerServices, footerTechnologies, quickLinks } from "@/data/navigation";
+import {
+  footerLegalLinks,
+  footerServices,
+  footerTechnologies,
+  quickLinks,
+} from "@/data/navigation";
 
 export function Footer() {
   return (
@@ -65,10 +70,10 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Core Services Links */}
+          {/* Our Services Links */}
           <div>
             <h3 className="text-white font-bold text-sm tracking-wider uppercase mb-4">
-              Services
+              Our Services
             </h3>
             <ul className="space-y-2 text-xs">
               {footerServices.map((item) => (
@@ -103,14 +108,29 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Quick Links & Portals */}
+          {/* Quick Links & Legal */}
           <div>
             <h3 className="text-white font-bold text-sm tracking-wider uppercase mb-4">
-              Company & Portals
+              Quick Links
             </h3>
             <ul className="space-y-2 text-xs mb-6">
               {quickLinks.map((item) => (
-                <li key={item.href}>
+                <li key={`${item.href}-${item.title}`}>
+                  <Link
+                    href={item.href}
+                    className="hover:text-white transition-colors inline-block"
+                  >
+                    {item.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <h3 className="text-white font-bold text-sm tracking-wider uppercase mb-4">
+              Privacy Policy &amp; Terms
+            </h3>
+            <ul className="space-y-2 text-xs mb-6">
+              {footerLegalLinks.map((item) => (
+                <li key={`${item.href}-${item.title}`}>
                   <Link
                     href={item.href}
                     className="hover:text-white transition-colors inline-block"

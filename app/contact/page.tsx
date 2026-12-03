@@ -212,23 +212,15 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <div className="font-bold text-slate-900 text-sm">
-                      Direct Phone Lines
+                      Call Us
                     </div>
-                    <div className="mt-1 space-y-0.5">
+                    <div className="mt-1">
                       <p>
                         <a
                           href={`tel:${companyInfo.contact.phone}`}
                           className="hover:text-primary"
                         >
                           {companyInfo.contact.phone}
-                        </a>
-                      </p>
-                      <p>
-                        <a
-                          href={`tel:${companyInfo.contact.phoneSecondary}`}
-                          className="hover:text-primary"
-                        >
-                          {companyInfo.contact.phoneSecondary}
                         </a>
                       </p>
                     </div>
@@ -241,23 +233,15 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <div className="font-bold text-slate-900 text-sm">
-                      Email Inquiries
+                      Mail Us
                     </div>
-                    <div className="mt-1 space-y-0.5">
+                    <div className="mt-1">
                       <p>
                         <a
                           href={`mailto:${companyInfo.contact.email}`}
                           className="hover:text-primary"
                         >
                           {companyInfo.contact.email}
-                        </a>
-                      </p>
-                      <p>
-                        <a
-                          href={`mailto:${companyInfo.contact.supportEmail}`}
-                          className="hover:text-primary"
-                        >
-                          {companyInfo.contact.supportEmail}
                         </a>
                       </p>
                     </div>

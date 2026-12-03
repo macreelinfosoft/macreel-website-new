@@ -1,10 +1,15 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { SectionHeading } from "@/components/common/SectionHeading";
-import { homeBlogPosts } from "@/data/home";
+import { BlogModal } from "@/components/blog/BlogModal";
+import { homeBlogPosts, BlogPost } from "@/data/home";
 
 export function BlogSection() {
+  const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
+
   return (
     <section id="blog" className="py-20 bg-white border-b border-slate-200/80 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -23,16 +28,17 @@ export function BlogSection() {
               className="flex flex-col justify-between group"
             >
               <div>
-                <Link
-                  href={`/blog#post-${post.id}`}
-                  className="block w-full overflow-hidden rounded-xl bg-slate-100 aspect-[16/10]"
+                <button
+                  type="button"
+                  onClick={() => setSelectedPost(post)}
+                  className="block w-full overflow-hidden rounded-xl bg-slate-100 aspect-[16/10] cursor-pointer"
                 >
                   <img
                     src={post.image}
                     alt={post.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                </Link>
+                </button>
 
                 <div className="mt-4 flex items-center gap-2 text-xs text-slate-500 font-medium">
                   <span className="font-bold uppercase tracking-wider text-primary">
@@ -43,7 +49,13 @@ export function BlogSection() {
                 </div>
 
                 <h3 className="mt-2 text-lg font-bold text-slate-900 group-hover:text-primary transition-colors leading-snug">
-                  <Link href={`/blog#post-${post.id}`}>{post.title}</Link>
+                  <button
+                    type="button"
+                    onClick={() => setSelectedPost(post)}
+                    className="text-left cursor-pointer"
+                  >
+                    {post.title}
+                  </button>
                 </h3>
 
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed line-clamp-3">
@@ -56,13 +68,14 @@ export function BlogSection() {
                   Macreel Infosoft
                 </span>
 
-                <Link
-                  href={`/blog#post-${post.id}`}
-                  className="inline-flex items-center gap-1 text-xs font-bold text-primary hover:text-primary-hover shrink-0"
+                <button
+                  type="button"
+                  onClick={() => setSelectedPost(post)}
+                  className="inline-flex items-center gap-1 text-xs font-bold text-primary hover:text-primary-hover cursor-pointer shrink-0"
                 >
                   Read Full Article
                   <Icon name="arrow-right" size={13} />
-                </Link>
+                </button>
               </div>
             </article>
           ))}
@@ -78,6 +91,8 @@ export function BlogSection() {
           </Link>
         </div>
       </div>
+
+      <BlogModal post={selectedPost} onClose={() => setSelectedPost(null)} />
     </section>
   );
 }

@@ -318,15 +318,10 @@ export default function EnquiryPage() {
                     <Icon name="phone" size={18} />
                   </div>
                   <div>
-                    <strong className="text-slate-900 block font-semibold">Phone Lines</strong>
+                    <strong className="text-slate-900 block font-semibold">Call Us</strong>
                     <p className="mt-0.5">
                       <a href={`tel:${companyInfo.contact.phone}`} className="hover:text-primary transition-colors">
                         {companyInfo.contact.phone}
-                      </a>
-                    </p>
-                    <p>
-                      <a href={`tel:${companyInfo.contact.phoneSecondary}`} className="hover:text-primary transition-colors">
-                        {companyInfo.contact.phoneSecondary}
                       </a>
                     </p>
                   </div>
@@ -337,15 +332,29 @@ export default function EnquiryPage() {
                     <Icon name="mail" size={18} />
                   </div>
                   <div>
-                    <strong className="text-slate-900 block font-semibold">Direct Email</strong>
+                    <strong className="text-slate-900 block font-semibold">Mail Us</strong>
                     <p className="mt-0.5">
                       <a href={`mailto:${companyInfo.contact.email}`} className="hover:text-primary transition-colors">
                         {companyInfo.contact.email}
                       </a>
                     </p>
-                    <p>
-                      <a href={`mailto:${companyInfo.contact.supportEmail}`} className="hover:text-primary transition-colors">
-                        {companyInfo.contact.supportEmail}
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <div className="w-9 h-9 rounded-xl bg-primary-light text-primary flex items-center justify-center shrink-0 mt-0.5">
+                    <Icon name="globe" size={18} />
+                  </div>
+                  <div>
+                    <strong className="text-slate-900 block font-semibold">Website</strong>
+                    <p className="mt-0.5">
+                      <a
+                        href={companyInfo.contact.websiteUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-primary transition-colors"
+                      >
+                        {companyInfo.contact.website}
                       </a>
                     </p>
                   </div>
