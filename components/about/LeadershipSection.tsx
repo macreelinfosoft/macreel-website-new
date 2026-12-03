@@ -1,5 +1,5 @@
 import React from "react";
-import { advisersTeam, directorMessage } from "@/data/about";
+import { advisersTeam, directorMessages } from "@/data/about";
 
 export function LeadershipSection() {
   return (
@@ -8,40 +8,54 @@ export function LeadershipSection() {
       className="w-full py-20 bg-slate-50 border-b border-slate-200/80 scroll-mt-20"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
-        {/* Director's Message */}
-        <div
-          id="director-message"
-          className="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm"
-        >
-          <div className="lg:col-span-4">
-            <div className="overflow-hidden rounded-xl bg-slate-100">
-              <img
-                src={directorMessage.image}
-                alt={directorMessage.name}
-                className="w-full h-[320px] sm:h-[360px] object-cover object-top"
-              />
-            </div>
-          </div>
+        {/* Director's Messages */}
+        <div id="director-message" className="scroll-mt-24 space-y-10">
+          {directorMessages.map((director, idx) => (
+            <div
+              key={director.name}
+              className={`grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm ${
+                idx % 2 === 1 ? "lg:grid-flow-dense" : ""
+              }`}
+            >
+              <div
+                className={`lg:col-span-4 ${
+                  idx % 2 === 1 ? "lg:col-start-9" : ""
+                }`}
+              >
+                <div className="overflow-hidden rounded-xl bg-slate-100">
+                  <img
+                    src={director.image}
+                    alt={director.name}
+                    className="w-full h-[320px] sm:h-[360px] object-cover object-top"
+                  />
+                </div>
+              </div>
 
-          <div className="lg:col-span-8 space-y-4">
-            <p className="text-xs font-bold uppercase tracking-widest text-primary">
-              Director&apos;s Message
-            </p>
-            <div>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                {directorMessage.name}
-              </h2>
-              <p className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
-                {directorMessage.role}
-              </p>
-            </div>
+              <div
+                className={`lg:col-span-8 space-y-4 ${
+                  idx % 2 === 1 ? "lg:col-start-1" : ""
+                }`}
+              >
+                <p className="text-xs font-bold uppercase tracking-widest text-primary">
+                  Director&apos;s Message
+                </p>
+                <div>
+                  <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    {director.name}
+                  </h2>
+                  <p className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
+                    {director.role}
+                  </p>
+                </div>
 
-            <div className="space-y-3 text-sm sm:text-base text-slate-600 leading-relaxed pt-2 border-t border-slate-100">
-              {directorMessage.paragraphs.map((para, idx) => (
-                <p key={idx}>{para}</p>
-              ))}
+                <div className="space-y-3 text-sm sm:text-base text-slate-600 leading-relaxed pt-2 border-t border-slate-100">
+                  {director.paragraphs.map((para, pIdx) => (
+                    <p key={pIdx}>{para}</p>
+                  ))}
+                </div>
+              </div>
             </div>
-          </div>
+          ))}
         </div>
 
         {/* Meet Our Advisers / Team */}

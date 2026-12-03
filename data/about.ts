@@ -25,18 +25,30 @@ export interface AboutHighlight {
   icon: string;
 }
 
-// 1. Director's Message (from macreel.co.in/directorMsg)
-export const directorMessage: DirectorMessageData = {
-  name: "Manish Tyagi",
-  role: "Director (IT & Projects)",
-  image: "/assets/team/manish.png",
-  paragraphs: [
-    "Welcome to Macreel Infosoft Pvt. Ltd., your premier choice for innovative IT solutions and cutting-edge technology.",
-    "As the Director of Macreel Infosoft, I am thrilled to introduce you to our comprehensive range of services, designed to elevate your business in the digital era. Our commitment to excellence is evident in every project we undertake, whether it's website design & development, advanced software solutions, dynamic mobile app development, or effective digital marketing strategies.",
-    "At Macreel Infosoft, we pride ourselves on being a top choice for IT Solutions in India. Our dedicated team is here to provide you with reliable software engineering, responsive mobile apps, and result-driven digital marketing services. We understand the unique needs of each client and deliver tailored solutions that ensure your business stands out in a competitive market.",
-    "What truly differentiates us is our customer-centric approach. We don't just create technology; we build lasting partnerships. Our mission is to empower your business with innovative solutions and strategic advantages, making us one of the top IT solution providers in the industry.",
-  ],
-};
+// 1. Director's Messages
+export const directorMessages: DirectorMessageData[] = [
+  {
+    name: "Manish Tyagi",
+    role: "Director (IT & Projects)",
+    image: "/assets/team/manish.png",
+    paragraphs: [
+      "Welcome to Macreel Infosoft Pvt. Ltd., your premier choice for innovative IT solutions and cutting-edge technology.",
+      "As the Director of Macreel Infosoft, I am thrilled to introduce you to our comprehensive range of services, designed to elevate your business in the digital era. Our commitment to excellence is evident in every project we undertake, whether it's website design & development, advanced software solutions, dynamic mobile app development, or effective digital marketing strategies.",
+      "At Macreel Infosoft, we pride ourselves on being a top choice for IT Solutions in India. Our dedicated team is here to provide you with reliable software engineering, responsive mobile apps, and result-driven digital marketing services. We understand the unique needs of each client and deliver tailored solutions that ensure your business stands out in a competitive market.",
+      "What truly differentiates us is our customer-centric approach. We don't just create technology; we build lasting partnerships. Our mission is to empower your business with innovative solutions and strategic advantages, making us one of the top IT solution providers in the industry.",
+    ],
+  },
+  {
+    name: "Priyanka Maindolia",
+    role: "Director (Operations)",
+    image: "/assets/team/priyankas.jpeg",
+    paragraphs: [
+      "At Macreel Infosoft Pvt. Ltd., sustainable business growth stems from treating client trust as our most important metric. When operational discipline is coupled with genuine transparency, dependable software and digital solutions naturally follow.",
+      "As Director, my focus is on ensuring clear client communication, structured project governance, and long-term partnership longevity across every engagement—spanning custom software development, website design & development, mobile applications, and digital marketing.",
+      "We are committed to delivering reliable, high-value IT solutions on schedule while fostering a dedicated, collaborative team culture focused on your organization's success.",
+    ],
+  },
+];
 
 // 2. Meet Our Advisers / Leadership Team (from macreel.co.in/ourteam)
 export const advisersTeam: AdviserMember[] = [
