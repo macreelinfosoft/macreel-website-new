@@ -23,10 +23,13 @@ export const companyInfo = {
     workingHours: "Mon - Sat: 9:30 AM - 6:30 PM IST",
   },
   socials: {
-    linkedin: "https://linkedin.com/company/macreel-infosoft",
-    twitter: "https://twitter.com/macreelinfosoft",
-    facebook: "https://facebook.com/macreelinfosoft",
-    instagram: "https://instagram.com/macreelinfosoft",
+    facebook: "https://www.facebook.com/Macreelinfosoftpvtltd",
+    instagram: "https://www.instagram.com/macreel_infosoft/",
+    linkedin: "https://www.linkedin.com/company/macreel-infosoft-pvt-ltd/",
+    youtube: "https://www.youtube.com/@macreelinfosoft563",
+    twitter: "https://x.com/i/flow/login?redirect_after_login=%2FMacreel_Info",
+    pinterest: "https://in.pinterest.com/macreelinfo/",
+    blogger: "https://macreel-infosoft.blogspot.com/",
   },
   coreValues: [
     {

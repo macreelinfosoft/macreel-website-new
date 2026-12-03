@@ -41,7 +41,7 @@ export function CompanyIntro() {
           {/* Right Column: Narrative */}
           <div className="lg:col-span-7 space-y-5 order-1 lg:order-2">
             <p className="text-xs font-bold uppercase tracking-widest text-primary">
-              {"About Macreel Infosoft • Est. 2011"}
+              About Macreel Infosoft
             </p>
 
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
@@ -54,11 +54,11 @@ export function CompanyIntro() {
                 <strong className="text-slate-900 font-semibold">
                   Macreel Infosoft Pvt. Ltd.
                 </strong>{" "}
-                is a leading software development company in Delhi NCR, delivering scalable custom software, responsive websites, and user-friendly mobile apps built with modern technologies.
+                is a leading software development company in Delhi NCR, India, recognized for delivering innovative IT solutions across Website Design &amp; Development, Software Development, Mobile App Development, and Digital Marketing.
               </p>
 
               <p>
-                Based in Noida, we combine creative UI design, swift agile delivery, and results-driven digital marketing with seamless post-launch support to help businesses grow online.
+                With over a decade of experience in Noida, we focus on creating scalable, secure, and user-friendly digital solutions tailored to your business goals—backed by engaging UI design, swift delivery, and seamless post-launch support.
               </p>
             </div>
 

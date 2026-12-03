@@ -28,7 +28,7 @@ export function OfficeLocation() {
             </h3>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Macreel Infosoft operates from our dedicated software engineering hub located in Noida Electronic City. Equipped with redundant fiber connectivity, isolated staging sandboxes, and collaborative architectural rooms, our facility powers our 50+ engineers, product managers, and UI/UX designers.
+              Macreel Infosoft operates from our corporate office in Noida Sector 63, equipped with modern infrastructure and collaborative workspaces where our developers, designers, and digital marketing specialists deliver end-to-end IT solutions.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-slate-200">

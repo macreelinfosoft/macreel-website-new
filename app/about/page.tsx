@@ -12,28 +12,28 @@ import { OfficeLocation } from "@/components/about/OfficeLocation";
 export const metadata: Metadata = {
   title: "About Us | Macreel Infosoft Pvt. Ltd.",
   description:
-    "Learn about Macreel Infosoft Pvt. Ltd., our 12+ years of software engineering excellence, Board of Directors (Manish Tyagi & Priyanka Maindolia), core values, and corporate journey.",
+    "Learn about Macreel Infosoft Pvt. Ltd., a leading custom software development, website design, mobile app, and digital marketing company in Noida, Delhi-NCR.",
 };
 
 export default function AboutPage() {
   const pillars = [
     {
-      label: "Our Mission",
+      label: "Custom Software",
       image:
         "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80",
     },
     {
-      label: "Our Vision",
+      label: "Web Development",
       image:
         "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80",
     },
     {
-      label: "Our Values",
+      label: "Mobile Apps",
       image:
         "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80",
     },
     {
-      label: "Engineering Hub",
+      label: "Digital Marketing",
       image:
         "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80",
     },
@@ -41,14 +41,14 @@ export default function AboutPage() {
 
   return (
     <main className="min-h-screen bg-white">
-      {/* Full-Width Dark Banner Header (Matches Reference) */}
+      {/* Full-Width Banner Header */}
       <section className="w-full bg-soft-grid text-foreground py-12 sm:py-14 border-b border-primary-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-bold uppercase tracking-widest text-primary">
-            Established 2011 • Noida Sector 63
+            Noida • Delhi-NCR
           </p>
           <h1 className="mt-2 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight uppercase">
-            About Company
+            About Macreel Infosoft
           </h1>
           <div className="w-12 h-0.5 bg-primary mx-auto mt-4" />
         </div>
@@ -67,26 +67,27 @@ export default function AboutPage() {
               </p>
 
               <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                Engineering Enterprise Software on Principles of{" "}
-                <span className="text-primary">Rigor, Quality & Trust.</span>
+                Macreel Infosoft Pvt. Ltd. —{" "}
+                <span className="text-primary">12+ Years of IT Excellence.</span>
               </h2>
 
               <p className="text-base text-slate-600 leading-relaxed">
-                Founded in 2011 in Delhi-NCR,{" "}
-                <strong className="text-slate-900 font-semibold">Macreel Infosoft Pvt. Ltd.</strong>{" "}
-                is a specialized custom software development company headquartered in Noida Sector 63. Over 12+ years, we have designed, engineered, and delivered business software systems for 320+ enterprises and high-growth organizations.
+                <strong className="text-slate-900 font-semibold">
+                  Macreel Infosoft Pvt. Ltd.
+                </strong>{" "}
+                is a top IT services and custom software development company in Noida, Delhi NCR, India, with a diversified portfolio across Website Design &amp; Development, Software Development, Mobile App Development, and Digital Marketing.
               </p>
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Guided by seasoned technology leadership from global IT firms including HCL Technologies and operations governance from Bank of America, we unite enterprise-grade discipline with agile software delivery.
+                Known for over a decade for building engaging UI designs and scalable custom software solutions, our team uses modern technologies to ensure swift, responsive, and reliable project delivery backed by dedicated post-launch support.
               </p>
 
               <div className="pt-2 flex flex-wrap gap-4">
                 <a
-                  href="#leadership"
+                  href="#director-message"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-xs sm:text-sm text-white bg-primary hover:bg-primary-hover transition-colors"
                 >
-                  Meet Our Directors
+                  Director&apos;s Message &amp; Team
                   <Icon name="arrow-right" size={15} />
                 </a>
                 <Link
@@ -123,33 +124,33 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 2. Full-Width Soft Gray Section: Board of Directors & Leadership */}
+      {/* 2. Director's Message & Meet Our Advisers */}
       <div data-aos="fade-up">
         <LeadershipSection />
       </div>
 
-      {/* 3. Full-Width Dark Slate/Blue Section: Our Journey Through the Years */}
+      {/* 3. Why Macreel Infosoft (6 Core Strengths) */}
       <div data-aos="fade-up">
         <JourneyTimeline />
       </div>
 
-      {/* 4. Full-Width Crisp White Section: What We Stand For (Editorial Stories) */}
+      {/* 4. Our Vision & Mission */}
       <div data-aos="fade-up">
         <ValuesStories />
       </div>
 
-      {/* 5. Full-Width Soft Slate Section: Noida Innovation Hub */}
+      {/* 5. Corporate Office Location */}
       <div data-aos="fade-up">
         <OfficeLocation />
       </div>
 
-      {/* 6. Full-Width Midnight Black Section: Executive Consultation CTA */}
+      {/* 6. Consultation CTA */}
       <div data-aos="fade-up">
         <CTASection
-          title="Looking to Collaborate With Our Leadership & Engineering Team?"
-          subtitle="Speak with Director Manish Tyagi and our enterprise architecture panel to discuss your digital transformation roadmap."
-          buttonText="Start Executive Discussion"
-          buttonLink="/enquiry"
+          title="Let's Build Your Software & Website!"
+          subtitle="Connect with our team in Noida Sector 63 to discuss your custom software, web development, mobile app, or digital marketing goals."
+          buttonText="Contact Us"
+          buttonLink="/contact"
         />
       </div>
     </main>

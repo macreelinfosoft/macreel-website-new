@@ -287,43 +287,61 @@ export const clientTestimonials: Testimonial[] = [
   },
 ];
 
-// 4. Common FAQs (Clear, Honest Answers to Enterprise Questions)
+// 4. Common FAQs (Consistent with macreel.co.in)
 export const homeFAQItems: FAQItem[] = [
   {
-    category: "Security & IP",
-    question: "Who owns the source code and intellectual property (IP) after the project is completed?",
+    category: "Engagement & Process",
+    question:
+      "What software development services do you provide, and which industries do you specialise in?",
     answer:
-      "You retain 100% intellectual property ownership of all custom source code, design assets, and database schemas developed for your project. Upon milestone settlement, complete source code repositories and documentation are handed over to your organization.",
-  },
-  {
-    category: "Security & IP",
-    question: "Do you sign a Non-Disclosure Agreement (NDA) before we discuss project requirements?",
-    answer:
-      "Yes, always. We execute a mutual NDA prior to our initial technical scoping session to ensure that your business concepts, existing source code, and commercial data are legally protected under strict confidentiality.",
+      "We specialise in custom software development, including enterprise applications, automation solutions, and system integration, tailored to meet your unique business requirements with scalable, efficient technology across diverse industries.",
   },
   {
     category: "Engagement & Process",
-    question: "What engagement models do you offer for software development?",
+    question:
+      "How long does a typical software development project take from start to finish?",
     answer:
-      "We offer two clear engagement structures: (1) Fixed-Price Milestone Contracts with defined deliverables and timelines for projects with clear scopes, and (2) Dedicated In-House Team Augmentation on a monthly basis for ongoing product engineering and agile scaling.",
+      "Project timelines vary, typically ranging from a few weeks for simple applications to several months for complex enterprise solutions, depending on project scope and client needs.",
   },
   {
     category: "Engagement & Process",
-    question: "How long does a typical custom software project take from start to launch?",
+    question:
+      "What technologies and programming languages do you use for software and app development?",
     answer:
-      "Project timelines depend on technical scope: a focused MVP or web portal typically takes 6 to 10 weeks, while comprehensive enterprise software or multi-platform mobile apps typically take 3 to 6 months. Every project includes a sprint schedule with agreed delivery dates.",
+      "Our expert team utilises modern technologies including .NET, Java, Python, and JavaScript, as well as frameworks such as React, Angular, Next.js, and Django, to build robust, scalable, and high-performance software and mobile applications.",
   },
   {
     category: "Support & SLA",
-    question: "What post-launch support and warranty coverage do you provide?",
+    question: "Do you offer post-launch support and software maintenance?",
     answer:
-      "Every production release includes a standard 90-day post-launch warranty covering bug remediation, security patches, and performance tuning. We also offer ongoing Annual Maintenance Contracts (AMC) with guaranteed SLA response times and infrastructure monitoring.",
+      "Yes, we provide comprehensive post-launch software support and maintenance services to ensure your applications run smoothly, with timely updates, monitoring, and bug fixes.",
+  },
+  {
+    category: "Engagement & Process",
+    question:
+      "Can you integrate custom software with existing ERP or other business systems?",
+    answer:
+      "Absolutely. We specialise in seamless integration of custom software with ERP, CRM, and other legacy systems to streamline your business processes efficiently.",
+  },
+  {
+    category: "Engagement & Process",
+    question: "What website design and development platforms do you work with?",
+    answer:
+      "We deliver responsive, SEO-friendly website design and development tailored to your brand, using platforms like WordPress, modern React/Next.js stacks, and custom CMS solutions to create engaging user experiences.",
   },
   {
     category: "Support & SLA",
-    question: "Can Macreel modernize or integrate with our existing legacy systems and databases?",
+    question:
+      "How can your digital marketing and SEO services help improve my online visibility?",
     answer:
-      "Yes. Our engineering leads have extensive experience in legacy system modernization, database migration, and building secure REST/GraphQL API wrappers around on-premise systems (.NET, SQL Server, Oracle) to connect them with modern web and mobile applications.",
+      "Our data-driven digital marketing and SEO strategies enhance your online visibility, attract targeted organic traffic, and boost conversions to grow your brand effectively.",
+  },
+  {
+    category: "Security & IP",
+    question:
+      "How do you ensure the security and quality of your software and websites?",
+    answer:
+      "We follow industry best practices, including secure coding, data encryption, and thorough testing, to deliver reliable, secure, and high-quality digital solutions.",
   },
 ];
 

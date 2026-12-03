@@ -6,26 +6,26 @@ export function WhyChooseUs() {
     {
       num: "01",
       icon: "shield",
-      title: "Enterprise Quality & Security",
-      desc: "Strict adherence to OWASP security guidelines, mandatory senior peer code reviews, and automated CI/CD pipeline tests before any staging push.",
+      title: "Customized Solutions",
+      desc: "We tailor our services to meet your unique needs—whether website design, custom software development, or digital marketing aligned with your business goals.",
     },
     {
       num: "02",
       icon: "cpu",
-      title: "Modern Tech Architectures",
-      desc: "Future-proof architectures built with clean code, robust database modeling, decoupled frontends, and production-tested design patterns.",
+      title: "Cutting-Edge Technology",
+      desc: "Stay ahead of the competition with state-of-the-art tools and modern frameworks to ensure your digital presence and software are fast and efficient.",
     },
     {
       num: "03",
-      icon: "users",
-      title: "Dedicated Senior Engineers",
-      desc: "Experienced full-stack developers, mobile specialists, and solution architects assigned exclusively to your delivery roadmap.",
+      icon: "star",
+      title: "Quality Assurance",
+      desc: "We prioritize quality in every project. Rigorous testing and quality checks guarantee that our solutions are reliable, secure, and performance-driven.",
     },
     {
       num: "04",
-      icon: "star",
-      title: "Agile & Transparent Sprints",
-      desc: "Weekly sprint demos, real-time repository visibility, direct director access, and milestone billing without unexpected cost overruns.",
+      icon: "users",
+      title: "Cost-Effective Solutions",
+      desc: "Get the best value for your investment with transparent communication, timely updates, and responsive support without compromising on quality.",
     },
   ];
 
@@ -58,7 +58,7 @@ export function WhyChooseUs() {
                 <Icon name="check" size={14} />
               </span>
               <span>
-                <strong className="text-slate-900">100% On-Time Milestone Velocity</strong> — ISO 9001:2015 audited delivery standards
+                <strong className="text-slate-900">Dedicated 24/7 Support</strong> — Transparent communication and responsive post-launch assistance
               </span>
             </div>
           </div>

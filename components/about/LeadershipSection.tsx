@@ -1,82 +1,87 @@
 import React from "react";
-import { directorsData } from "@/data/about";
+import { advisersTeam, directorMessage } from "@/data/about";
 
 export function LeadershipSection() {
   return (
-    <section id="leadership" className="w-full py-20 bg-slate-50 border-b border-slate-200/80 scroll-mt-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
-            Board of Directors &amp; Governance
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            Visionary Leadership Driving Enterprise Excellence
-          </h2>
-          <p className="mt-3 text-base text-slate-600 leading-relaxed">
-            Our company is guided by leaders who honed their craft at premier global institutions—including HCL Technologies and Bank of America—uniting corporate governance, deep architectural rigor, and uncompromising integrity.
-          </p>
+    <section
+      id="leadership"
+      className="w-full py-20 bg-slate-50 border-b border-slate-200/80 scroll-mt-20"
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+        {/* Director's Message */}
+        <div
+          id="director-message"
+          className="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 shadow-sm"
+        >
+          <div className="lg:col-span-4">
+            <div className="overflow-hidden rounded-xl bg-slate-100">
+              <img
+                src={directorMessage.image}
+                alt={directorMessage.name}
+                className="w-full h-[320px] sm:h-[360px] object-cover object-top"
+              />
+            </div>
+          </div>
+
+          <div className="lg:col-span-8 space-y-4">
+            <p className="text-xs font-bold uppercase tracking-widest text-primary">
+              Director&apos;s Message
+            </p>
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                {directorMessage.name}
+              </h2>
+              <p className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
+                {directorMessage.role}
+              </p>
+            </div>
+
+            <div className="space-y-3 text-sm sm:text-base text-slate-600 leading-relaxed pt-2 border-t border-slate-100">
+              {directorMessage.paragraphs.map((para, idx) => (
+                <p key={idx}>{para}</p>
+              ))}
+            </div>
+          </div>
         </div>
 
-        <div className="space-y-20">
-          {directorsData.map((director, idx) => (
-            <div
-              key={director.name}
-              className={`grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center ${
-                idx % 2 === 1 ? "lg:grid-flow-dense" : ""
-              }`}
-            >
-              {/* Director Portrait */}
+        {/* Meet Our Advisers / Team */}
+        <div id="team" className="scroll-mt-24">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
+              Leadership &amp; Team
+            </p>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
+              Meet Our Advisers
+            </h2>
+            <p className="mt-3 text-base text-slate-600 leading-relaxed">
+              Our team comprises talented individuals who bring their expertise and creativity to every project—from experienced developers and designers to strategic marketers and project managers.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {advisersTeam.map((member) => (
               <div
-                className={`lg:col-span-5 ${
-                  idx % 2 === 1 ? "lg:col-start-8" : ""
-                }`}
+                key={member.name}
+                className="bg-white rounded-xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md transition-shadow group"
               >
-                <div className="overflow-hidden rounded-xl bg-slate-200">
+                <div className="h-72 bg-slate-100 overflow-hidden">
                   <img
-                    src={director.image}
-                    alt={director.name}
-                    className="w-full h-[380px] sm:h-[440px] object-cover"
+                    src={member.image}
+                    alt={member.name}
+                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
-              </div>
-
-              {/* Director Editorial Profile */}
-              <div
-                className={`lg:col-span-7 space-y-5 ${
-                  idx % 2 === 1 ? "lg:col-start-1" : ""
-                }`}
-              >
-                <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-primary">
-                    {director.role} • {director.experience}
-                  </p>
-                  <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mt-1">
-                    {director.name}
+                <div className="p-4 text-center">
+                  <h3 className="text-base font-bold text-slate-900">
+                    {member.name}
                   </h3>
-                  <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                    {director.degree} · {director.formerCompany} · {director.location}
-                  </p>
-                </div>
-
-                <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  {director.bio}
-                </p>
-
-                <blockquote className="border-l-2 border-primary pl-5 py-1 text-sm sm:text-base text-slate-800 italic leading-relaxed">
-                  &ldquo;{director.quote}&rdquo;
-                </blockquote>
-
-                <div className="pt-2 border-t border-slate-200">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-2">
-                    Leadership &amp; Technical Oversight
-                  </span>
-                  <p className="text-xs sm:text-sm font-medium text-slate-700">
-                    {director.specialties.join(" · ")}
+                  <p className="text-xs font-semibold uppercase tracking-wider text-primary mt-1">
+                    {member.role}
                   </p>
                 </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </section>
