@@ -12,8 +12,8 @@ const premiumClients = [
   { name: "Wood Group", logo: "/assets/cleint/wood-group.webp" },
   { name: "Cambridge School", logo: "/assets/cleint/cambridge-logo.webp" },
   { name: "Delhi City School", logo: "/assets/cleint/dcs-logo.webp" },
-  { name: "Greenfield", logo: "/assets/cleint/greenfield.png" },
   { name: "EduAffair", logo: "/assets/cleint/eduaffair.png" },
+  { name: "Greenfield", logo: "/assets/cleint/greenfield.png" },
   { name: "The Divine Dental Centre", logo: "/assets/cleint/divine.webp" },
   { name: "Gran Lighting", logo: "/assets/cleint/grain-lighting.png" },
   { name: "Serva Associates", logo: "/assets/cleint/serva.jpeg" },
@@ -58,13 +58,13 @@ export function PremiumClientsSection() {
             {premiumClients.map((client) => (
               <SwiperSlide key={client.name}>
                 <div
-                  className="h-16 flex items-center justify-center group"
+                  className="h-20 flex items-center justify-center group"
                   title={client.name}
                 >
                   <img
                     src={client.logo}
                     alt={client.name}
-                    className="h-11 sm:h-12 w-auto max-w-[160px] object-contain grayscale-[35%] opacity-95 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
+                    className="h-20 sm:h-18 w-auto max-w-[200px] object-contain  opacity-100 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
                   />
                 </div>
               </SwiperSlide>

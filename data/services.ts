@@ -12,7 +12,7 @@ export const servicesData: Service[] = [
     category: "Development",
     iconName: "software",
     badge: "Enterprise Standard",
-    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/customsoftware.gif",
     features: [
       "Custom Enterprise Resource Planning (ERP)",
       "Customer Relationship Management (CRM) Portals",
@@ -87,7 +87,7 @@ export const servicesData: Service[] = [
     category: "Development",
     iconName: "web",
     badge: "Core Expertise",
-    image: "/assets/websitedevelopment.png",
+    image: "/assets/webfullstack.jpg",
     features: [
       "Modern Single Page & Server-Rendered Applications (SSR)",
       "Corporate Websites & Interactive Portals",
@@ -231,7 +231,7 @@ export const servicesData: Service[] = [
       "Drive revenue with seamless shopping experiences. Macreel builds B2B and B2C e-commerce platforms featuring custom catalog management, multi-currency payment checkouts, logistics tracking, inventory synchronization, and omnichannel shopping carts.",
     category: "Enterprise",
     iconName: "ecommerce",
-    image: "https://images.unsplash.com/photo-1556742049-0a67e557224f?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/ecom.jpg",
     features: [
       "Custom B2B & B2C E-Commerce Portals",
       "Multi-vendor Marketplace Architecture",
@@ -301,7 +301,7 @@ export const servicesData: Service[] = [
     category: "Development",
     iconName: "code",
     badge: "Reliable SDLC",
-    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/cicd.jpg",
     features: [
       "Cloud Migration (AWS, Microsoft Azure, Google Cloud)",
       "Automated CI/CD Pipelines (GitHub Actions, GitLab CI)",

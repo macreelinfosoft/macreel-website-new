@@ -353,7 +353,7 @@ export const industryDomains: IndustryDomain[] = [
     tagline: "Custom ERP, Factory Floor Telemetry & Workforce Automation",
     iconName: "briefcase",
     image:
-      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+      "/assets/enterprise.jpg",
     description: "ERP, smart inventory, automated payroll, and IoT factory floor tracking.",
     fullDescription:
       "We engineer custom enterprise resource planning (ERP), production scheduling, and multi-warehouse inventory systems tailored to discrete and process manufacturers—eliminating manual spreadsheets and unifying plant-to-finance visibility.",
@@ -377,7 +377,7 @@ export const industryDomains: IndustryDomain[] = [
     tagline: "High-Conversion B2B/B2C Storefronts & Order Management",
     iconName: "cart",
     image:
-      "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=80",
+      "/assets/retail.jpg",
     description: "B2B/B2C marketplaces, payment gateway integrations, and order routing.",
     fullDescription:
       "From multi-vendor B2B wholesale portals to omnichannel D2C storefronts and mobile shopping apps, we build fast, scalable commerce platforms integrated with payment gateways, GST invoicing, and automated shipping partners.",

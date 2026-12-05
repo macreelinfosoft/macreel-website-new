@@ -32,6 +32,8 @@ export const footerTechnologies: NavItem[] = [
   { title: "Android & iOS Development", href: "/technologies/android-ios-development" },
   { title: "Node.js Backend APIs", href: "/technologies/nodejs" },
   { title: "MongoDB NoSQL Database", href: "/technologies/mongodb" },
+  { title: "MySQL Relational Database", href: "/technologies/mysql" },
+  { title: "PostgreSQL Database", href: "/technologies/postgresql" },
   { title: "MERN Stack Full-Stack", href: "/technologies/mern-stack" },
   { title: "MEAN Stack Full-Stack", href: "/technologies/mean-stack" },
 ];

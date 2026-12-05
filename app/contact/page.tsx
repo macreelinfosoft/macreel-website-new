@@ -170,7 +170,7 @@ export default function ContactPage() {
               {/* Office Visual */}
               <div className="relative rounded-2xl overflow-hidden h-44 w-full shadow-xs">
                 <img
-                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                  src="/assets/syadwad.png"
                   alt="Macreel Corporate Office Hub - Noida Electronic City"
                   className="w-full h-full object-cover"
                 />

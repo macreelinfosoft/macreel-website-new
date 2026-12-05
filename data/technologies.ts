@@ -318,7 +318,77 @@ export const technologiesData: Technology[] = [
     ],
   },
 
-  // 10. MERN Stack
+  // 10. MySQL
+  {
+    id: "mysql",
+    slug: "mysql",
+    name: "MySQL",
+    category: "database",
+    categoryLabel: "Databases & Storage",
+    tagline: "Reliable, high-performance relational SQL database for web & enterprise apps",
+    description:
+      "MySQL is one of the world's most widely deployed open-source relational database management systems. Macreel utilizes MySQL for structured transactional workloads, normalized schemas, and fast read/write performance across web portals and business applications.",
+    iconName: "database",
+    proficiencyLevel: "Expert",
+    keyFeatures: [
+      "ACID-compliant InnoDB storage engine for reliable transactions",
+      "Indexed query optimization and stored procedures for fast reporting",
+      "Master-replica replication and automated point-in-time backups",
+      "Seamless compatibility with Node.js, .NET, PHP, and Python backends",
+    ],
+    popularUseCases: [
+      "E-Commerce Orders, Inventory & Billing Systems",
+      "Custom CRM, CMS & Educational Portals",
+      "Multi-User SaaS Applications with Relational Data",
+      "Enterprise Reporting & Operational Dashboards",
+    ],
+    benefits: [
+      "Proven stability and predictable performance under heavy traffic",
+      "Strong data integrity with foreign keys and strict schema constraints",
+      "Cost-effective, widely supported open-source database ecosystem",
+    ],
+    relatedServices: [
+      { title: "Web Design & Development", slug: "web-development" },
+      { title: "Custom Software Development", slug: "custom-software-development" },
+    ],
+  },
+
+  // 11. PostgreSQL
+  {
+    id: "postgresql",
+    slug: "postgresql",
+    name: "PostgreSQL",
+    category: "database",
+    categoryLabel: "Databases & Storage",
+    tagline: "Advanced enterprise-grade object-relational database for complex workloads",
+    description:
+      "PostgreSQL is an advanced, open-source object-relational database known for rock-solid reliability, extensibility, and SQL standards compliance. Macreel engineers PostgreSQL data layers for complex enterprise software, analytics, and high-concurrency APIs.",
+    iconName: "database",
+    proficiencyLevel: "Expert",
+    keyFeatures: [
+      "MVCC (Multi-Version Concurrency Control) for high-throughput workloads",
+      "Native JSONB support combining relational integrity with document flexibility",
+      "Advanced indexing (B-tree, GIN, GiST) and full-text search",
+      "Strict ACID compliance, partitioning, and complex analytical window queries",
+    ],
+    popularUseCases: [
+      "Enterprise ERP, FinTech & Compliance-Heavy Platforms",
+      "High-Concurrency SaaS Backends & REST/GraphQL APIs",
+      "Geospatial & Logistics Tracking Systems",
+      "Hybrid Relational + JSON Data Architectures",
+    ],
+    benefits: [
+      "Enterprise-grade data integrity and zero-compromise concurrency handling",
+      "Rich SQL capabilities reducing application-layer processing overhead",
+      "Long-term scalability for growing datasets and complex reporting",
+    ],
+    relatedServices: [
+      { title: "Custom Software Development", slug: "custom-software-development" },
+      { title: "Enterprise Solutions", slug: "enterprise-solutions" },
+    ],
+  },
+
+  // 12. MERN Stack
   {
     id: "mern-stack",
     slug: "mern-stack",

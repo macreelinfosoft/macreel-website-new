@@ -32,6 +32,66 @@ export const portfolioProjects: PortfolioProject[] = [
     technologies: [".NET Core", "SQL Server", "React.js", "REST APIs"],
   },
   {
+    id: "uvelsa",
+    title: "Uvelsa Luxury Fashion & Fragrance Storefront",
+    client: "Vyra Enterprises",
+    category: "Corporate & Retail",
+    image: "/assets/uvelsa.png",
+    summary:
+      "Refined luxury e-commerce platform for curated fashion, fine fragrances, skincare, jewellery, and accessories, featuring smart product search, category browsing, wishlist management, and editorial brand storytelling.",
+    deliverables: [
+      "Category-Driven E-Commerce Storefront",
+      "Product Search, Wishlist & Cart Flows",
+      "Editorial Brand Story & Account Portal",
+    ],
+    technologies: ["Next.js", "React.js", "Tailwind CSS", "Node.js"],
+  },
+  {
+    id: "sap-electro",
+    title: "SAP Electro Contracts Corporate Website",
+    client: "SAP Electro Contracts Pvt. Ltd.",
+    category: "Corporate & Retail",
+    image: "/assets/sapelectro.png",
+    summary:
+      "Turnkey electrical and MEP engineering corporate platform showcasing HT/LT substations, switchgear, CCTV, fire safety, solar EPC services, group companies, and project deal booking.",
+    deliverables: [
+      "Service & Project Showcase Portal",
+      "Machinery & Group Companies Directory",
+      "Deal Booking & Enquiry Workflow",
+    ],
+    technologies: ["React.js", "Next.js", "Tailwind CSS", "REST APIs"],
+  },
+  {
+    id: "dance-academy",
+    title: "Natarajanjali Dance Academy Web Platform",
+    client: "Natarajanjali Gurukul Foundation",
+    category: "Education",
+    image: "/assets/danceAcademy.png",
+    summary:
+      "Cultural arts and classical Bharatanatyam academy website featuring Kalakshetra-style training batches, Prayag certification details, recognition timeline, student gallery, and admission enquiries.",
+    deliverables: [
+      "Batch & Certification Showcase",
+      "Recognition Timeline & Media Gallery",
+      "Student Admission Enquiry Form",
+    ],
+    technologies: ["Next.js", "React.js", "Tailwind CSS", "Node.js"],
+  },
+  {
+    id: "vakil-uncle",
+    title: "VakilUncle Legal Advisory & Advocate Portal",
+    client: "VakilUncle.in",
+    category: "Corporate & Retail",
+    image: "/assets/vakiluncle.png",
+    summary:
+      "Online legal help and lawyer discovery platform connecting users with verified advocates across India, featuring IPC & BNS legal guides, free question submission, and direct advocate consultations.",
+    deliverables: [
+      "Advocate Directory & Search Filters",
+      "IPC, BNS & Law Guides Knowledge Base",
+      "Client Consultation & Q&A Workflow",
+    ],
+    technologies: ["React.js", "Node.js", "MySQL", "REST APIs"],
+  },
+  {
     id: "alliance-world-school",
     title: "Alliance World School Web Platform",
     client: "Alliance World School",
@@ -151,4 +211,5 @@ export const portfolioProjects: PortfolioProject[] = [
     ],
     technologies: ["ASP.NET", "C#", "HTML5/CSS3", "JavaScript"],
   },
+
 ];

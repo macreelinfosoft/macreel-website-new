@@ -7,7 +7,7 @@ import { TechnologiesCatalogClient } from "@/components/technologies/Technologie
 export const metadata: Metadata = {
   title: "Technologies & Engineering Stack | Macreel Infosoft",
   description:
-    "Explore Macreel Infosoft's technology stack: HTML/CSS/JS/jQuery, .NET & C#, React.js, React Native, Angular, Ionic, Android & iOS, Node.js, MongoDB, MERN Stack, and MEAN Stack.",
+    "Explore Macreel Infosoft's technology stack: HTML/CSS/JS/jQuery, .NET & C#, React.js, React Native, Angular, Ionic, Android & iOS, Node.js, MongoDB, MySQL, PostgreSQL, MERN Stack, and MEAN Stack.",
 };
 
 export default function TechnologiesPage() {

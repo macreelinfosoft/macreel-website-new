@@ -11,7 +11,7 @@ export function OfficeLocation() {
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-xl bg-slate-200">
               <img
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+                src="/assets/syadwad.png"
                 alt="Macreel Corporate Headquarters - Electronic City, Noida"
                 className="w-full h-80 sm:h-96 object-cover"
               />
