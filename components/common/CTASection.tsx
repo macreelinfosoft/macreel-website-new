@@ -23,7 +23,7 @@ export function CTASection({
     >
       {/* Background Team Photography with Soft Teal-Slate Tint */}
       <img
-        src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80"
+        src="/assets/team-collaboration.jpg"
         alt="Macreel Engineering Team"
         className="absolute inset-0 w-full h-full object-cover object-center grayscale opacity-35 mix-blend-multiply"
       />

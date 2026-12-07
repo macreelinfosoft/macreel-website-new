@@ -74,8 +74,7 @@ export const ourProcessSteps: ProcessStep[] = [
     tagline: "Requirement Analysis & Scope Definition",
     description:
       "Deep technical discovery workshops to understand your business objectives, workflows, user personas, and data architectures.",
-    image:
-      "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=600&q=80",
+    image: "/assets/process-discover.jpg",
     deliverables: [
       "Software Requirement Specification (SRS)",
       "Technical Architecture Assessment",
@@ -89,8 +88,7 @@ export const ourProcessSteps: ProcessStep[] = [
     tagline: "System Architecture & Sprint Roadmap",
     description:
       "Database schema modeling, REST API contracts, software architecture design, and milestone mapping in 2-week agile sprints.",
-    image:
-      "https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=600&q=80",
+    image: "/assets/process-plan.jpg",
     deliverables: [
       "High & Low Level Architecture Blueprints",
       "Sprint Breakdown & Milestone Schedule",
@@ -104,8 +102,7 @@ export const ourProcessSteps: ProcessStep[] = [
     tagline: "Wireframing & Interactive Prototypes",
     description:
       "Modern, accessibility-compliant user interfaces and clickable prototypes in Figma, validating workflows before writing code.",
-    image:
-      "https://images.unsplash.com/photo-1581291518655-9523c932694b?auto=format&fit=crop&w=600&q=80",
+    image: "/assets/service-uiux.jpg",
     deliverables: [
       "User Journey & Information Architecture",
       "Interactive High-Fidelity Prototypes",
@@ -119,8 +116,7 @@ export const ourProcessSteps: ProcessStep[] = [
     tagline: "Agile Sprints & Test-Driven Code",
     description:
       "Writing clean, modular, scalable code in test-driven sprints. Clients receive bi-weekly staging builds with complete transparency.",
-    image:
-      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80",
+    image: "/assets/process-develop.jpg",
     deliverables: [
       "Bi-Weekly Staging Releases & Demos",
       "Automated Unit & Integration Testing",
@@ -134,8 +130,7 @@ export const ourProcessSteps: ProcessStep[] = [
     tagline: "Deployment, Handover & SLA Support",
     description:
       "Load testing, security audits, production deployment, complete source code handover, and post-launch SLA monitoring.",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80",
+    image: "/assets/process-launch.jpg",
     deliverables: [
       "Zero-Downtime Production Deployment",
       "Full Source Code & IP Handover",
@@ -153,8 +148,7 @@ export const featuredProjects: FeaturedProject[] = [
     industry: "Manufacturing & Enterprise",
     description:
       "A centralized enterprise workforce platform handling biometric attendance, multi-tier leave approval hierarchies, automated statutory compliance, and one-click salary disbursement for 3,500+ distributed workers.",
-    image:
-      "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1000&q=80",
+    image: "/assets/project-hrms.jpg",
     technologies: [".NET Core", "React.js", "SQL Server", "ASP.NET MVC", "REST APIs"],
     metrics: [
       { label: "Payroll Processing Time", value: "-65%" },
@@ -174,8 +168,7 @@ export const featuredProjects: FeaturedProject[] = [
     industry: "Supply Chain & E-Commerce",
     description:
       "A scalable wholesale digital marketplace facilitating bulk catalog management, automated purchase orders, tiered volume pricing, invoice credit lines, and multi-warehouse order routing.",
-    image:
-      "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=1000&q=80",
+    image: "/assets/project-ecommerce.jpg",
     technologies: ["Node.js", "Next.js", "MongoDB", "Redis", "AWS S3", "Razorpay"],
     metrics: [
       { label: "Monthly GMV Handled", value: "₹4.8 Cr" },
@@ -195,8 +188,7 @@ export const featuredProjects: FeaturedProject[] = [
     industry: "Logistics & Transportation",
     description:
       "A cross-platform mobile and dispatch management solution with live GPS route optimization, digital proof of delivery (e-POD), driver job allocation, and client consignment tracking.",
-    image:
-      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=80",
+    image: "/assets/project-logistics.jpg",
     technologies: ["React Native", "Node.js", "PostgreSQL", "Google Maps SDK", "WebSockets"],
     metrics: [
       { label: "Daily Active Trips", value: "1,200+" },
@@ -478,8 +470,7 @@ export const homeBlogPosts: BlogPost[] = [
       "By 2025, having a strong online presence will be essential for businesses. Whether you're a startup, SME, or enterprise, your website is often the first interaction potential customers have with your brand.",
     category: "Web Development",
     publishedAt: "June 25, 2025",
-    image:
-      "https://macreel.co.in/uploads/images/Blog-image638864477863216352d80d5182-61c3-47a4-87a9-a964f2a48ea7.jpg",
+    image: "/assets/blog/blog-1.jpg",
     contentHtml: `<p>By 2025, having a strong online presence will be essential for businesses. Whether you're a startup, SME, or enterprise, your website is often the first interaction potential customers have with your brand.</p>
 <p>At <strong>Macreel Infosoft</strong>, we specialize in <a href="https://macreel.co.in/webdevelopment" target="_blank" rel="noopener noreferrer">professional website development</a> in India, helping businesses craft digital experiences that drive growth, trust, and conversions.</p>
 <h2>The Significance of Your Website in 2025</h2>
@@ -523,8 +514,7 @@ export const homeBlogPosts: BlogPost[] = [
       "In today's tech-driven world, having a digital presence is no longer optional—it's essential. Whether you’re a local startup or a growing enterprise, digital marketing services in India can open new doors to visibility, customer engagement, and long-term revenue.",
     category: "Digital Marketing",
     publishedAt: "June 21, 2025",
-    image:
-      "https://macreel.co.in/uploads/images/Blog-image63886125249996505996e4b242-55b8-46ca-9350-ae565b5edc13.webp",
+    image: "/assets/blog/blog-2.webp",
     contentHtml: `<p>In today's tech-driven world, having a digital presence is no longer optional—it's essential. Whether you’re a local startup or a growing enterprise, digital marketing services in India can open new doors to visibility, customer engagement, and long-term revenue.</p>
 <p>At <a href="https://macreel.co.in/" target="_blank" rel="noopener noreferrer">Macreel</a>, we believe in smart, measurable digital strategies that help businesses scale quickly and efficiently.</p>
 <h2>What is Digital Marketing?</h2>
@@ -569,8 +559,7 @@ export const homeBlogPosts: BlogPost[] = [
       "In today’s digital-first world, choosing the right technology partner can define the growth and efficiency of your business. Macreel stands out as a trusted name in India for end-to-end digital solutions.",
     category: "Software & ERP",
     publishedAt: "June 19, 2025",
-    image:
-      "https://macreel.co.in/uploads/images/Blog-image63885934621328182460fc7708-6e30-4b91-a65c-354cd1286fb2.webp",
+    image: "/assets/blog/blog-3.webp",
     contentHtml: `<p>In today’s digital-first world, choosing the right technology partner can define the growth and efficiency of your business. Whether you are an educational institution looking for a comprehensive College ERP system or a company in need of web, mobile, or digital marketing services — Macreel stands out as a trusted name in India for end-to-end digital solutions and a top web &amp; software development company in India.</p>
 <h2>1. Custom Web Development That Reflects Your Brand</h2>
 <p>At Macreel, we build custom websites that are fast, responsive, and SEO-ready. From static pages to dynamic web applications, we offer:</p>
@@ -606,8 +595,7 @@ export const homeBlogPosts: BlogPost[] = [
       "For Delhi NCR/Indian businesses wanting to leave a strong impression online, Macreel Infosoft Pvt. Ltd. delivers high-quality web development solutions tailored to each business.",
     category: "Web Development",
     publishedAt: "June 18, 2025",
-    image:
-      "https://macreel.co.in/uploads/images/Blog-image638858422823207199cdb3bf9c-916d-4a7c-97c1-19686ef5f97d.webp",
+    image: "/assets/blog/blog-4.webp",
     contentHtml: `<p>With the changing times of the digital era, having a dynamic web presence is the harbinger of success for businesses. Your website serves as your online shopfront and frequently makes the initial impression on potential clients. For Delhi NCR/Indian businesses wanting to leave a strong impression online, it is critical to have the services of the <a href="https://macreel.co.in/webdevelopment" target="_blank" rel="noopener noreferrer">best website development company</a> in Delhi NCR/India. Macreel Infosoft Pvt. Ltd. is a standout among top-rated options, with high-quality web development solutions that are specially designed to address the specific needs of each business.</p>
 <h2>Why Macreel Infosoft Should Be Your Web Development Partner</h2>
 <h3>1. Demonstrated Skills and Experience</h3>
@@ -641,8 +629,7 @@ export const homeBlogPosts: BlogPost[] = [
       "In the ever-evolving digital landscape of 2025, businesses must stay ahead of the curve to succeed online. Explore powerful strategies to increase visibility and boost customer engagement.",
     category: "Digital Growth",
     publishedAt: "June 16, 2025",
-    image:
-      "https://macreel.co.in/uploads/images/Blog-image6388569608188251825f90ad08-ee9b-423f-ae3a-7f4b5a9fbefa.png",
+    image: "/assets/blog/blog-5.png",
     contentHtml: `<p>In the ever-evolving digital landscape of 2025, businesses must stay ahead of the curve to succeed online. Whether you're a startup, a local service provider, or a large enterprise, establishing a strong online presence is no longer optional—it's a necessity. In this blog, we explore powerful strategies to help your business grow online, increase visibility, and boost customer engagement.</p>
 <h3>1. Build a Modern, Responsive Website</h3>
 <p>Your website is your digital storefront. In 2025, users expect a fast, mobile-optimized, and visually appealing website that clearly communicates your brand value. Ensure your website loads in under 3 seconds, is fully responsive across devices, and includes clear calls to action (CTAs).</p>
@@ -664,8 +651,7 @@ export const homeBlogPosts: BlogPost[] = [
       "In the ever-evolving world of eCommerce, having a cutting-edge online store is essential for success. Businesses need a platform that drives sales, engages customers, and adapts to emerging trends.",
     category: "E-Commerce",
     publishedAt: "June 16, 2025",
-    image:
-      "https://macreel.co.in/uploads/images/Blog-image638856941848582429b2c4b35e-d9a3-4e4d-a8c9-da10b46f4c9c.png",
+    image: "/assets/blog/blog-6.png",
     contentHtml: `<p>In the ever-evolving world of eCommerce, having a cutting-edge online store is essential for success. As we move through 2024, businesses need more than just a website—they need a platform that drives sales, engages customers, and adapts to emerging trends.</p>`,
   },
 ];

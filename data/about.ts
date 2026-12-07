@@ -80,8 +80,7 @@ export const visionMissionData: VisionMissionItem[] = [
     id: "vision",
     title: "Our Vision",
     tagline: "Empowering Businesses Through Digital Innovation",
-    image:
-      "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/strategy-meeting.jpg",
     paragraphs: [
       "At Macreel Infosoft Pvt. Ltd., our vision is to empower businesses to reach their full potential by delivering innovative and sustainable digital solutions. We aspire to be recognized as a top provider of IT services globally, setting new standards in website design & development, software solutions, mobile app development, and digital marketing.",
       "We are committed to creating a digital ecosystem where businesses can thrive, grow, and achieve long-term success by leveraging the power of technology. Driven by a customer-centric approach, our team works closely with each client to understand their unique challenges and goals, ensuring our solutions align with their vision.",
@@ -91,8 +90,7 @@ export const visionMissionData: VisionMissionItem[] = [
     id: "mission",
     title: "Our Mission",
     tagline: "Tailored, Scalable & Future-Ready IT Solutions",
-    image:
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/team-collaboration.jpg",
     paragraphs: [
       "Our mission at Macreel Infosoft Pvt. Ltd. is to deliver top-notch IT services in Noida, India that are meticulously tailored to the specific requirements of our clients. By combining our expertise in website design & development, software solutions, mobile app development, and digital marketing with a deep understanding of our clients' industries, we provide services that are effective, innovative, and future-ready.",
       "We also recognize the importance of sustainability and social responsibility, and remain committed to supporting initiatives that make a positive impact on the communities we serve.",

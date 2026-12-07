@@ -439,7 +439,7 @@ export const servicesData: Service[] = [
   //   category: "Design",
   //   iconName: "design",
   //   badge: "Creative Lab",
-  //   image: "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80",
+  //   image: "/assets/service-uiux.jpg",
   //   features: [
   //     "User Experience (UX) Research & Personas",
   //     "Information Architecture & Wireframing",
@@ -508,7 +508,7 @@ export const servicesData: Service[] = [
   //   category: "Enterprise",
   //   iconName: "enterprise",
   //   badge: "Proprietary Product",
-  //   image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
+  //   image: "/assets/engineering-hub.jpg",
   //   features: [
   //     "Macreel CMS & Employee Hub Integration",
   //     "Smart Payroll & Automated Tax Compliance",

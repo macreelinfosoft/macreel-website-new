@@ -19,23 +19,19 @@ export default function AboutPage() {
   const pillars = [
     {
       label: "Custom Software",
-      image:
-        "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80",
+      image: "/assets/team-collaboration.jpg",
     },
     {
       label: "Web Development",
-      image:
-        "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80",
+      image: "/assets/strategy-meeting.jpg",
     },
     {
       label: "Mobile Apps",
-      image:
-        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80",
+      image: "/assets/engineering-hub.jpg",
     },
     {
       label: "Digital Marketing",
-      image:
-        "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80",
+      image: "/assets/office-workspace.jpg",
     },
   ];
 

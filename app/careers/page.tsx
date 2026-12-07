@@ -87,7 +87,7 @@ export default function CareersPage() {
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-xl bg-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+                src="/assets/careers-team.jpg"
                 alt="Life at Macreel Infosoft"
                 className="w-full h-72 object-cover"
               />
