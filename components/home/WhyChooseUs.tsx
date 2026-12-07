@@ -47,9 +47,9 @@ export function WhyChooseUs() {
 
             <div className="overflow-hidden rounded-xl bg-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
+                src="/assets/agile2.jpg"
                 alt="Macreel Architecture Planning"
-                className="w-full h-64 object-cover"
+                className="w-full h-70 object-cover"
               />
             </div>
 

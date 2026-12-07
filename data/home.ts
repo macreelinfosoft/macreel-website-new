@@ -401,7 +401,7 @@ export const industryDomains: IndustryDomain[] = [
     tagline: "Fleet Telematics, Dispatch Consoles & Driver Mobile Apps",
     iconName: "globe",
     image:
-      "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=80",
+      "/assets/logistics.jpg",
     description: "Fleet tracking, route optimization, consignment status, and driver mobile apps.",
     fullDescription:
       "We build end-to-end logistics management software connecting dispatch centers, fleet managers, drivers, and consignees—enabling live GPS tracking, digital proof of delivery (ePOD), and automated freight billing.",
@@ -425,7 +425,7 @@ export const industryDomains: IndustryDomain[] = [
     tagline: "Campus ERP, Student Portals & Online Assessment Platforms",
     iconName: "users",
     image:
-      "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80",
+      "/assets/education.jpg",
     description: "Campus management, examination automation, fee collection, and student portals.",
     fullDescription:
       "We develop comprehensive campus management systems, learning portals, and online examination platforms for schools, colleges, and coaching institutions—simplifying admissions, fee collection, attendance, and academic reporting.",
@@ -449,7 +449,7 @@ export const industryDomains: IndustryDomain[] = [
     tagline: "Clinic Management, EMR Systems & Pharma Supply Ledgers",
     iconName: "shield",
     image:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
+      "/assets/healthcare.jpg",
     description: "Patient records, clinic appointment booking, pharmacy billing, and compliance.",
     fullDescription:
       "We engineer secure, role-based healthcare and pharmaceutical software—including Electronic Medical Records (EMR), appointment scheduling, teleconsultation apps, and batch-expiry pharmacy inventory ledgers.",

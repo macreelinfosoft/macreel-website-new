@@ -18,7 +18,7 @@ export function CompanyIntro() {
           <div className="lg:col-span-5 order-2 lg:order-1 space-y-6">
             <div className="overflow-hidden rounded-xl bg-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+                src="/assets/agile.jpg"
                 alt="Macreel Engineering Team Discussion"
                 className="w-full h-72 sm:h-80 object-cover"
               />
